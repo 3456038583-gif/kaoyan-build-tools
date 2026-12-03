@@ -142,7 +142,7 @@ function barHtml(p, selfHref, activeTool) {
   return `<div class="pbar">
   <div class="pbar-in">
     <div class="pmods" aria-label="板块">
-      <div class="pmodgroup">${tabs}</div>
+      <div class="pmodgroup">${tabs}<a class="pmod" href="/exam/writing.html">英语一作文<span class="cnt">${len('y1')} 年</span></a></div>
       <div class="pmodgroup pmodgroup--modes"><a class="pmod" href="/english/?set=r1">一刷速查</a><a class="pmod" href="/english/?set=r2">二刷速查</a></div>
       <div class="pmodgroup pmodgroup--tools"><a class="pmod pmod--tool${activeTool === 'records' ? ' is-active' : ''}" href="/exam/records.html">练习记录</a></div>
     </div>
