@@ -50,7 +50,7 @@ def year_row(cur_year):
     return ''.join(out)
 
 
-def set_row(prefix, title_prefix, sets, cur_set):
+def set_row(prefix, title_prefix, sets, cur_set, with_memo=False):
     out = []
     for i, cn in enumerate(sets, start=1):
         on = ' on' if cur_set == i else ''
@@ -59,11 +59,18 @@ def set_row(prefix, title_prefix, sets, cur_set):
             f'<a class="pyear{on}" href="/politics/{prefix}-{i}"{cur} data-id="{prefix}-{i}" data-n="38" '
             f'title="{title_prefix}（{cn}）">卷{cn}<span class="y-st">38 题</span></a>'
         )
+    if with_memo:
+        on = ' on' if cur_set == 'memo' else ''
+        cur = ' aria-current="page"' if cur_set == 'memo' else ''
+        out.append(
+            f'<a class="pyear{on}" href="/politics/xiao4-memo"{cur} '
+            f'title="2027 肖四附录：20 道分析题背诵提纲与 17 道时政补漏">大题背诵<span class="y-st">20 题·附录</span></a>'
+        )
     return ''.join(out)
 
 
 def build_bar(kind, cur, tool_act):
-    """kind: 'year' | 'xiao8' | 'xiao4'；cur：当前年份或套卷号；tool_act：'scores'/'records'/None"""
+    """kind: 'year' | 'xiao8' | 'xiao4'；cur：当前年份、套卷号或 'memo'；tool_act：'scores'/'records'/None"""
     on_year = kind == 'year'
     on_x8 = kind == 'xiao8'
     on_x4 = kind == 'xiao4'
@@ -74,9 +81,10 @@ def build_bar(kind, cur, tool_act):
         f'/politics/xiao8-{cur}' if on_x8 else '/politics/xiao8-1',
         on_x8, aria=on_x8,
     )
+    x4_href = '/politics/xiao4-memo' if (on_x4 and cur == 'memo') else (f'/politics/xiao4-{cur}' if on_x4 else '/politics/xiao4-1')
     sec_x4 = chip(
         '肖四模拟', '4 套',
-        f'/politics/xiao4-{cur}' if on_x4 else '/politics/xiao4-1',
+        x4_href,
         on_x4, aria=on_x4,
     )
 
@@ -90,8 +98,8 @@ def build_bar(kind, cur, tool_act):
         years = set_row('xiao8', '2027 肖秀荣八套卷', SETS8, cur)
         label = '套卷'
     elif on_x4:
-        years = set_row('xiao4', '2027 肖秀荣四套卷', SETS4, cur)
-        label = '套卷'
+        years = set_row('xiao4', '2027 肖秀荣四套卷', SETS4, cur, with_memo=True)
+        label = '套卷与大题背诵'
     else:
         years = year_row(cur if on_year else None)
         label = '年份'
@@ -109,6 +117,8 @@ def build_bar(kind, cur, tool_act):
 
 def current_page(name: str):
     """返回 (kind, cur, tool_act)"""
+    if name == 'xiao4-memo.html':
+        return 'xiao4', 'memo', None
     if name.startswith('xiao8-'):
         try:
             return 'xiao8', int(name.split('-')[1].split('.')[0]), None
