@@ -628,9 +628,9 @@ const SITE_NAV = (active) => `
 <nav class="sitebar" aria-label="站点导航">
   <a class="sb-brand" href="/">考研资料总库</a>
   <div class="sb-links">
-    <a href="/math/"${active === 'math' ? ' class="on"' : ''}>数学真题</a>
-    <a href="/exam/"${active === 'exam' ? ' class="on"' : ''}>英语真题</a>
-    <a href="/politics/"${active === 'politics' ? ' class="on"' : ''}>政治真题</a>
+    <a href="/math/"${active === 'math' ? ' class="on"' : ''}>考研数学</a>
+    <a href="/exam/"${active === 'exam' ? ' class="on"' : ''}>考研英语</a>
+    <a href="/politics/"${active === 'politics' ? ' class="on"' : ''}>考研政治</a>
     <a href="/vocab/"${active === 'vocab' ? ' class="on"' : ''}>英语词汇</a>
     <a href="/export/"${active === 'export' ? ' class="on"' : ''}>备份 · 桌面版</a>
     <a href="/library/"${active === 'library' ? ' class="on"' : ''}>知识库</a>

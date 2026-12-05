@@ -3,8 +3,8 @@
 """刷新政治板块的顶部条（可重复执行）。
 
 改动要点：
-  1. 「政治真题」与「肖八模拟」并列为左侧两个板块标签，不再是「真题 + 右侧工具链接」；
-  2. 进入肖八页面时，年份行换成 卷一…卷八，八套卷各有入口；
+  1. 「政治真题」「肖八模拟」「肖四模拟」并列为左侧三个板块标签；
+  2. 进入肖八页面时，年份行换成 卷一…卷八；进入肖四页面时，年份行换成 卷一…卷四；
   3. 右侧只留真正的工具：成绩台账 / 练习记录 / 政治一页纸。
 
 用法：python3 build-tools/patch-politics-bars.py
@@ -18,7 +18,8 @@ SITE = pathlib.Path(__file__).resolve().parents[1] / 'kaoyan-hub'
 OUT = SITE / 'politics'
 
 YEARS = list(range(2026, 2009, -1))
-SETS = ['一', '二', '三', '四', '五', '六', '七', '八']
+SETS8 = ['一', '二', '三', '四', '五', '六', '七', '八']
+SETS4 = ['一', '二', '三', '四']
 
 BAR_START = '<div class="pbar">'
 BAR_END = '</div></div></div></div>'
@@ -49,28 +50,34 @@ def year_row(cur_year):
     return ''.join(out)
 
 
-def set_row(cur_set):
+def set_row(prefix, title_prefix, sets, cur_set):
     out = []
-    for i, cn in enumerate(SETS, start=1):
+    for i, cn in enumerate(sets, start=1):
         on = ' on' if cur_set == i else ''
         cur = ' aria-current="page"' if cur_set == i else ''
         out.append(
-            f'<a class="pyear{on}" href="/politics/xiao8-{i}"{cur} data-id="xiao8-{i}" data-n="38" '
-            f'title="2027 肖秀荣八套卷（{cn}）">卷{cn}<span class="y-st">38 题</span></a>'
+            f'<a class="pyear{on}" href="/politics/{prefix}-{i}"{cur} data-id="{prefix}-{i}" data-n="38" '
+            f'title="{title_prefix}（{cn}）">卷{cn}<span class="y-st">38 题</span></a>'
         )
     return ''.join(out)
 
 
 def build_bar(kind, cur, tool_act):
-    """kind: 'year' | 'xiao8'；cur：当前年份或套卷号；tool_act：'scores'/'records'/None"""
+    """kind: 'year' | 'xiao8' | 'xiao4'；cur：当前年份或套卷号；tool_act：'scores'/'records'/None"""
     on_year = kind == 'year'
-    on_set = kind == 'xiao8'
+    on_x8 = kind == 'xiao8'
+    on_x4 = kind == 'xiao4'
 
-    sec_pol = chip('政治真题', '17 套', '/politics/', on_year, aria=on_year and kind == 'year' and cur is not None)
+    sec_pol = chip('政治真题', '17 套', '/politics/', on_year, aria=on_year and cur is not None)
     sec_x8 = chip(
         '肖八模拟', '8 套',
-        f'/politics/xiao8-{cur}' if on_set else '/politics/xiao8-1',
-        on_set, aria=on_set,
+        f'/politics/xiao8-{cur}' if on_x8 else '/politics/xiao8-1',
+        on_x8, aria=on_x8,
+    )
+    sec_x4 = chip(
+        '肖四模拟', '4 套',
+        f'/politics/xiao4-{cur}' if on_x4 else '/politics/xiao4-1',
+        on_x4, aria=on_x4,
     )
 
     tools = (
@@ -79,13 +86,20 @@ def build_bar(kind, cur, tool_act):
         + tool('<span class="t-lg">政治</span>一页纸', '/library/政治/')
     )
 
-    years = set_row(cur) if on_set else year_row(cur if on_year else None)
-    label = '套卷' if on_set else '年份'
+    if on_x8:
+        years = set_row('xiao8', '2027 肖秀荣八套卷', SETS8, cur)
+        label = '套卷'
+    elif on_x4:
+        years = set_row('xiao4', '2027 肖秀荣四套卷', SETS4, cur)
+        label = '套卷'
+    else:
+        years = year_row(cur if on_year else None)
+        label = '年份'
 
     return (
         f'{BAR_START}<div class="pbar-in">'
         f'<div class="pmods" aria-label="板块">'
-        f'<div class="pmodgroup">{sec_pol}{sec_x8}</div>'
+        f'<div class="pmodgroup">{sec_pol}{sec_x8}{sec_x4}</div>'
         f'<div class="pmodgroup pmodgroup--tools">{tools}</div>'
         f'</div>'
         f'<div class="pbar-years"><div class="pyears" aria-label="{label}">{years}</div></div>'
@@ -100,6 +114,11 @@ def current_page(name: str):
             return 'xiao8', int(name.split('-')[1].split('.')[0]), None
         except ValueError:
             return 'xiao8', 1, None
+    if name.startswith('xiao4-'):
+        try:
+            return 'xiao4', int(name.split('-')[1].split('.')[0]), None
+        except ValueError:
+            return 'xiao4', 1, None
     if name == 'records.html':
         return 'year', None, 'records'
     if name == 'scores.html':

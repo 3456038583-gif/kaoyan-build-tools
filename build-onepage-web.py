@@ -729,9 +729,9 @@ PAGE_HEAD = '''<!doctype html>
 <nav class="sitebar" aria-label="站点导航">
   <a class="sb-brand" href="/">考研资料总库</a>
   <div class="sb-links">
-    <a href="/math/">数学真题</a>
-    <a href="/exam/">英语真题</a>
-    <a href="/politics/">政治真题</a>
+    <a href="/math/">考研数学</a>
+    <a href="/exam/">考研英语</a>
+    <a href="/politics/">考研政治</a>
     <a href="/library/" class="on">知识库</a>
   </div>
 </nav>
@@ -824,7 +824,7 @@ def main():
     body.append('</div>')   # .op-layout
     body.append('</div>')   # .op-wrap
 
-    html = PAGE_HEAD + '\n'.join(body) + PAGE_TAIL + '\n</body>\n</html>\n'
+    html = PAGE_HEAD + '\n'.join(body) + PAGE_TAIL + '\n<script src="/library/政治/pet.js?v=20261128b" defer></script>\n</body>\n</html>\n'
     out = os.path.join(OP_DIR, '一页纸.html')
     open(out, 'w', encoding='utf-8').write(html)
     print('written', out, len(html), 'bytes')

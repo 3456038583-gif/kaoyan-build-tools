@@ -73,9 +73,9 @@ const QCOUNT = new Map(papers.map((p) => [p.id, (p.sections || []).reduce((n, s)
 const NAV = `<nav class="sitebar" aria-label="站点导航">
   <a class="sb-brand" href="/">考研资料总库</a>
   <div class="sb-links">
-    <a href="/math/">数学真题</a>
-    <a href="/exam/" class="on">英语真题</a>
-    <a href="/politics/">政治真题</a>
+    <a href="/math/">考研数学</a>
+    <a href="/exam/" class="on">考研英语</a>
+    <a href="/politics/">考研政治</a>
     <a href="/vocab/">英语词汇</a>
     <a href="/export/">备份 · 桌面版</a>
     <a href="/library/">知识库</a>
@@ -182,7 +182,7 @@ const POS_JS = (curId) => `<script>
 
 function paperPage(p, selfHref, isEntry) {
   const t = `${p.year} ${p.set === 'y2' ? '英语（二）' : '英语（一）'}`;
-  const head = HEAD.replace('__TITLE__', `${t} · 考研英语真题`)
+  const head = HEAD.replace('__TITLE__', `${t} · 考研英语`)
     .replace('__DESC__', `${t} 逐题还原：完形、阅读、新题型、翻译，标注难度与答案，附全文精翻与原始解析 PDF。`)
     .replace('__VIEW__', p.set)
     .replace('</head>', '</head>');   // 不再注入「回到上次卷子」的跳转：会让点 2026 时被弹回旧年份
@@ -218,7 +218,7 @@ const first = (bySet.y1[0] || papers[0]);
 fs.writeFileSync(path.join(SITE, 'exam/index.html'), paperPage(first, null, false));
 
 /* 练习记录单独一页 */
-const recHead = HEAD.replace('__TITLE__', '我的练习记录 · 考研英语真题')
+const recHead = HEAD.replace('__TITLE__', '我的练习记录 · 考研英语')
   .replace('__DESC__', '考研英语真题作答记录：各卷客观题得分、正确率与作答进度，保存在本机浏览器。')
   .replace('__VIEW__', 'y1');
 fs.writeFileSync(

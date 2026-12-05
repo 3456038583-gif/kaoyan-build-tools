@@ -21,9 +21,9 @@ VER = '20261126a'
 NAV = """<nav class="sitebar" aria-label="站点导航">
   <a class="sb-brand" href="/">考研资料总库</a>
   <div class="sb-links">
-    <a href="/math/">数学真题</a>
-    <a href="/exam/">英语真题</a>
-    <a href="/politics/" class="on">政治真题</a>
+    <a href="/math/">考研数学</a>
+    <a href="/exam/">考研英语</a>
+    <a href="/politics/" class="on">考研政治</a>
     <a href="/vocab/">英语词汇</a>
     <a href="/export/">备份 · 桌面版</a>
     <a href="/library/">知识库</a>
@@ -302,7 +302,7 @@ RECORDS_BODY = """
 
 
 def emit_records():
-    html = HEAD.format(title='我的练习记录 · 考研政治真题',
+    html = HEAD.format(title='我的练习记录 · 考研政治',
                        desc='考研政治真题作答记录：各卷客观题得分、正确率与作答进度，保存在本机浏览器。',
                        ver=VER)
     html += '\n' + NAV + '\n' + ex_bar(None, None) + RECORDS_BODY + TAIL
