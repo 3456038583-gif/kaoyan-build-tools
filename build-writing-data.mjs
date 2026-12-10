@@ -203,6 +203,149 @@ const KB_BIG_ESSAYS = {
       '<span class="hl-tpl">To address this issue, joint efforts are needed.</span> <span class="hl-link">For one thing,</span> <span class="hl-tpl">students ought to raise their awareness of</span> the importance of academic pursuit. <span class="hl-link">For another,</span> <span class="hl-tpl">it is advisable that</span> universities guide students and highlight the long-term benefits of challenging courses. <span class="hl-tpl">With these timely and powerful steps taken, we have every reason to believe that this issue will be resolved properly in the near future.</span>'
     ],
     check: '负面问题类冲刺示范：个人（学生）+ 机构（高校）双层措施收尾。'
+  },
+  '2020-y1': {
+    stage: '模板精讲',
+    words: 201,
+    tplId: 'big-view',
+    idea: '主题「养成尽早完成任务的好习惯 / 克服拖延」→ 中立偏正 → 观点 + 论证（套用模板 A）。P1 双图对比（女孩“尽早完成才放心” vs 男孩“不到最后不动手”）→ P2 好处 + 拖延反面后果 + 社科院调查数据（75%）→ P3 总结展望。',
+    vocab: ['procrastination', 'self-discipline', 'put off / postpone', 'complete tasks in advance', 'cultivate good habits'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> two students treat their schoolwork differently. <span class="hl-tpl">In the left picture,</span> a girl is writing diligently at her desk, saying, “Finish it as early as possible.” <span class="hl-link">On the contrary,</span> <span class="hl-tpl">in the right picture,</span> a boy leans back in a chair and says, “Never start until the last minute.” <span class="hl-tpl">The caption reads,</span> “Habit.” <span class="hl-tpl">Straightforward as it is, the drawing conveys deep meanings.</span>',
+      '<span class="hl-tpl">Obviously, this drawing symbolically reflects a widely-acknowledged fact that</span> forming good habits and avoiding <span class="hl-key">procrastination</span> <span class="hl-tpl">is of great importance.</span> <span class="hl-tpl">By</span> completing tasks in advance, <span class="hl-tpl">you can</span> improve efficiency and stay calm under pressure. <span class="hl-tpl">However, if you</span> keep putting off what ought to be done, <span class="hl-tpl">you may</span> rush through deadlines and suffer from anxiety. <span class="hl-tpl">According to the latest survey carried out by the Chinese Academy of Social Sciences, around 75% of the respondents hold the view that those</span> who cultivate <span class="hl-key">self-discipline</span> are more likely to succeed than those who do not.',
+      '<span class="hl-tpl">From the preceding discussion, it is readily apparent that</span> developing good habits <span class="hl-tpl">exerts positive effects and helps us embrace a promising future. We have every reason to believe that</span> by taking timely action and overcoming procrastination, <span class="hl-tpl">we can make more remarkable achievements and open up a better future.</span>'
+    ],
+    check: '双图对比套用模板 A 示范：P1 左右对比直译气泡对话，P2 好处+拖延反面假设+75%调查，P3 总结展望。'
+  },
+  '2019-y1': {
+    stage: '模板精讲',
+    words: 211,
+    tplId: 'big-view',
+    idea: '主题「坚持不懈 / 面对困难不轻言放弃」→ 中立偏正 → 观点 + 论证（套用模板 A）。P1 登山途中双人对比（右男喊累放弃 vs 左男递水鼓励）→ P2 坚持的好处 + 半途而废后果 + 社科院调查数据（76%）→ P3 总结展望。',
+    vocab: ['perseverance / persistence', 'give up halfway', 'overcome obstacles', 'reach the summit', 'hold on to one’s goals'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> two young men are climbing a mountain. <span class="hl-tpl">The man on the right,</span> sitting exhausted on the stone steps, <span class="hl-tpl">says,</span> “I’m too tired to climb any further.” <span class="hl-link">On the contrary,</span> <span class="hl-tpl">his companion on the left</span> hands him a bottle of water and responds encouragingly, “Don’t give up; take a rest and keep climbing.” <span class="hl-tpl">The caption below reads,</span> “On the Way.” <span class="hl-tpl">Straightforward as it is, the picture conveys deep meanings.</span>',
+      '<span class="hl-tpl">Obviously, this drawing symbolically reflects a widely-acknowledged fact that</span> <span class="hl-key">perseverance</span> <span class="hl-tpl">is of great importance.</span> <span class="hl-tpl">By</span> sticking to your goals in the face of exhaustion, <span class="hl-tpl">you can</span> overcome obstacles and reach the summit of success. <span class="hl-tpl">However, if you</span> <span class="hl-key">give up halfway</span> whenever difficulties arise, <span class="hl-tpl">you may</span> waste all your previous efforts and miss precious opportunities. <span class="hl-tpl">According to the latest survey carried out by the Chinese Academy of Social Sciences, around 76% of the respondents hold the view that those</span> who never stop trying are more likely to succeed than those who do not.',
+      '<span class="hl-tpl">From the preceding discussion, it is readily apparent that</span> holding on to our goals <span class="hl-tpl">exerts positive effects and helps us embrace a promising future. We have every reason to believe that</span> by keeping going through hardships, <span class="hl-tpl">we can make more remarkable achievements and open up a better future.</span>'
+    ],
+    check: '单图双主体对话套用模板 A 示范：完整保留“累了不爬了”与“休息一下接着爬”核心对比。'
+  },
+  '2017-y1': {
+    stage: '模板精讲',
+    words: 207,
+    tplId: 'big-view',
+    idea: '主题「真正付诸行动去读书，而非只买书不读」→ 中立偏正 → 观点 + 论证（套用模板 A）。P1 双图对比（左男躺书架前炫耀“有这么多书” vs 右男制定今年读 20 本书计划）→ P2 阅读好处 + 只藏不读后果 + 社科院调查数据（74%）→ P3 总结展望。',
+    vocab: ['owning books vs. reading books', 'reading plan', 'broaden one’s horizons', 'put plans into action', 'regular reading habit'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> two men show contrasting attitudes toward books. <span class="hl-tpl">In the left picture,</span> a man lies lazily before full bookshelves, saying proudly, “I have so many books.” <span class="hl-link">On the contrary,</span> <span class="hl-tpl">in the right picture,</span> another man sits at a desk making a plan and says, “I’ll strive to read 20 books this year.” <span class="hl-tpl">The caption reads,</span> “Owning Books and Reading Books.” <span class="hl-tpl">Straightforward as it is, the drawing conveys deep meanings.</span>',
+      '<span class="hl-tpl">Obviously, this drawing symbolically reflects a widely-acknowledged fact that</span> putting reading into real action <span class="hl-tpl">is of great importance.</span> <span class="hl-tpl">By</span> reading persistently with a clear plan, <span class="hl-tpl">you can</span> <span class="hl-key">broaden your horizons</span> and enrich your mind. <span class="hl-tpl">However, if you</span> only buy books without ever opening them, <span class="hl-tpl">you may</span> gain nothing and remain shallow. <span class="hl-tpl">According to the latest survey carried out by the Chinese Academy of Social Sciences, around 74% of the respondents hold the view that those</span> who keep a regular reading habit are more likely to succeed than those who do not.',
+      '<span class="hl-tpl">From the preceding discussion, it is readily apparent that</span> genuine reading <span class="hl-tpl">exerts positive effects and helps us embrace a promising future. We have every reason to believe that</span> by turning plans into daily reading, <span class="hl-tpl">we can make more remarkable achievements and open up a better future.</span>'
+    ],
+    check: '双图对比套用模板 A 示范：紧扣“有书”与“读书”之别，字数精准可控。'
+  },
+  '2016-y1': {
+    stage: '模板精讲',
+    words: 212,
+    tplId: 'big-view',
+    idea: '主题「以身作则 / 榜样的力量（与其只提要求，不如做个榜样）」→ 正面 → 观点 + 论证（套用模板 A）。P1 双图对比（左图父亲看电视命令儿子学习 vs 右图父子一同伏案学习）→ P2 以身作则好处 + 言行不一后果 + 社科院调查数据（78%）→ P3 总结展望。',
+    vocab: ['set a good example', 'practice what one preaches', 'role model', 'lead by example', 'make demands'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> a father educates his son in two contrasting ways. <span class="hl-tpl">In the left picture,</span> watching TV on a sofa, the father orders his unhappy son, “Son, study hard!” <span class="hl-link">On the contrary,</span> <span class="hl-tpl">in the right picture,</span> the father sits at a desk studying diligently beside his son. <span class="hl-tpl">The caption below reads,</span> “Setting an Example Is Better than Merely Making Demands.” <span class="hl-tpl">Straightforward as it is, the drawing conveys deep meanings.</span>',
+      '<span class="hl-tpl">Obviously, this drawing symbolically reflects a widely-acknowledged fact that</span> <span class="hl-key">setting a good example</span> <span class="hl-tpl">is of great importance.</span> <span class="hl-tpl">By</span> guiding children through your own actions, <span class="hl-tpl">you can</span> inspire their motivation and cultivate good habits. <span class="hl-tpl">However, if you</span> only give orders without <span class="hl-key">practicing what you preach</span>, <span class="hl-tpl">you may</span> lose their trust and trigger resistance. <span class="hl-tpl">According to the latest survey carried out by the Chinese Academy of Social Sciences, around 78% of the respondents hold the view that those</span> who grow up with positive role models are more likely to succeed than those who do not.',
+      '<span class="hl-tpl">From the preceding discussion, it is readily apparent that</span> leading by example <span class="hl-tpl">exerts positive effects and helps us embrace a promising future. We have every reason to believe that</span> by acting as role models for the young, <span class="hl-tpl">we can make more remarkable achievements and open up a better future.</span>'
+    ],
+    check: '还原原图真实细节（看电视提要求 vs 陪伴学习），完整套用模板 A。'
+  },
+  '2015-y1': {
+    stage: '模板精讲',
+    words: 203,
+    tplId: 'big-prob',
+    idea: '主题「聚会低头玩手机 / 手机依赖疏远人际关系」→ 纯负面讽刺现象，模板 A 不太适用，改用模板工作台「模板 C · 问题 + 解决方案」。P1 描图（四人围坐佳肴却全低头看手机）→ P2 剖析危害（Not only 倒装 + 反面条件）→ P3 It is high time 虚拟语气 + 媒体引导措施。',
+    vocab: ['smartphone addiction', 'face-to-face communication', 'interpersonal relationships', 'put phones aside', 'awkward silence'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> four young friends, sitting around a dining table with delicious dishes, are all staring at their smartphones. <span class="hl-link">Unfortunately,</span> none of them talks, leaving the gathering in awkward silence. <span class="hl-tpl">The caption below reads,</span> “A Gathering in the Smartphone Era.” <span class="hl-tpl">Straightforward as it is, the drawing conveys deep meanings.</span>',
+      '<span class="hl-link">Obviously,</span> <span class="hl-tpl">this drawing symbolically reflects a widely-acknowledged phenomenon that</span> <span class="hl-key">smartphone addiction</span> <span class="hl-tpl">is getting worse and worse.</span> <span class="hl-tpl">In my eyes,</span> phone overdependence <span class="hl-tpl">may bring about serious problems.</span> <span class="hl-link">First and foremost,</span> <span class="hl-tpl">it has detrimental effects on</span> relationships <span class="hl-tpl">on the grounds that it</span> reduces <span class="hl-key">face-to-face communication</span>. <span class="hl-link">In addition,</span> <span class="hl-tpl">not only can it do damage to</span> physical health, <span class="hl-tpl">but it also poses potential risks to</span> emotional bonds. <span class="hl-tpl">If everyone lacks</span> self-control, <span class="hl-tpl">our whole society will</span> grow increasingly isolated.',
+      '<span class="hl-tpl">Fortunately, it is not a dead end, and we still have time to remedy this situation. It is high time that we raised people’s awareness of tackling this problem by</span> putting phones aside during gatherings. <span class="hl-link">Meanwhile,</span> <span class="hl-tpl">it is advisable that mass media make every effort to reinforce the coverage of its merits and demerits. With these timely and effective measures taken, we have every reason to believe that this problem will be properly addressed in the near future.</span>'
+    ],
+    check: '负面讽刺图画选用模板工作台「模板 C（问题+解决）」：P2 危害剖析 + Not only 倒装，P3 用 It is high time + 媒体引导收尾（比强套政府政策更贴合手机依赖话题）。'
+  },
+  '2013-y1': {
+    stage: '模板精讲',
+    words: 189,
+    tplId: 'big-view',
+    idea: '主题「毕业面临选择 / 理性规划人生方向」→ 中立偏正 → 观点 + 论证（套用模板 A）。P1 毕业生站在十字路口面对求职、考研、出国、创业四条路 → P2 理性选择的好处 + 盲目跟风后果 + 社科院调查数据（75%）→ P3 总结展望。',
+    vocab: ['at a crossroads', 'rational choices', 'follow the crowd blindly', 'realize one’s potential', 'plan one’s future'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> a group of college graduates are standing together at a crossroads. Ahead of them lie four different paths: job hunting, taking the postgraduate exam, studying abroad, and starting a business. <span class="hl-tpl">The caption below reads,</span> “Choices.” <span class="hl-tpl">Straightforward as it is, the drawing conveys deep meanings.</span>',
+      '<span class="hl-tpl">Obviously, this drawing symbolically reflects a widely-acknowledged fact that</span> making wise and <span class="hl-key">rational choices</span> <span class="hl-tpl">is of great importance.</span> <span class="hl-tpl">By</span> choosing a path that matches your interests and strengths, <span class="hl-tpl">you can</span> realize your potential and achieve career success. <span class="hl-tpl">However, if you</span> <span class="hl-key">follow the crowd blindly</span> without careful thinking, <span class="hl-tpl">you may</span> feel lost and waste valuable time. <span class="hl-tpl">According to the latest survey carried out by the Chinese Academy of Social Sciences, around 75% of the respondents hold the view that those</span> who plan their future thoughtfully are more likely to succeed than those who do not.',
+      '<span class="hl-tpl">From the preceding discussion, it is readily apparent that</span> making sensible decisions <span class="hl-tpl">exerts positive effects and helps us embrace a promising future. We have every reason to believe that</span> by assessing ourselves honestly and choosing wisely, <span class="hl-tpl">we can make more remarkable achievements and open up a better future.</span>'
+    ],
+    check: '精准涵盖原图四条道路（求职/考研/出国/创业），189 词完美落在 160–200 词区间。'
+  },
+  '2010-y1': {
+    stage: '模板精讲',
+    words: 188,
+    tplId: 'big-view',
+    idea: '主题「文化交流与融合（文化火锅，既美味又营养）」→ 正面 → 观点 + 论证（优先套用模板 A）。P1 沸腾火锅中汇聚中西文化元素（儒、京剧、莎士比亚、天鹅湖等）→ P2 包容多元文化的好处 + 排斥外来或丢弃传统后果 + 社科院调查数据（74%）→ P3 总结展望。',
+    vocab: ['cultural integration', 'cultural diversity', 'Confucianism / Peking Opera', 'spark fresh creativity', 'mutual understanding'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> a steaming hot pot is filled with a rich variety of Chinese and Western cultural elements, such as Confucianism, Peking Opera, Shakespeare, and Swan Lake. <span class="hl-tpl">The caption below reads,</span> “Cultural ‘Hot Pot’: Both Delicious and Nutritious.” <span class="hl-tpl">Straightforward as it is, the drawing conveys deep meanings.</span>',
+      '<span class="hl-tpl">Obviously, this drawing symbolically reflects a widely-acknowledged fact that</span> <span class="hl-key">cultural integration</span> <span class="hl-tpl">is of great importance.</span> <span class="hl-tpl">By</span> embracing cultural diversity and learning from different civilizations, <span class="hl-tpl">you can</span> enrich your vision and <span class="hl-key">spark fresh creativity</span>. <span class="hl-tpl">However, if you</span> reject foreign cultures blindly or neglect your own traditions, <span class="hl-tpl">you may</span> become narrow-minded and fall behind the times. <span class="hl-tpl">According to the latest survey carried out by the Chinese Academy of Social Sciences, around 74% of the respondents hold the view that those</span> who stay open to diverse cultures are more likely to innovate than those who do not.',
+      '<span class="hl-tpl">From the preceding discussion, it is readily apparent that</span> cultural exchange <span class="hl-tpl">exerts positive effects and helps us embrace a promising future. We have every reason to believe that</span> by promoting mutual understanding among cultures, <span class="hl-tpl">we can make more remarkable achievements and open up a better future.</span>'
+    ],
+    check: '正面文化类套用模板 A 示范（188 词）；本题也可在模板工作台改用「模板 B · 现象+原因」从全球化/媒体/政策三因展开。'
+  },
+  '2009-y1': {
+    stage: '模板精讲',
+    words: 200,
+    tplId: 'big-view',
+    idea: '主题「网络的“近”与“远” / 理性用网并珍惜现实交流」→ 中立偏正 → 观点 + 论证（套用模板 A）。P1 蛛网状隔间里众人独自面对电脑（线上相连却现实隔绝）→ P2 理性用网的好处 + 沉溺虚拟世界后果 + 社科院调查数据（75%）→ P3 总结展望。',
+    vocab: ['spider-web-like structure', 'separate cubicles', 'rational Internet use', 'indulge in the virtual world', 'human warmth'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> inside a giant spider-web-like structure, many people sit alone in separate cubicles, each staring at a computer screen. Though linked by the network, they remain physically cut off from one another. <span class="hl-tpl">The caption below reads,</span> “The ‘Closeness’ and ‘Distance’ of the Internet.” <span class="hl-tpl">Straightforward as it is, the drawing conveys deep meanings.</span>',
+      '<span class="hl-tpl">Obviously, this drawing symbolically reflects a widely-acknowledged fact that</span> using the Internet <span class="hl-key">rationally</span> while cherishing real-life communication <span class="hl-tpl">is of great importance.</span> <span class="hl-tpl">By</span> balancing online convenience with face-to-face interaction, <span class="hl-tpl">you can</span> stay well-informed and build genuine friendships. <span class="hl-tpl">However, if you</span> <span class="hl-key">indulge in the virtual world</span> and ignore people around you, <span class="hl-tpl">you may</span> feel lonely and alienated. <span class="hl-tpl">According to the latest survey carried out by the Chinese Academy of Social Sciences, around 75% of the respondents hold the view that those</span> who use the Internet wisely are more likely to enjoy fulfilling relationships than those who do not.',
+      '<span class="hl-tpl">From the preceding discussion, it is readily apparent that</span> rational Internet use <span class="hl-tpl">exerts positive effects and helps us embrace a promising future. We have every reason to believe that</span> by letting technology serve rather than replace human warmth, <span class="hl-tpl">we can make more remarkable achievements and open up a better future.</span>'
+    ],
+    check: '中立科技类巧转正面立意（“理性用网+珍惜线下沟通”），无缝套用模板 A，逻辑自然。'
+  },
+  '2008-y1': {
+    stage: '模板精讲',
+    words: 186,
+    tplId: 'big-view',
+    idea: '主题「团结合作的重要性（你一条腿，我一条腿；你我一起，走南闯北）」→ 正面 → 观点 + 论证（套用模板 A）。P1 两位独腿残疾人丢下拐杖搭肩飞奔 → P2 合作的好处 + 单打独斗后果 + 社科院调查数据（77%）→ P3 总结展望。',
+    vocab: ['cooperation / teamwork', 'leave crutches behind', 'join hands', 'work in isolation', 'overcome limits'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> two disabled men, each missing one leg, leave their crutches behind, put their arms around each other’s shoulders, and run forward swiftly together. <span class="hl-tpl">The caption below reads,</span> “You have one leg and I have the other; together we can travel everywhere.” <span class="hl-tpl">Straightforward as it is, the drawing conveys deep meanings.</span>',
+      '<span class="hl-tpl">Obviously, this drawing symbolically reflects a widely-acknowledged fact that</span> <span class="hl-key">cooperation</span> <span class="hl-tpl">is of great importance.</span> <span class="hl-tpl">By</span> joining hands and sharing strengths with others, <span class="hl-tpl">you can</span> overcome limits and achieve what seems impossible alone. <span class="hl-tpl">However, if you</span> insist on <span class="hl-key">working in isolation</span> and refuse help, <span class="hl-tpl">you may</span> struggle with tough challenges and even fail. <span class="hl-tpl">According to the latest survey carried out by the Chinese Academy of Social Sciences, around 77% of the respondents hold the view that those</span> who value teamwork are more likely to succeed than those who do not.',
+      '<span class="hl-tpl">From the preceding discussion, it is readily apparent that</span> mutual cooperation <span class="hl-tpl">exerts positive effects and helps us embrace a promising future. We have every reason to believe that</span> by working together closely, <span class="hl-tpl">we can make more remarkable achievements and open up a better future.</span>'
+    ],
+    check: '经典正面品德题，完整套用模板 A，186 词结构工整。'
+  },
+  '2007-y1': {
+    stage: '模板精讲',
+    words: 211,
+    tplId: 'big-view',
+    idea: '主题「保持自信、客观面对挑战」→ 正面 → 观点 + 论证（套用模板 A，并按题干第 3 点“support your view with an example”在 P2 融入爱迪生简洁事例）。P1 点球场景（门将觉自己渺小、前锋觉门将如巨人）→ P2 自信好处 + 缺乏自信后果 + 爱迪生事例 + 社科院调查（75%）→ P3 总结展望。',
+    vocab: ['penalty kick', 'self-confidence', 'magnify difficulties', 'tap one’s full potential', 'believe in oneself'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> a penalty kick is about to take place on a football field. <span class="hl-tpl">The goalkeeper on the left</span> imagines himself as tiny before an enormous goal. <span class="hl-link">Similarly,</span> <span class="hl-tpl">the striker on the right</span> pictures the goalkeeper as a giant blocking the entire goal. <span class="hl-tpl">Straightforward as it is, the drawing conveys deep meanings.</span>',
+      '<span class="hl-tpl">Obviously, this drawing symbolically reflects a widely-acknowledged fact that</span> <span class="hl-key">self-confidence</span> <span class="hl-tpl">is of great importance.</span> <span class="hl-tpl">By</span> believing in your own abilities, <span class="hl-tpl">you can</span> face challenges calmly and <span class="hl-key">tap your full potential</span>. <span class="hl-tpl">However, if you</span> doubt yourself and magnify difficulties, <span class="hl-tpl">you may</span> lose courage and fail before trying. <span class="hl-tpl">At this very moment, a typical example pops into my mind—</span>Thomas Edison, who remained confident through thousands of failed experiments and eventually invented the light bulb. <span class="hl-tpl">According to the latest survey carried out by the Chinese Academy of Social Sciences, around 75% of the respondents hold the view that those</span> who stay confident are more likely to succeed than those who do not.',
+      '<span class="hl-tpl">From the preceding discussion, it is readily apparent that</span> maintaining confidence <span class="hl-tpl">exerts positive effects and helps us embrace a promising future. We have every reason to believe that</span> by trusting ourselves in the face of obstacles, <span class="hl-tpl">we can make more remarkable achievements and open up a better future.</span>'
+    ],
+    check: '特别注意 2007 题干第 3 问明确要求举例（support your view with an example），因此本篇在完整保留模板 A 骨架的基础上嵌入了工作台“At this very moment, a typical example pops into my mind—”爱迪生事例。'
+  },
+  '2006-y1': {
+    stage: '模板精讲',
+    words: 221,
+    tplId: 'big-prob',
+    idea: '主题「盲目追星 / 只模仿偶像外表」→ 负面讽刺社会现象，模板 A 不太适用，改用模板工作台「模板 C · 问题 + 解决方案」。P1 双照片对比（脸上写“BECKHAM” + 花 300 元做“小贝头”）→ P2 盲目追星危害剖析（Not only 倒装 + 反面条件）→ P3 It is high time 虚拟语气 + 媒体引导措施。',
+    vocab: ['blind idol worship', 'imitate appearances', 'independent judgment', 'rational thinking', 'personal values'],
+    paras: [
+      '<span class="hl-tpl">As is shown above,</span> two photos depict extreme fans of football star Beckham. <span class="hl-tpl">In the left photo,</span> a young man has written “BECKHAM” on his face, captioned “Writing worship on his face.” <span class="hl-link">Similarly,</span> <span class="hl-tpl">in the right photo,</span> another fan spends 300 yuan on a Beckham hairstyle. <span class="hl-tpl">Straightforward as it is, the photos convey deep meanings.</span>',
+      '<span class="hl-link">Obviously,</span> <span class="hl-tpl">these photos symbolically reflect a widely-acknowledged phenomenon that</span> <span class="hl-key">blind idol worship</span> <span class="hl-tpl">is getting worse and worse.</span> <span class="hl-tpl">In my eyes,</span> blindly imitating stars <span class="hl-tpl">may bring about serious problems.</span> <span class="hl-link">First and foremost,</span> <span class="hl-tpl">it has detrimental effects on</span> youths <span class="hl-tpl">on the grounds that it</span> wastes money and distracts them from study. <span class="hl-link">In addition,</span> <span class="hl-tpl">not only can it do damage to</span> their <span class="hl-key">independent judgment</span>, <span class="hl-tpl">but it also poses potential risks to</span> their personal values. <span class="hl-tpl">If youngsters lack</span> rational thinking, <span class="hl-tpl">they will</span> copy only appearances instead of true excellence.',
+      '<span class="hl-tpl">Fortunately, it is not a dead end, and we still have time to remedy this situation. It is high time that we raised young people’s awareness of tackling this problem by</span> learning from idols’ diligence rather than their looks. <span class="hl-link">Meanwhile,</span> <span class="hl-tpl">it is advisable that mass media make every effort to reinforce the coverage of its merits and demerits. With these timely and effective measures taken, we have every reason to believe that this problem will be properly addressed in the near future.</span>'
+    ],
+    check: '负面社会现象类选用模板工作台「模板 C（问题+解决）」，贴合题干第 2 问“interpret the social phenomenon”并给出个人理性追星 + 媒体引导双层措施。'
   }
 };
 
