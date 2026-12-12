@@ -66,6 +66,12 @@ def set_row(prefix, title_prefix, sets, cur_set, with_memo=False):
             f'<a class="pyear{on}" href="/politics/xiao4-memo"{cur} '
             f'title="2027 肖四附录：20 道分析题背诵提纲与 17 道时政补漏">大题背诵<span class="y-st">20 题·附录</span></a>'
         )
+        on_dy = ' on' if cur_set == 'daya' else ''
+        cur_dy = ' aria-current="page"' if cur_set == 'daya' else ''
+        out.append(
+            f'<a class="pyear{on_dy}" href="/politics/xiao4-daya"{cur_dy} '
+            f'title="2027 肖四大牙大题带背：按马原/新思想/史纲/思修题型整理，含肖四原题对照">大牙带背<span class="y-st">4 科·大题</span></a>'
+        )
     return ''.join(out)
 
 
@@ -81,7 +87,14 @@ def build_bar(kind, cur, tool_act):
         f'/politics/xiao8-{cur}' if on_x8 else '/politics/xiao8-1',
         on_x8, aria=on_x8,
     )
-    x4_href = '/politics/xiao4-memo' if (on_x4 and cur == 'memo') else (f'/politics/xiao4-{cur}' if on_x4 else '/politics/xiao4-1')
+    if on_x4 and cur == 'memo':
+        x4_href = '/politics/xiao4-memo'
+    elif on_x4 and cur == 'daya':
+        x4_href = '/politics/xiao4-daya'
+    elif on_x4:
+        x4_href = f'/politics/xiao4-{cur}'
+    else:
+        x4_href = '/politics/xiao4-1'
     sec_x4 = chip(
         '肖四模拟', '4 套',
         x4_href,
@@ -119,6 +132,8 @@ def current_page(name: str):
     """返回 (kind, cur, tool_act)"""
     if name == 'xiao4-memo.html':
         return 'xiao4', 'memo', None
+    if name == 'xiao4-daya.html':
+        return 'xiao4', 'daya', None
     if name.startswith('xiao8-'):
         try:
             return 'xiao8', int(name.split('-')[1].split('.')[0]), None
