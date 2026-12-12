@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = Path(__file__).resolve().parent / 'kp347-data.json'
 OUT_PATH = ROOT / 'kaoyan-hub/politics/kp347.html'
-VER = '20261212f'
+VER = '20261212g'
 BILI_BVID = 'BV1Vkk9zaEjG'
 BILI_AID = '117745958001267'
 BILI_CID = '44260265732'
