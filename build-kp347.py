@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = Path(__file__).resolve().parent / 'kp347-data.json'
 YIYEYE_PATH = ROOT / 'kaoyan-hub/politics/yiyeye.html'
 OUT_PATH = ROOT / 'kaoyan-hub/politics/kp347.html'
-VER = '20261212i'
+VER = '20261212j'
 BILI_BVID = 'BV1Vkk9zaEjG'
 BILI_AID = '117745958001267'
 BILI_CID = '44260265732'
@@ -358,6 +358,7 @@ def main():
 </div></div>
 
 <script src="/library/政治/sheet.js?v={VER}"></script>
+<script src="/library/政治/readpos.js?v={VER}"></script>
 <script src="/library/政治/pet.js?v=20261128b" defer></script>
 </body>
 </html>
