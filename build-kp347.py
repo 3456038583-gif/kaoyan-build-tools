@@ -19,8 +19,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = Path(__file__).resolve().parent / 'kp347-data.json'
 OUT_PATH = ROOT / 'kaoyan-hub/politics/kp347.html'
-VER = '20261212e'
-BILI_URL = 'https://www.bilibili.com/video/BV1Vkk9zaEjG/'
+VER = '20261212f'
+BILI_BVID = 'BV1Vkk9zaEjG'
+BILI_AID = '117745958001267'
+BILI_CID = '44260265732'
+BILI_URL = f'https://www.bilibili.com/video/{BILI_BVID}/'
 
 esc = htmllib.escape
 
@@ -140,10 +143,13 @@ def main():
                 meta_right.append('<span class="kmock">模拟</span>')
             if q['ts']:
                 sec = ts_to_seconds(q['ts'])
-                bili_href = f'{BILI_URL}?t={sec}'
+                ms = sec * 1000
+                bili_href = f'{BILI_URL}?t={sec}&start_progress={ms}'
                 meta_right.append(
                     f'<a class="kts kts-link" href="{bili_href}" target="_blank" rel="noopener noreferrer" '
-                    f'title="跳转 B 站原视频 {esc(q["ts"])} 处讲解">▶ {esc(q["ts"])}</a>'
+                    f'data-bvid="{BILI_BVID}" data-aid="{BILI_AID}" data-cid="{BILI_CID}" '
+                    f'data-sec="{sec}" data-ts="{esc(q["ts"])}" data-qno="{no3}" '
+                    f'title="点击播放 / 唤起 B 站 App 跳转 {esc(q["ts"])} 处讲解">▶ {esc(q["ts"])}</a>'
                 )
             meta_right.append('<span class="qmark" aria-hidden="true"></span>')
 
