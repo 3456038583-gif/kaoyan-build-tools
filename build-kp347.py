@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = Path(__file__).resolve().parent / 'kp347-data.json'
 OUT_PATH = ROOT / 'kaoyan-hub/politics/kp347.html'
-VER = '20261212d'
+VER = '20261212e'
 BILI_URL = 'https://www.bilibili.com/video/BV1wXyUzME25/'
 
 esc = htmllib.escape
