@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = Path(__file__).resolve().parent / 'kp347-data.json'
 YIYEYE_PATH = ROOT / 'kaoyan-hub/politics/yiyeye.html'
 OUT_PATH = ROOT / 'kaoyan-hub/politics/kp347.html'
-VER = '20261212h'
+VER = '20261212i'
 BILI_BVID = 'BV1Vkk9zaEjG'
 BILI_AID = '117745958001267'
 BILI_CID = '44260265732'
@@ -142,13 +142,6 @@ def main():
                     used_kp_set.add(kid)
                     used_kp_ids.append(kid)
                 right_links = []
-                if has_note:
-                    right_links.append(
-                        '<span class="kp-grp-hint">'
-                        '<span class="h-open">展开知识点</span>'
-                        '<span class="h-close">收起知识点</span>'
-                        '</span>'
-                    )
                 if q.get('see_also'):
                     m_see = re.search(r'(\d{3})', q['see_also'])
                     if m_see:
@@ -165,18 +158,21 @@ def main():
                 links_html = f'<span class="kp-grp-links">{"".join(right_links)}</span>' if right_links else ''
                 if has_note:
                     cards_parts.append(
-                        f'<details class="kp-grp-head" data-kpid="{kid}" style="--ci:{ci};--cs:{cs_col}">'
-                        f'<summary class="kp-grp-sum">'
+                        f'<div class="kp-grp-head" data-kpid="{kid}" style="--ci:{ci};--cs:{cs_col}">'
+                        f'<div class="kp-grp-sum">'
+                        f'<button type="button" class="kp-grp-toggle" aria-expanded="false">'
                         f'<span class="kp-grp-caret" aria-hidden="true">▸</span>'
                         f'<span class="kp-grp-name">{esc(q["kp_group"])}</span>'
-                        f'{links_html}</summary>'
-                        f'<div class="kp-note-body" data-loaded="0"></div>'
-                        f'</details>'
+                        f'<span class="kp-grp-hint"><span class="h-open">展开知识点</span><span class="h-close">收起知识点</span></span>'
+                        f'</button>'
+                        f'{links_html}</div>'
+                        f'<div class="kp-note-body" hidden data-loaded="0"></div>'
+                        f'</div>'
                     )
                 else:
                     cards_parts.append(
                         f'<div class="kp-grp-head" style="--ci:{ci};--cs:{cs_col}">'
-                        f'<span class="kp-grp-name">{esc(q["kp_group"])}</span>{links_html}</div>'
+                        f'<div class="kp-grp-sum"><span class="kp-grp-name">{esc(q["kp_group"])}</span>{links_html}</div></div>'
                     )
 
             qtype_cn = '多选' if q['type'] == 'multi' else '单选'
