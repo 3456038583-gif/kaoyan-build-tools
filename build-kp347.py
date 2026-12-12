@@ -18,8 +18,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = Path(__file__).resolve().parent / 'kp347-data.json'
+YIYEYE_PATH = ROOT / 'kaoyan-hub/politics/yiyeye.html'
 OUT_PATH = ROOT / 'kaoyan-hub/politics/kp347.html'
-VER = '20261212g'
+VER = '20261212h'
 BILI_BVID = 'BV1Vkk9zaEjG'
 BILI_AID = '117745958001267'
 BILI_CID = '44260265732'
@@ -44,11 +45,31 @@ def render_paras(text):
     return ''.join(f'<p>{esc(p)}</p>' for p in parts)
 
 
+def load_yiyeye_cards():
+    """从 yiyeye.html 提取每张知识点卡片（#k001–#k100）的标题与正文 HTML。"""
+    src = YIYEYE_PATH.read_text(encoding='utf-8')
+    cards = {}
+    pat = re.compile(
+        r'<article\b[^>]*\bid="(k\d+)"[^>]*>'
+        r'<header class="khead">.*?<h4>(.*?)</h4></header>'
+        r'<div class="kbody">(.*?)</div>\s*</article>',
+        re.S,
+    )
+    for m in pat.finditer(src):
+        kid, title, body = m.group(1), m.group(2), m.group(3)
+        body = re.sub(r'<img\b(?![^>]*loading=)', '<img loading="lazy"', body)
+        cards[kid] = (title, body)
+    return cards
+
+
 def main():
     data = json.loads(DATA_PATH.read_text(encoding='utf-8'))
+    yiyeye_cards = load_yiyeye_cards()
     chapters = data['chapters']
     questions = data['questions']
     chap_map = {c['num']: c for c in chapters}
+    used_kp_ids = []
+    used_kp_set = set()
 
     subj_counts = {}
     real_cnt = 0
@@ -115,7 +136,19 @@ def main():
             no3 = f'{no:03d}'
             if q['kp_group'] and q['kp_group'] != last_kp:
                 last_kp = q['kp_group']
+                kid = q.get('kp_id') or ''
+                has_note = kid in yiyeye_cards
+                if has_note and kid not in used_kp_set:
+                    used_kp_set.add(kid)
+                    used_kp_ids.append(kid)
                 right_links = []
+                if has_note:
+                    right_links.append(
+                        '<span class="kp-grp-hint">'
+                        '<span class="h-open">展开知识点</span>'
+                        '<span class="h-close">收起知识点</span>'
+                        '</span>'
+                    )
                 if q.get('see_also'):
                     m_see = re.search(r'(\d{3})', q['see_also'])
                     if m_see:
@@ -125,15 +158,26 @@ def main():
                         )
                     else:
                         right_links.append(f'<span class="kp-grp-see">{esc(q["see_also"])}</span>')
-                if q.get('kp_id'):
+                if kid:
                     right_links.append(
-                        f'<a class="kp-grp-jump" href="/politics/yiyeye#{q["kp_id"]}" title="跳转知识点手册对应卡片">对照知识点手册 ↗</a>'
+                        f'<a class="kp-grp-jump" href="/politics/yiyeye#{kid}" title="跳转知识点手册对应卡片">手册原文 ↗</a>'
                     )
                 links_html = f'<span class="kp-grp-links">{"".join(right_links)}</span>' if right_links else ''
-                cards_parts.append(
-                    f'<div class="kp-grp-head" style="--ci:{ci};--cs:{cs_col}">'
-                    f'<span>{esc(q["kp_group"])}</span>{links_html}</div>'
-                )
+                if has_note:
+                    cards_parts.append(
+                        f'<details class="kp-grp-head" data-kpid="{kid}" style="--ci:{ci};--cs:{cs_col}">'
+                        f'<summary class="kp-grp-sum">'
+                        f'<span class="kp-grp-caret" aria-hidden="true">▸</span>'
+                        f'<span class="kp-grp-name">{esc(q["kp_group"])}</span>'
+                        f'{links_html}</summary>'
+                        f'<div class="kp-note-body" data-loaded="0"></div>'
+                        f'</details>'
+                    )
+                else:
+                    cards_parts.append(
+                        f'<div class="kp-grp-head" style="--ci:{ci};--cs:{cs_col}">'
+                        f'<span class="kp-grp-name">{esc(q["kp_group"])}</span>{links_html}</div>'
+                    )
 
             qtype_cn = '多选' if q['type'] == 'multi' else '单选'
             meta_right = []
@@ -206,6 +250,18 @@ def main():
             f'</section>'
         )
 
+    kp_tpls = []
+    for kid in used_kp_ids:
+        ktitle, kbody = yiyeye_cards[kid]
+        knum = kid[1:]
+        kp_tpls.append(
+            f'<template id="kp-tpl-{kid}">'
+            f'<div class="kp-note-cap"><span class="kp-note-tag">知识点 {knum}</span>'
+            f'<strong class="kp-note-title">{ktitle}</strong></div>'
+            f'<div class="kp-note-content">{kbody}</div>'
+            f'</template>'
+        )
+
     html = f'''<!doctype html>
 <html lang="zh-CN" data-view="pol">
 <head>
@@ -272,7 +328,7 @@ def main():
   <section class="op-toc" id="contents">
     <h2 class="toc-title"><span class="toc-en">CONTENTS</span> / 目录</h2>
     <h3 class="toc-main">知识点题目习题册 · 347 题</h3>
-    <p class="toc-lead">按《知识点手册》001–100 知识点顺序编排，每组题上方均提供「对照知识点手册 ↗」直达入口；提交后同时展示「原书配套解析」（含原书帽子题与口诀标注）与「补充精解」（补全每个选项正误与概念辨析）。</p>
+    <p class="toc-lead">按《知识点手册》001–100 知识点顺序编排，每组题上方均内嵌对应知识点原文（默认折叠，点标题条即可展开对照复习）；提交后同时展示「原书配套解析」（含原书帽子题与口诀标注）与「补充精解」（补全每个选项正误与概念辨析）。</p>
     <div class="kp-toc-grid">{"".join(toc_cols)}</div>
   </section>
 
@@ -296,6 +352,7 @@ def main():
   {"".join(sec_html)}
 
   <div class="xstore" aria-hidden="true">{"".join(exp_items)}</div>
+  <div class="kpstore" aria-hidden="true">{"".join(kp_tpls)}</div>
 
   <footer class="op-foot">
     <p>原题、答案、章节配色与「原书配套解析」取自《27 考研政治一页纸 · 知识点题目习题册（课上讲过的 347 题）》；「补充精解」为便于复习额外整理的逐项辨析，仅供备考查阅。</p>
