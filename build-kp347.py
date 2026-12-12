@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = Path(__file__).resolve().parent / 'kp347-data.json'
 OUT_PATH = ROOT / 'kaoyan-hub/politics/kp347.html'
 VER = '20261212e'
-BILI_URL = 'https://www.bilibili.com/video/BV1wXyUzME25/'
+BILI_URL = 'https://www.bilibili.com/video/BV1Vkk9zaEjG/'
 
 esc = htmllib.escape
 
@@ -255,7 +255,7 @@ def main():
     <p class="op-sub">澄潇宇一页纸课上精讲 347 题（真题 {real_cnt} · 模拟 {mock_cnt}）· 保留原书 15 章配色，一道题一张卡片；点「提交」先展原书配套解析，紧接展示逐项补充精解，作答自动保存并支持云同步</p>
     <div class="op-actions">
       <a class="op-btn solid" href="/pdfs/politics/27-kp347.pdf" target="_blank" rel="noopener">打开原版 PDF ↗</a>
-      <a class="op-btn" href="https://www.bilibili.com/video/BV1wXyUzME25/" target="_blank" rel="noopener noreferrer">B 站配套精讲视频 ↗</a>
+      <a class="op-btn" href="https://www.bilibili.com/video/BV1Vkk9zaEjG/" target="_blank" rel="noopener noreferrer">B 站配套精讲视频 ↗</a>
       <a class="op-btn" href="/pdfs/politics/27-kp347.pdf" download>下载 PDF</a>
       <a class="op-btn" href="/politics/yiyeye">对照知识点手册</a>
       <a class="op-btn" href="/politics/jieti">解题方法手册</a>
