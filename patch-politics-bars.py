@@ -3,8 +3,8 @@
 """刷新政治板块的顶部条（可重复执行）。
 
 改动要点：
-  1. 「政治真题」「肖八模拟」「肖四模拟」「抄材料」「知识点手册（一页纸）」「解题方法手册（一页纸）」并列为左侧主板块标签；
-  2. 进入肖八页面时，年份行换成 卷一…卷八；进入肖四页面时，年份行换成 卷一…卷四 + 大题背诵 + 大牙带背；进入抄材料页面时，年份行换成讲义章节快捷定位；
+  1. 「政治真题」「肖八模拟」「肖四模拟」「抄材料」「知识点手册（一页纸）」「知识点习题（347 题）」「解题方法手册（一页纸）」并列为左侧主板块标签，全部直驻 /politics/ 内部切换，不再跳转知识库；
+  2. 第二行按当前板块展示年份 / 套卷 / 讲义章节 / 手册分区；
   3. 右侧保留工具入口：成绩台账 / 练习记录 / 判断题。
 
 用法：python3 build-tools/patch-politics-bars.py
@@ -20,6 +20,47 @@ OUT = SITE / 'politics'
 YEARS = list(range(2026, 2009, -1))
 SETS8 = ['一', '二', '三', '四', '五', '六', '七', '八']
 SETS4 = ['一', '二', '三', '四']
+
+CHAO_SECS = [
+    ('sec-01', '01 注意事项', '阅卷·判卷分'),
+    ('sec-02', '02 抄材料', '抄什么·怎么抄'),
+    ('sec-03', '03 水字数', '帽子·13 维导图'),
+    ('sec-13', '13 维表述', '每格 3 句'),
+    ('sec-how', '怎么做', '区联分展勿'),
+    ('sec-tpl', '万能模版', '4 段·可复制'),
+]
+
+YIYEYE_LINKS = [
+    ('#contents', '目录总览', '100 知识点', True),
+    ('#sec-1', '马原', '001–036', False),
+    ('#sec-2', '史纲', '037–094', False),
+    ('#sec-3', '其他', '095–100', False),
+    ('/politics/kp347', '配套刷题', '347 题 →', False),
+]
+
+KP347_LINKS = [
+    ('#contents', '目录总览', '15 章·347 题', True),
+    ('#sec-ch01', '马原', '110 题', False),
+    ('#sec-ch06', '史纲', '235 题', False),
+    ('#sec-ch15', '其他', '2 题', False),
+    ('/politics/yiyeye', '知识点手册', '对照翻阅 →', False),
+]
+
+JIETI_LINKS = [
+    ('#contents', '目录总览', '73 考点·133 题', True),
+    ('#sec-1', '解题思维', '001–003', False),
+    ('#sec-2', '命题手法', '004–009', False),
+    ('#sec-3', '墓碑词', '010–073', False),
+    ('#sec-q1', '遴选题', '133 题', False),
+    ('#sec-kw', '关键词索引', '速查表', False),
+    ('/politics/panduan', '判断对错', '329 条 →', False),
+]
+
+PANDUAN_LINKS = [
+    ('#contents', '判断对错练习', '329 条自测', True),
+    ('/politics/jieti', '解题方法手册', '查看原文 →', False),
+    ('/politics/kp347', '知识点 347 题', '配套刷题 →', False),
+]
 
 BAR_START = '<div class="pbar">'
 BAR_END = '</div></div></div></div>'
@@ -75,16 +116,6 @@ def set_row(prefix, title_prefix, sets, cur_set, with_memo=False):
     return ''.join(out)
 
 
-CHAO_SECS = [
-    ('sec-01', '01 注意事项', '阅卷·判卷分'),
-    ('sec-02', '02 抄材料', '抄什么·怎么抄'),
-    ('sec-03', '03 水字数', '帽子·13 维导图'),
-    ('sec-13', '13 维表述', '每格 3 句'),
-    ('sec-how', '怎么做', '区联分展勿'),
-    ('sec-tpl', '万能模版', '4 段·可复制'),
-]
-
-
 def chao_row():
     out = []
     for idx, (sid, label, sub) in enumerate(CHAO_SECS):
@@ -96,12 +127,25 @@ def chao_row():
     return ''.join(out)
 
 
+def links_row(items):
+    out = []
+    for href, label, sub, is_on in items:
+        on = ' on' if is_on else ''
+        cur = ' aria-current="true"' if is_on else ''
+        out.append(f'<a class="pyear{on}" href="{href}"{cur}>{label}<span class="y-st">{sub}</span></a>')
+    return ''.join(out)
+
+
 def build_bar(kind, cur, tool_act):
-    """kind: 'year' | 'xiao8' | 'xiao4' | 'chao'；cur：当前年份、套卷号或 'memo'/'daya'；tool_act：'scores'/'records'/None"""
-    on_year = kind == 'year'
+    """kind: 'year' | 'xiao8' | 'xiao4' | 'chao' | 'yiyeye' | 'kp347' | 'jieti' | 'panduan'"""
+    on_year = kind == 'year' and tool_act is None
     on_x8 = kind == 'xiao8'
     on_x4 = kind == 'xiao4'
     on_chao = kind == 'chao'
+    on_yy = kind == 'yiyeye'
+    on_kp = kind == 'kp347'
+    on_jt = kind == 'jieti'
+    on_pd = kind == 'panduan'
 
     sec_pol = chip('政治真题', '17 套', '/politics/', on_year, aria=on_year and cur is not None)
     sec_x8 = chip(
@@ -117,19 +161,16 @@ def build_bar(kind, cur, tool_act):
         x4_href = f'/politics/xiao4-{cur}'
     else:
         x4_href = '/politics/xiao4-1'
-    sec_x4 = chip(
-        '肖四模拟', '4 套',
-        x4_href,
-        on_x4, aria=on_x4,
-    )
+    sec_x4 = chip('肖四模拟', '4 套', x4_href, on_x4, aria=on_x4)
     sec_chao = chip('抄材料', '讲义', '/politics/chao-cailiao', on_chao, aria=on_chao)
-    sec_kp = chip('知识点手册', '一页纸', '/library/政治/一页纸.html', False)
-    sec_jieti = chip('解题方法手册', '一页纸', '/library/政治/解题手册', False)
+    sec_yy = chip('知识点手册', '一页纸', '/politics/yiyeye', on_yy, aria=on_yy)
+    sec_kp = chip('知识点习题', '347 题', '/politics/kp347', on_kp, aria=on_kp)
+    sec_jt = chip('解题方法手册', '一页纸', '/politics/jieti', on_jt, aria=on_jt)
 
     tools = (
         tool('成绩台账', '/politics/scores', tool_act == 'scores')
         + tool('练习记录', '/politics/records.html', tool_act == 'records')
-        + tool('判断题', '/library/政治/判断题')
+        + tool('判断题', '/politics/panduan', on_pd or tool_act == 'panduan')
     )
 
     if on_x8:
@@ -141,14 +182,26 @@ def build_bar(kind, cur, tool_act):
     elif on_chao:
         years = chao_row()
         label = '讲义章节'
+    elif on_yy:
+        years = links_row(YIYEYE_LINKS)
+        label = '知识点手册分区'
+    elif on_kp:
+        years = links_row(KP347_LINKS)
+        label = '知识点习题分区'
+    elif on_jt:
+        years = links_row(JIETI_LINKS)
+        label = '解题方法手册分区'
+    elif on_pd:
+        years = links_row(PANDUAN_LINKS)
+        label = '判断对错练习导航'
     else:
-        years = year_row(cur if on_year else None)
+        years = year_row(cur if kind == 'year' else None)
         label = '年份'
 
     return (
         f'{BAR_START}<div class="pbar-in">'
         f'<div class="pmods" aria-label="板块">'
-        f'<div class="pmodgroup">{sec_pol}{sec_x8}{sec_x4}{sec_chao}{sec_kp}{sec_jieti}</div>'
+        f'<div class="pmodgroup">{sec_pol}{sec_x8}{sec_x4}{sec_chao}{sec_yy}{sec_kp}{sec_jt}</div>'
         f'<div class="pmodgroup pmodgroup--tools">{tools}</div>'
         f'</div>'
         f'<div class="pbar-years"><div class="pyears" aria-label="{label}">{years}</div></div>'
@@ -160,6 +213,14 @@ def current_page(name: str):
     """返回 (kind, cur, tool_act)"""
     if name == 'chao-cailiao.html':
         return 'chao', None, None
+    if name == 'yiyeye.html':
+        return 'yiyeye', None, None
+    if name == 'kp347.html':
+        return 'kp347', None, None
+    if name == 'jieti.html':
+        return 'jieti', None, None
+    if name == 'panduan.html':
+        return 'panduan', None, 'panduan'
     if name == 'xiao4-memo.html':
         return 'xiao4', 'memo', None
     if name == 'xiao4-daya.html':
