@@ -1,0 +1,303 @@
+{
+ "id": "gw4s1-1",
+ "name": "郭伟四套卷（数一）· 卷一",
+ "source": "2027 郭伟冲刺四套卷（数一）",
+ "subject": 1,
+ "paperPdf": "/Users/feikntn111/Desktop/考研数学资料/27 郭伟冲刺 4 套卷/2027郭伟冲刺四套卷数一（卷一）.pdf",
+ "solPdf": "/Users/feikntn111/Desktop/考研数学资料/27 郭伟冲刺 4 套卷/2027郭伟冲刺四套卷数一（卷一）解析.pdf",
+ "questions": [
+  {
+   "n": 1,
+   "type": "选择",
+   "stem": "已知函数 $z = z(x,y)$ 由方程 $2x - 2z = e^{2y + 2z}$ 所确定，则（ ）",
+   "options": [
+    "$\\frac{\\partial z}{\\partial x} -\\frac{\\partial z}{\\partial y} = 1$",
+    "$\\frac{\\partial z}{\\partial x} -\\frac{\\partial z}{\\partial y} = 3$",
+    "$\\frac{\\partial z}{\\partial x} -\\frac{\\partial z}{\\partial y} = 2$",
+    "$\\frac{\\partial z}{\\partial x} -\\frac{\\partial z}{\\partial y} = 4$"
+   ],
+   "answer": "A",
+   "analysis": "对方程 $2x - 2z = e^{2y + 2z}$ 微分得 $2dx - 2dz = e^{2y + 2z}(2dy + 2dz)$ 整理得 $dz = \\frac{2}{2(e^{2y + 2z} + 1)} dx + \\frac{-2e^{2y + 2z}}{2(e^{2y + 2z} + 1)} dy$ 故 $\\frac{\\partial z}{\\partial x} -\\frac{\\partial z}{\\partial y} = \\frac{2}{2(e^{2y + 2z} + 1)} -\\frac{-2e^{2y + 2z}}{2(e^{2y + 2z} + 1)} = 1$",
+   "module": "高数",
+   "topic": "隐函数求导",
+   "level": "常规"
+  },
+  {
+   "n": 2,
+   "type": "选择",
+   "stem": "幂级数 $\\sum_{n = 1}^{\\infty}\\left[\\frac{3 + (-1)^n}{4}\\right]^n\\left(\\frac{x}{2}\\right)^{2n}$ 的收敛域为（ ）",
+   "options": [
+    "[-2,2]",
+    "[-1,1]",
+    "(-2,2)",
+    "(-1,1)"
+   ],
+   "answer": "C",
+   "analysis": "$\\sum_{n = 1}^{\\infty}\\left[\\frac{3 + (-1)^n}{4}\\right]^n\\left(\\frac{x}{2}\\right)^{2n} = \\sum_{n = 1}^{\\infty}\\left(\\frac{x}{2}\\right)^{4n} + \\sum_{n = 1}^{\\infty}\\left(\\frac{1}{2}\\right)^{2n - 1}\\left(\\frac{x}{2}\\right)^{4n - 2}$ 幂级数 $\\sum_{n = 1}^{\\infty}\\left(\\frac{x}{2}\\right)^{4n}$ 收敛域为(-2,2)\n幂级数 $\\sum_{n = 1}^{\\infty}\\left(\\frac{1}{2}\\right)^{2n - 1}\\left(\\frac{x}{2}\\right)^{4n - 2} = \\sum_{n = 1}^{\\infty}u_n$ ， $\\frac{u_{n + 1}}{u_n} = \\left(\\frac{1}{2}\\right)^2\\left(\\frac{x}{2}\\right)^4$ 令 $\\lim_{n\\to \\infty}\\left|\\frac{u_{n + 1}}{u_n}\\right| < 1$ ， $\\frac{x^4}{64} < 1$ ，故 $|x| < 2\\sqrt{2}$\n\n综上所述，幂级数 $\\sum_{n=1}^{\\infty}\\left[\\frac{3+(-1)^n}{4}\\right]^n\\left(\\frac{x}{2}\\right)^{2n}$ 的收敛域为 $(-2,2)$ ，应选C\n\n【注】本题题源：2026年数学一2题",
+   "module": "高数",
+   "topic": "幂级数收敛域",
+   "level": "中档"
+  },
+  {
+   "n": 3,
+   "type": "选择",
+   "stem": "设函数 $f(x) = \\begin{cases} xe^x, & x \\leq 0 \\\\ x^x - 1, & x > 0 \\end{cases}$ ，则正确的个数是（）①函数 $f(x)$ 存在2个极大值，1个极小值；②函数 $f(x)$ 存在1个极大值，2个极小值；③方程 $f(x) - k = 0$ 恰有1个实根的充分必要条件是 $k = -\\frac{1}{e}$ 或 $k > 0$ .",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "C",
+   "analysis": "$\\lim_{x\\to0^{+}}(x^{x}-1)=\\lim_{x\\to0^{-}}xe^{x}=f(0)=0$ ，故 $f(x)$ 在0处连续\n因为 $f'(x)=\\left\\{\\begin{aligned}(x+1)e^{x},&x<0\\\\ x^{x}\\ln(ex),&x>0\\end{aligned}\\right.$ ，所以\nx<-1时 $f'(x)<0$ ， $f(x)$ 递减； $-1\\leq x<0$ 时， $f'(x)\\geq0$ ， $f(x)$ 递增 $0<x<\\frac{1}{e}$ 时， $f'(x)<0$ ， $f(x)$ 递减； $x\\geq\\frac{1}{e}$ 时 $f'(x)\\geq0$ ， $f(x)$ 递增\n故 $f(x)$ 存在 2 个极小值和 1 个极大值\n第1个极小值为 $f(-1)=-\\frac{1}{e}$ ，第2个极小值为 $f\\left(\\frac{1}{e}\\right)=e^{-\\frac{1}{e}}-1$ 由不等式关系 $x \\neq 0$ 时 $e^{x} - 1 > x$ 知 $f\\left(\\frac{1}{e}\\right) > f(-1)$ ，极大值为 $f(0)=0$ 另一方面 $\\lim_{x\\to-\\infty}f(x)=0,\\quad\\lim_{x\\to+\\infty}f(x)=+\\infty$ 故 $f(x)$ 示意图为\n\n<fig>figs/mock/gw4s1-1-q3-sol-3ad5de05.jpg</fig>\n\n那么 $f(x) - k = 0$ 恰有1个实根的充分必要条件是 $k = -\\frac{1}{e}$ 或 $k > 0$ 故①错误，②③均正确，应选C\n\n【注】本题题源：2019年数学二/三15题",
+   "module": "高数",
+   "topic": "单调性与极值",
+   "level": "中档"
+  },
+  {
+   "n": 4,
+   "type": "选择",
+   "stem": "设函数 $Q(x,y)=\\frac{y-x}{x^{2}}$ ，如果对于右半平面 $(x>0)$ 内任意有向光滑封闭曲线 C 都有 $\\oint_{C}P(x,y)dx-Q(x,y)dy=0$ ，那么函数 $P(x,y)$ 可取为（）",
+   "options": [
+    "$\\frac{xy-y^{2}}{x^{3}}$",
+    "$\\frac{1}{y}+\\frac{y^{2}-xy}{x^{2}}$",
+    "$\\frac{1}{x-1}+\\frac{xy-y^{2}}{x^{3}}$",
+    "$\\frac{1}{x}+\\frac{y^{2}-xy}{x^{3}}$"
+   ],
+   "answer": "D",
+   "analysis": "函数 $P(x,y)$ 应在右半平面具有一阶连续偏导数\n并且 $\\frac{\\partial P(x,y)}{\\partial y}=\\frac{\\partial[-Q(x,y)]}{\\partial x}$ ，那么 $\\frac{\\partial P}{\\partial y}=\\frac{2y-x}{x^{3}}$ 于是 $P(x,y)=\\frac{y^{2}-xy}{x^{3}}+C(x)$ ， $C(x)$ 是定义域为 $(0,+\\infty)$ 的一元可导函数\n对比选项知，应选 D\n\n【注】本题题源：2019年数学一4题",
+   "module": "高数",
+   "topic": "曲线积分与路径无关",
+   "level": "常规"
+  },
+  {
+   "n": 5,
+   "type": "选择",
+   "stem": "设矩阵 $A = \\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 3 & a \\\\ 1 & 9 & a^2 \\end{pmatrix}$ ， $b = \\begin{pmatrix} 1 \\\\ d \\\\ d^2 \\end{pmatrix}$ ，若集合 $\\Omega = \\{1,3\\}$ ，则线性方程组 $Ax = b$ 有无穷多解的充分必要条件为（）",
+   "options": [
+    "$a\\notin \\Omega$ ， $d\\notin \\Omega$",
+    "$a\\notin \\Omega$ ， $d\\in \\Omega$",
+    "$a\\in \\Omega$ ， $d\\notin \\Omega$",
+    "$a\\in \\Omega$ ， $d\\in \\Omega$"
+   ],
+   "answer": "D",
+   "analysis": "线性方程组 $Ax=b$ 有无穷多解的充分必要条件是 $r(A)=r(A,b)\\leq2$\n$$(A, b) = \\left(\\begin{array}{c c c c}1&1&1&1\\\\1&3&a&d\\\\1&9&a ^ {2}&d ^ {2}\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c}1&1&1&1\\\\0&2&a - 1&d - 1\\\\0&8&a ^ {2} - 1&d ^ {2} - 1\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c}1&1&1&1\\\\0&2&a - 1&d - 1\\\\0&0&(a - 1) (a - 3)&(d - 1) (d - 3)\\end{array}\\right)$$\n当 $a \\in \\Omega$ ， $d \\in \\Omega$ 时，方程组 $Ax = b$ 有无穷多解，应选D.\n\n【注】本题题源：2015年数学一/三5题/数学二7题",
+   "module": "线代",
+   "topic": "线性方程组解的判定",
+   "level": "常规"
+  },
+  {
+   "n": 6,
+   "type": "选择",
+   "stem": "已知数列 $\\left\\{x_{n}\\right\\}$ ， $\\left\\{y_{n}\\right\\}$ 首项分别为 $x_{0}=1,\\quad y_{0}=2$ ，且 $\\left\\{\\begin{aligned}x_{n}&=x_{n-1}+2y_{n-1}\\\\ y_{n}&=2x_{n-1}+y_{n-1}\\end{aligned}\\right.$ ， $n=1,2,\\cdots$ ，记 $\\boldsymbol{\\alpha}_{n}=\\begin{pmatrix}x_{n}\\\\y_{n}\\end{pmatrix}$ ，矩阵A满足 $\\boldsymbol{\\alpha}_{n}=A\\boldsymbol{\\alpha}_{n-1}$ ，则 $x_{2n}+y_{2n}=$ （）",
+   "options": [
+    "$3^{2n+1}+n-1$",
+    "$3^{2n+1}$",
+    "$3^{2n}+18$",
+    "$3^{2n+2}-54$"
+   ],
+   "answer": "B",
+   "analysis": "$\\begin{pmatrix}x_{n}\\\\y_{n}\\end{pmatrix}=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}\\begin{pmatrix}x_{n-1}\\\\y_{n-1}\\end{pmatrix},\\text{令}A=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix},\\text{则}$ $\\boldsymbol{\\alpha}_{n}=A\\boldsymbol{\\alpha}_{n-1}=A^{n}\\boldsymbol{\\alpha}_{0}=A^{n}\\begin{pmatrix}1\\\\2\\end{pmatrix},\\quad\\begin{pmatrix}x_{2n}\\\\y_{2n}\\end{pmatrix}=A^{2n}\\begin{pmatrix}1\\\\2\\end{pmatrix}$ 令 $|\\lambda E-A|=\\begin{vmatrix}\\lambda-1&-2\\\\-2&\\lambda-1\\end{vmatrix}=(\\lambda+1)(\\lambda-3)=0,\\text{得}\\lambda_{1}=-1,\\lambda_{2}=3$ 由 $(\\lambda_{1}E-A)x=0,$ 取 $\\xi_{1}=\\begin{pmatrix}1\\\\-1\\end{pmatrix}$ 由 $(\\lambda_{2}E-A)x=0,$ 取 $\\xi_{2}=\\begin{pmatrix}1\\\\1\\end{pmatrix}$ 于是 $A\\xi_{1}=-\\xi_{1},\\quad A\\xi_{2}=3\\xi_{2},$ 由线性方程组的知识可知 $\\boldsymbol{\\alpha}_{0}=\\begin{pmatrix}1\\\\2\\end{pmatrix}=-\\frac{1}{2}\\xi_{1}+\\frac{3}{2}\\xi_{2}$ 从而 $x_{2n}+y_{2n}=(1-1)\\begin{pmatrix}x_{2n}\\\\y_{2n}\\end{pmatrix}=\\xi_{2}^{T}\\begin{pmatrix}x_{2n}\\\\y_{2n}\\end{pmatrix}=\\xi_{2}^{T}A^{2n}\\begin{pmatrix}1\\\\2\\end{pmatrix}=\\xi_{2}^{T}A^{2n}\\left(-\\frac{1}{2}\\xi_{1}+\\frac{3}{2}\\xi_{2}\\right)$ 因为 $A^{2n}\\left(-\\frac{1}{2}\\xi_{1}+\\frac{3}{2}\\xi_{2}\\right)=-\\frac{\\xi_{1}}{2}+\\frac{3^{2n+1}}{2}\\xi_{2},\\quad\\xi_{2}^{T}\\xi_{1}=0,\\quad\\xi_{2}^{T}\\xi_{2}=2$\n\n所以 $x_{2n} + y_{2n} = \\xi_2^T\\left(-\\frac{\\xi_1}{2} +\\frac{3^{2n + 1}}{2}\\xi_2\\right) = 3^{2n + 1}$ ，应选B\n\n【注】本题题源：2024年数学一21题",
+   "module": "线代",
+   "topic": "矩阵相似对角化",
+   "level": "难题"
+  },
+  {
+   "n": 7,
+   "type": "选择",
+   "stem": "设二次型 $f(x_{1},x_{2},x_{3})$ 在正交变换 $\\pmb {x} = \\pmb{P}\\pmb{y}$ 下的标准形为 $2y_{1}^{2} - y_{2}^{2} - y_{3}^{2}$ ，其中 $\\pmb {P} = (\\pmb {e}_1,\\pmb {e}_2,\\pmb {e}_3)$ 若 $\\pmb {Q} = \\left(\\frac{1}{\\sqrt{2}} (\\pmb {e}_2 + \\pmb {e}_3),\\pmb {e}_1,\\frac{1}{\\sqrt{2}} (\\pmb {e}_2 - \\pmb {e}_3)\\right)$ ，则 $f(x_{1},x_{2},x_{3})$ 在正交变换 $\\pmb {x} = \\pmb{Q}\\pmb{y}$ 下的标准形为（ ）",
+   "options": [
+    "$-y_1^2 +2y_2^2 -y_3^2$",
+    "$2y_{1}^{2} + y_{2}^{2} - y_{3}^{2}$",
+    "$2y_{1}^{2} - y_{2}^{2} - y_{3}^{2}$",
+    "$2y_{1}^{2} + y_{2}^{2} + y_{3}^{2}$"
+   ],
+   "answer": "A",
+   "analysis": "依题知 $e_{1},e_{2},e_{3}$ 是分别属于特征值2,-1,-1的特征向量所以 $\\frac{1}{\\sqrt{2}}(e_{2}+e_{3}),e_{1},\\frac{1}{\\sqrt{2}}(e_{2}-e_{3})$ 是分别属于特征值-1,2,-1的特征向量 $f(x_{1},x_{2},x_{3})\\xlongequal{x=Qy}=-y_{1}^{2}+2y_{2}^{2}-y_{3}^{2}$ ，应选A",
+   "module": "线代",
+   "topic": "正交变换与标准形",
+   "level": "常规"
+  },
+  {
+   "n": 8,
+   "type": "选择",
+   "stem": "设 A, B 为随机事件，且 $0 < P(A) < 1$ ， $0 < P(B) < 1$ ，下列命题中错误的是（）",
+   "options": [
+    "若 A, B 相互独立，则 $P(\\overline{A}|B) = P(\\overline{A})$",
+    "若 $P(A|B) > P(A)$ ，则 $P(AB) > P(A)P(B)$",
+    "若 $P(A|B) > P(A|\\overline{B})$ ，则 $P(A) > P(A|B)$",
+    "若 $P(A|A \\cup B) > P(\\overline{A}|A \\cup B)$ ，则 $P(A) > P(B) - P(AB)$"
+   ],
+   "answer": "C",
+   "analysis": "选项A，若 $A,B$ 独立，则 $P(AB) = P(A)P(B)$\n\n而 $P\\left(\\overline{A} |B\\right) = \\frac{P\\left(\\overline{A} B\\right)}{P(B)} = \\frac{P(B) - P(AB)}{P(B)}$ ，于是 $P\\left(\\overline{A} |B\\right) = 1 - P(A) = P(\\overline{A})$ ，A为真命题选项B，若 $P(A|B) > P(A)$ ，则 $\\frac{P(AB)}{P(B)} > P(A)$ ， $P(AB) > P(A)P(B)$ ，B为真命题\n选项D，若 $P(A|A \\cup B) > P(\\overline{A}|A \\cup B)$ ，则 $\\frac{P(A)}{P(A \\cup B)} > \\frac{P(\\overline{A}B)}{P(A \\cup B)}$ ， $P(A) > P(\\overline{A}B)$ 因为 $P(\\overline{A}B) = P(B) - P(AB)$ ，所以 $P(A) > P(B) - P(AB)$ ，D为真命题\n选项C，若 $P(A|B) > P(A|\\overline{B})$ ，则 $\\frac{P(AB)}{P(B)} > \\frac{P(A\\overline{B})}{P(\\overline{B})}$ ， $\\frac{P(AB)}{P(B)} > \\frac{P(A) - P(AB)}{1 - P(B)}$ 化简得 $P(AB) > P(A)P(B)$ ，即 $P(A) < P(A|B)$ ，C为假命题，应选C",
+   "module": "概率",
+   "topic": "条件概率与独立性",
+   "level": "中档"
+  },
+  {
+   "n": 9,
+   "type": "选择",
+   "stem": "设 $(X_{1}, Y_{1}), (X_{2}, Y_{2}), \\cdots, (X_{n}, Y_{n})$ 为来自某二维总体的简单随机样本，满足 $E(X)=D(X)=\\lambda_{1}$ ， $E(Y)=D(Y)=\\lambda_{2}$ ，X与Y的相关系数是 $\\rho$ ，令 $\\theta=\\lambda_{1}+\\lambda_{2}$ ， $\\overline{X}=\\frac{1}{n}\\sum_{i=1}^{n}X_{i}$ ， $\\overline{Y}=\\frac{1}{n}\\sum_{i=1}^{n}Y_{i}$ ， $\\hat{\\theta}=\\overline{X}+\\overline{Y}$ ，则（）",
+   "options": [
+    "$\\hat{\\theta}$ 不是 $\\theta$ 的无偏估计， $D(\\hat{\\theta})=\\frac{\\lambda_{1}+\\lambda_{2}}{n}$",
+    "$\\hat{\\theta}$ 是 $\\theta$ 的无偏估计， $D(\\hat{\\theta})=\\frac{\\lambda_{1}+\\lambda_{2}+2\\rho\\sqrt{\\lambda_{1}\\lambda_{2}}}{n}$",
+    "$\\hat{\\theta}$ 不是 $\\theta$ 的无偏估计， $D\\left(\\hat{\\theta}\\right) = \\frac{\\lambda_1 + \\lambda_2 + 2\\rho\\sqrt{\\lambda_1\\lambda_2}}{n}$",
+    "$\\hat{\\theta}$ 是 $\\theta$ 的无偏估计， $D\\left(\\hat{\\theta}\\right) = \\frac{\\lambda_1 + \\lambda_2}{n}$"
+   ],
+   "answer": "B",
+   "analysis": "$$E (\\hat {\\theta}) = E (\\overline {{{X}}}) + E (\\overline {{{Y}}}) = \\frac {1}{n} E \\left(\\sum_ {i = 1} ^ {n} X _ {i}\\right) + \\frac {1}{n} E \\left(\\sum_ {i = 1} ^ {n} Y _ {i}\\right) = E (X) + E (Y) = \\lambda_ {1} + \\lambda_ {2} \\\\ E (\\hat {\\theta}) = \\theta$$\n(2) $D(\\hat{\\theta}) = D(\\overline{X} +\\overline{Y}) = D(\\overline{X}) + D(\\overline{Y}) + 2Cov(\\overline{X},\\overline{Y})$\n$$D (\\overline {{X}}) = \\frac {1}{n} D (X) = \\frac {\\lambda_ {1}}{n}, \\quad D (\\overline {{Y}}) = \\frac {1}{n} D (Y) = \\frac {\\lambda_ {2}}{n}$$\n$Cov\\left(\\overline{X},\\overline{Y}\\right)=\\frac{1}{n^{2}}Cov\\left(\\sum_{i=1}^{n}X_{i},\\sum_{i=1}^{n}Y_{i}\\right)=\\frac{1}{n^{2}}\\cdot nCov(X,Y)=\\frac{1}{n}\\rho\\sqrt{D(X)D(Y)}=\\frac{\\rho}{n}\\sqrt{\\lambda_{1}\\lambda_{2}}$ 综上 $D(\\hat{\\theta})=\\frac{\\lambda_{1}+\\lambda_{2}+2\\rho\\sqrt{\\lambda_{1}\\lambda_{2}}}{n}$ ，应选 B",
+   "module": "概率",
+   "topic": "无偏估计与数字特征",
+   "level": "中档"
+  },
+  {
+   "n": 10,
+   "type": "选择",
+   "stem": "设 $X_{1}, X_{2}, \\cdots, X_{25}$ 是来自总体 $N(\\mu, 9)$ 的简单随机样本，考虑假设检验问题： $H_{0}: \\mu \\leq 8$ ， $H_{1}: \\mu > 8$ ， $\\Phi(x)$ 表示标准正态分布函数，若该检验问题的拒绝域为 $W = \\left\\{ \\overline{X} \\geq 9 \\right\\}$ ，其中 $\\overline{X} = \\frac{1}{25} \\sum_{i=1}^{25} X_{i}$ ，则 $\\mu = 9.9$ 时，该检验犯第二类错误的概率为（）",
+   "options": [
+    "$1 - \\Phi(0.5)$",
+    "$1 - \\Phi(1)$",
+    "$1 - \\Phi(1.5)$",
+    "$1 - \\Phi(2)$"
+   ],
+   "answer": "C",
+   "analysis": "依题有 $\\overline{X} \\sim N\\left(\\mu, \\frac{9}{25}\\right)$ ， $\\frac{\\overline{X} - \\mu}{3/5} \\sim N(0,1)$ 那么犯第二类错误的概率为 $P\\left\\{\\frac{\\overline{X}-9.9}{3/5}<\\frac{9-9.9}{3/5}\\right\\}=P\\left\\{\\frac{\\overline{X}-9.9}{3/5}<-1.5\\right\\}$ $P\\left\\{\\frac{\\overline{X}-9.9}{3/5}<\\frac{9-9.9}{3/5}\\right\\}=\\Phi(-1.5)=1-\\Phi(1.5)$ ，应选 C\n\n【注】本题题源：2021年数学一10题",
+   "module": "概率",
+   "topic": "假设检验与第二类错误",
+   "level": "常规"
+  },
+  {
+   "n": 11,
+   "type": "填空",
+   "stem": "当 $x\\to 0$ 时，函数 $f(x) = ax + bx^{2} + \\ln (1 + 2x)$ 与 $g(x) = e^{2x^2} - 1 + \\sin x^2$ 是等价无穷小，则 $ab = \\underline{\\qquad\\quad}$",
+   "options": null,
+   "answer": "$-10$",
+   "analysis": "因为 $x \\to 0$ 时，\n$$e ^ {x} - 1 = x + \\frac {x ^ {2}}{2} + o (x ^ {2}), \\quad \\sin x = x - \\frac {x ^ {3}}{6} + o (x ^ {3}), \\quad \\ln (1 + x) = x - \\frac {x ^ {2}}{2} + o (x ^ {2})$$\n所以 $e^{2x^2} - 1 = 2x^2 + 2x^4 + o(x^4)$ ， $\\sin x^2 = x^2 - \\frac{x^6}{6} + o(x^6)$ ， $\\ln (1 + 2x) = 2x - 2x^2 + o(x^2)$\n$$g (x) = 3 x ^ {2} + o \\left(x ^ {2}\\right), f (x) = a x + b x ^ {2} + 2 x - 2 x ^ {2} + o \\left(x ^ {2}\\right) = (a + 2) x + (b - 2) x ^ {2} + o \\left(x ^ {2}\\right)$$\n又因为 $\\lim_{x\\to 0}\\frac{f(x)}{g(x)} = 1$ ，所以 $a = -2$ ， $b - 2 = 3$ ， $ab = -10$",
+   "module": "高数",
+   "topic": "等价无穷小",
+   "level": "中档"
+  },
+  {
+   "n": 12,
+   "type": "填空",
+   "stem": "曲面 $z = x + y + \\ln \\left(1 + x^2 +\\sin y^2\\right)$ 在点 $(0,0,0)$ 处的切平面方程为",
+   "options": null,
+   "answer": "$x + y - z = 0$",
+   "analysis": "记 $F(x,y,z)=x+y+\\ln\\left(1+x^{2}+\\sin y^{2}\\right)-z$\n$$F _ {x} ^ {\\prime} = 1 + \\frac {2 x}{1 + x ^ {2} + \\sin y ^ {2}}, F _ {y} ^ {\\prime} = 1 + \\frac {2 y \\cos y ^ {2}}{1 + x ^ {2} + \\sin y ^ {2}}, F _ {z} ^ {\\prime} = - 1 \\\\ F _ {x} ^ {\\prime} (0, 0, 0) = 1, \\quad F _ {y} ^ {\\prime} (0, 0, 0) = 1, \\quad F _ {z} ^ {\\prime} (0, 0, 0) = - 1$$\n曲面 $z = z(x,y)$ 在点 $(0,0,0)$ 的法向量取 $\\pmb {n} = (1,1, - 1)$\n\n所求切平面方程为 $x + y - z = 0$",
+   "module": "高数",
+   "topic": "曲面切平面方程",
+   "level": "常规"
+  },
+  {
+   "n": 13,
+   "type": "填空",
+   "stem": "数项级数 $\\sum_{n = 1}^{\\infty}\\frac{1}{2n - 1}\\left(\\frac{1}{2}\\right)^{2n - 1} =$",
+   "options": null,
+   "answer": "$\\frac{1}{2} \\ln 3$",
+   "analysis": "方法一：因为 $|x| < 1$ 时， $\\ln (1 + x) = \\sum_{n=1}^{\\infty} (-1)^{n-1} \\frac{x^n}{n}$ ， $-\\ln (1 - x) = \\sum_{n=1}^{\\infty} \\frac{x^n}{n}$\n$$\\ln \\frac {1 + x}{1 - x} = \\sum_ {n = 1} ^ {\\infty} (- 1) ^ {n - 1} \\frac {x ^ {n}}{n} + \\sum_ {n = 1} ^ {\\infty} \\frac {x ^ {n}}{n} = \\sum_ {n = 1} ^ {\\infty} \\frac {2 x ^ {2 n - 1}}{2 n - 1}, \\quad \\sum_ {n = 1} ^ {\\infty} \\frac {x ^ {2 n - 1}}{2 n - 1} = \\frac {1}{2} \\ln \\frac {1 + x}{1 - x}$$\n令 $x = \\frac{1}{2}$ ，则 $\\sum_{n=1}^{\\infty}\\frac{1}{(2n - 1)2^{2n - 1}} = \\frac{1}{2}\\ln 3$\n\n方法二：记 $S(x) = \\sum_{n=1}^{\\infty}\\frac{x^{2n-1}}{2n - 1},\\quad |x| < 1,\\quad S'(x) = \\sum_{n=1}^{\\infty}x^{2n - 2} = \\frac{1}{1 - x^2},\\quad S(0) = 0$\n\n那么 $S(x) = S(0) + \\int_0^x S'(t)dt = \\int_0^x\\frac{1}{1 - t^2} dt = \\frac{1}{2}\\ln \\frac{1 + x}{1 - x}$\n\n所以 $\\sum_{n=1}^{\\infty} \\frac{1}{(2n-1)2^{2n-1}} = S\\left(\\frac{1}{2}\\right) = \\frac{1}{2} \\ln 3$",
+   "module": "高数",
+   "topic": "数项级数求和",
+   "level": "中档"
+  },
+  {
+   "n": 14,
+   "type": "填空",
+   "stem": "设 L 为球面 $x^{2} + y^{2} + z^{2} = 4$ 与平面 $x + y + z = 1$ 的交线，则 $\\oint_{L} xy ds =$ $\\underline{\\qquad\\quad}$",
+   "options": null,
+   "answer": "$-\\pi\\sqrt{\\frac{11}{3}}$",
+   "analysis": "球心(0,0,0)到平面的距离 $d = \\frac{1}{\\sqrt{3}}$ ，曲线 $L$ 半径 $r = \\sqrt{4 - d^2} = \\sqrt{\\frac{11}{3}}$ 曲线 $\\oint_{L}xyds = \\frac{1}{6}\\oint_{L}(2xy + 2yz + 2zx)ds = \\frac{1}{6}\\oint_{L}\\left[(x + y + z)^{2} - (x^{2} + y^{2} + z^{2})\\right]ds$ $= \\frac{1}{6}\\oint_{L}(-3)ds = -\\frac{1}{2}\\oint_{L}ds = \\left(-\\frac{1}{2}\\right)\\cdot 2\\pi \\sqrt{\\frac{11}{3}} = -\\pi \\sqrt{\\frac{11}{3}}$\n\n【注】本题题源：2018年数学一12题",
+   "module": "高数",
+   "topic": "第一型曲线积分",
+   "level": "常规"
+  },
+  {
+   "n": 15,
+   "type": "填空",
+   "stem": "已知矩阵 A 和 $E + A$ 可逆，其中 E 为单位矩阵，若矩阵 B 满足 $\\left[E - (E + A)^{-1}\\right]B = A$ ，则 $B - A =$ $\\underline{\\qquad\\quad}$",
+   "options": null,
+   "answer": "$E$",
+   "analysis": "$\\left[E - (E + A)^{-1}\\right]B = A$ 两边同时左乘 $E + A$ 得 $(E + A - E)B = (E + A)A$\n$$\\boldsymbol {B} = \\boldsymbol {A} ^ {- 1} (\\boldsymbol {E} + \\boldsymbol {A}) \\boldsymbol {A}, \\quad \\boldsymbol {B} - \\boldsymbol {A} = \\boldsymbol {A} ^ {- 1} (\\boldsymbol {E} + \\boldsymbol {A}) \\boldsymbol {A} - \\boldsymbol {A} = (\\boldsymbol {A} ^ {- 1} + \\boldsymbol {E}) \\boldsymbol {A} - \\boldsymbol {A} = \\boldsymbol {E} + \\boldsymbol {A} - \\boldsymbol {A} = \\boldsymbol {E}$$",
+   "module": "线代",
+   "topic": "矩阵运算",
+   "level": "常规"
+  },
+  {
+   "n": 16,
+   "type": "填空",
+   "stem": "设随机试验每次成功的概率为 p，现进行 3 次独立重复试验，在至少成功 1 次的条件下，3 次试验全部成功的概率为 $\\frac{1}{7}$ ，则 $p =$ $\\underline{\\qquad\\quad}$",
+   "options": null,
+   "answer": "$\\frac{1}{2}$",
+   "analysis": "依题可得方程 $\\frac{p^3}{1 - (1 - p)^3} = \\frac{1}{7}$ ，整理得 $p(2p^2 + p - 1) = 0$ 由 $0 < p < 1$ ，解得 $p = \\frac{1}{2}$\n\n【注】本题题源：2024年数学一/三16题",
+   "module": "概率",
+   "topic": "条件概率",
+   "level": "常规"
+  },
+  {
+   "n": 17,
+   "type": "解答",
+   "stem": "设 $f(x)$ 在[0,1]连续，记 $A = \\int_0^1 f(x)dx$ ，且满足 $f(x) - a\\int_1^x f(y)f(y - x)dy = 1$（1）证明： $\\int_0^1\\left[\\int_1^x f(y)f(y - x)dy\\right]dx = -\\frac{A^2}{2}$(2) 若 $f(x)$ 在 $[0,1]$ 上平均值为 $\\frac{1}{2}$ ，求常数 a.",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "（1） $\\int_0^1\\left[\\int_1^x f(y)f(y - x)dy\\right]dx = -\\int_0^1\\int_x^1 f(y)f(y - x)dydx$ ——1分 $= -\\int_0^1\\int_0^y f(y)f(y - x)dxdy$ ——2分\n$$\\begin{array}{r l} & {\\int_ {0} ^ {1} \\int_ {1} ^ {x} f (y) f (y - x) d y d x = - \\int_ {0} ^ {1} f (y) \\int_ {0} ^ {y} f (y - x) d x d y = - \\int_ {0} ^ {1} f (y) \\int_ {0} ^ {y} f (x) d x d y — — 4 \\text {分}} \\\\ & {\\qquad = - \\int_ {0} ^ {1} \\int_ {0} ^ {y} f (x) d x d \\left[ \\int_ {0} ^ {y} f (x) d x \\right] = - \\frac {1}{2} \\left[ \\int_ {0} ^ {y} f (x) d x \\right] ^ {2} \\Bigg | _ {0} ^ {1} — — 6 \\text {分}} \\\\ & {\\qquad = - \\frac {1}{2} \\left[ \\int_ {0} ^ {1} f (x) d x \\right] ^ {2} = - \\frac {A ^ {2}}{2} — — 7 \\text {分}} \\end{array}$$\n（2）依题知 $A = \\int_0^1 f(x)dx = \\frac{1}{2}$ ——8分\n\n那么由 $\\int_0^1 f(x)dx - a\\int_0^1\\int_1^x f(y)f(y - x)dydx = 1$ 得\n$$\\frac {1}{2} + \\frac {a}{2} A ^ {2} = \\frac {1}{2} + \\frac {a}{2} \\left(\\frac {1}{2}\\right) ^ {2} = 1 - 9 \\text {分}$$\n则 $a = 4$ ——10分\n\n【注】本题题源：1995年数学一3题",
+   "module": "高数",
+   "topic": "二重积分换序",
+   "level": "中档"
+  },
+  {
+   "n": 18,
+   "type": "解答",
+   "stem": "已知二元函数 $f(u, v)$ 具有一阶连续偏导数，且满足$$f _ {u} ^ {\\prime} (u, v) + f _ {v} ^ {\\prime} (u, v) = 2 (u + v) e ^ {- (u - v)}, \\lim _ {n \\rightarrow \\infty} \\left[ \\frac{f \\left(u + \\frac{1}{n} , 0\\right)}{f (u , 0)} \\right] ^ {n} = e ^ {\\frac{2}{u} - 1}, \\quad f (1, 0) = 2 e ^ {- 1}.$$（1）设 $g(x,y) = f(x,x + y)$ ，求 $f(u,v)$ 表达式；（2）求 $f(u,v)$ 在区域 $D = \\{(u,v)|u\\geq 0,v\\geq 0\\}$ 上的最值及最值点.",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "（1）由题知 $g_{x}^{\\prime}(x,y) = f_{u}^{\\prime}(x,x + y) + f_{v}^{\\prime}(x,x + y)$\n\n那么 $g_{x}^{\\prime}(x,y) = f_{u}^{\\prime}(x,x + y) + f_{v}^{\\prime}(x,x + y) = 2(2x + y)e^{y}$ ——1分\n\n所以 $g(x,y) = 2(x^2 +xy)e^y +h(y)$ ——2分\n\n由 $\\lim_{n\\to \\infty}\\left[\\frac{f(u + \\frac{1}{n},0)}{f(u,0)}\\right]^n = e^{\\frac{2}{u} -1}$ ，得 $\\lim_{n\\to \\infty}\\left[\\frac{f(u + \\frac{1}{n},0)}{f(u,0)}\\right]^n = e^{\\lim_{n\\to \\infty}\\ln \\left[\\frac{f(u + \\frac{1}{n},0)}{f(u,0)}\\right]^n} = e^{\\lim_{n\\to \\infty}n\\ln \\left[\\frac{f(u + \\frac{1}{n},0)}{f(u,0)}\\right]}$\n\n进一步\n$$\\lim _ {n \\rightarrow \\infty} n \\ln \\left[ \\frac {f \\left(u + \\frac {1}{n} , 0\\right)}{f (u , 0)} \\right] = \\lim _ {n \\rightarrow \\infty} n \\frac {f \\left(u + \\frac {1}{n} , 0\\right) - f (u , 0)}{f (u , 0)}$$\n——3分\n$$\\frac {1}{f (u , 0)} \\lim _ {n \\rightarrow \\infty} \\frac {f \\left(u + \\frac {1}{n} , 0\\right) - f (u , 0)}{1 / n} = \\frac {f _ {u} ^ {\\prime} (u , 0)}{f (u , 0)}$$\n故 $\\lim_{n\\to \\infty}\\left[\\frac{f(u + \\frac{1}{n},0)}{f(u,0)}\\right]^n = e^{\\frac{f_u'(u,0)}{f(u,0)}} = e^{\\frac{2}{u} -1},\\quad \\frac{f_u'(u,0)}{f(u,0)} = \\frac{2}{u} -1$ ——4分\n\n不难解得 $f(u,0) = Cu^2 e^{-u}$ ——6分\n\n又 $f(1,0) = 2e^{-1}$ ，那么 $f(u,0) = 2u^2 e^{-u}$\n\n另一方面 $g(x, - x) = h(-x)$ ， $g(x, - x) = f(x,0)$\n\n因此 $h(-x) = f(x,0) = 2x^{2}e^{-x}$ ， $h(x) = 2x^{2}e^{x}$ ——7分\n\n故 $g(x,y) = 2(x^2 +xy)e^y +2y^2 e^y = 2(x^2 +xy + y^2)e^y$ ——8分\n\n因为 $g(x,y) = f(x,x + y) = 2(x^2 +xy + y^2)e^y$\n\n所以令 $x = u, y = v - u$ ，得 $f(u, v) = 2(u^2 - uv + v^2)e^{v - u}$ ——9分\n\n（2）因为 $\\lim_{v\\to +\\infty}f(u,v) = \\lim_{v\\to +\\infty}2\\left[\\left(u - \\frac{v}{2}\\right)^2 +\\frac{3v^2}{4}\\right]e^{v - u} = +\\infty$\n\n所以 $f(u,v)$ 的在区域 $D = \\{(u,v)|u\\geq 0,v\\geq 0\\}$ 上无最大值——10分\n\n因为对于任意的点 $(u,v)$ ，当 $(u,v) \\neq (0,0)$ 时 $f(u,v) = 2\\left[\\left(u - \\frac{v}{2}\\right)^2 + \\frac{3v^2}{4}\\right] e^{v - u} > 0$ ，且当 $(u,v) = (0,0)$ 时， $f(0,0) = 0$ ——11分\n\n故 $f(u,v)$ 的在区域 $D = \\{(u,v) | u \\geq 0, v \\geq 0\\}$ 上存在最小值 0 及唯一最小值点 $(0,0)$ ——12 分\n\n【注】本题题源：2022年数学二20题",
+   "module": "高数",
+   "topic": "偏微分方程与极值",
+   "level": "中档"
+  },
+  {
+   "n": 19,
+   "type": "解答",
+   "stem": "设 L 为点 $A(\\pi,2)$ 与点 $B(3\\pi,4)$ 的线段 $\\overline{AB}$ 下方的任意连续曲线，点 $A(\\pi,2)$ 是起点，点 $B(3\\pi,4)$ 是终点，但该曲线与线段 $\\overline{AB}$ 所围图形面积为 2， $f(x)$ 具有连续导函数，求曲线积分 $I=\\int_{L}[f(y)\\cos x-\\pi y]dx+\\left[f'(y)\\sin x-\\pi\\right]dy$ .",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "记 $I_{1}=\\int_{L}f(y)\\cos xdx+f^{\\prime}(y)\\sin xdy$ ， $I_{2}=\\int_{L}ydx+dy$\n\n那么 $I = I_{1} - \\pi I_{2}$ ——1分\n\n补线段 $\\overline{BA}: y = \\frac{x}{\\pi} + 1$ ， $x: 3\\pi \\to \\pi$ ， $D$ 为 $\\overline{BA}$ 与 $L$ 围成的闭区域——2分\n$$I _ {1} = \\oint_ {L + \\overline {{B A}}} - \\int_ {\\overline {{B A}}} = \\iint_ {D} [ f ^ {\\prime} (y) \\cos x - f ^ {\\prime} (y) \\cos x ] d x d y - \\int_ {3 \\pi} ^ {\\pi} \\left[ f \\left(\\frac {x}{\\pi} + 1\\right) \\cos x + \\frac {1}{\\pi} f ^ {\\prime} \\left(\\frac {x}{\\pi} + 1\\right) \\sin x \\right] d x$$\n显然 $I_{1} = 0$ ——7分\n$$I _ {2} = \\oint_ {L + \\overline {{{B A}}}} - \\int_ {\\overline {{{B A}}}} = \\iint_ {D} (- 1) d x d y - \\int_ {3 \\pi} ^ {\\pi} \\left(\\frac {x}{\\pi} + 1 + \\frac {1}{\\pi}\\right) d x - 9 \\text {分} \\\\ = - 2 + \\int_ {\\pi} ^ {3 \\pi} \\left(\\frac {x}{\\pi} + 1 + \\frac {1}{\\pi}\\right) d x - 1 0 \\text {分} \\\\ I _ {2} = - 2 + \\frac {1}{\\pi} \\cdot \\frac {8 \\pi^ {2}}{2} + 2 \\pi + \\frac {1}{\\pi} \\cdot 2 \\pi = 6 \\pi - 1 1$$\n故 $I = -6\\pi^2$ ——12分",
+   "module": "高数",
+   "topic": "格林公式与曲线积分",
+   "level": "中档"
+  },
+  {
+   "n": 20,
+   "type": "解答",
+   "stem": "设 $0 < \\alpha < \\beta < \\frac{\\pi}{2}$ ，证明 $0 < \\frac{\\alpha \\sin \\beta - \\beta \\sin \\alpha}{\\alpha \\cos \\beta - \\beta \\cos \\alpha} < \\frac{2}{\\pi}$ .",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "由于 $\\frac{\\alpha\\sin\\beta - \\beta\\sin\\alpha}{\\alpha\\cos\\beta - \\beta\\cos\\alpha} = \\frac{\\frac{\\sin\\beta}{\\beta} - \\frac{\\sin\\alpha}{\\alpha}}{\\frac{\\cos\\beta}{\\beta} - \\frac{\\cos\\alpha}{\\alpha}}$ ——1分\n\n令 $f(x) = \\frac{\\sin x}{x}$ ， $g(x) = \\frac{\\cos x}{x}$ ——2分\n\n则 $g^{\\prime}(x) = \\frac{-x\\sin x - \\cos x}{x^{2}} = -\\frac{x\\sin x + \\cos x}{x^{2}}\\neq 0$ ——3分\n\n由柯西中值定理： $\\exists \\xi \\in \\left(0,\\frac{\\pi}{2}\\right)$ ，使得 $\\frac{f(\\beta) - f(\\alpha)}{g(\\beta) - g(\\alpha)} = \\frac{f'(\\xi)}{g'(\\xi)}$ ——4分\n\n即 $\\frac{\\frac{\\sin\\beta}{\\beta}-\\frac{\\sin\\alpha}{\\alpha}}{\\frac{\\cos\\beta}{\\beta}-\\frac{\\cos\\alpha}{\\alpha}}=\\frac{\\frac{\\xi\\cos\\xi-\\sin\\xi}{\\xi^2}}{-\\frac{\\xi\\sin\\xi+\\cos\\xi}{\\xi^2}}=\\frac{\\sin\\xi-\\xi\\cos\\xi}{\\xi\\sin\\xi+\\cos\\xi}$ 6分\n$$\\varphi (x) = \\frac {\\sin x - x \\cos x}{x \\sin x + \\cos x} \\left(0 < x < \\frac {\\pi}{2}\\right)$$\n则 $\\varphi^{\\prime}(x) = \\frac{x^{2}}{(x\\sin x + \\cos x)^{2}} >0$ ——8分\n\n故 $\\varphi (x)$ 在 $\\left(0,\\frac{\\pi}{2}\\right)$ 上单调递增\n\n故 $\\varphi(0) < \\varphi(x) < \\varphi\\left(\\frac{\\pi}{2}\\right)$ ——9分\n\n即 $0 < \\varphi(x) < \\frac{2}{\\pi}$ ——10分\n\n故 $0 < \\varphi (\\xi) = \\frac{\\sin\\xi - \\xi\\cos\\xi}{\\xi\\sin\\xi + \\cos\\xi} < \\frac{2}{\\pi}$ ——11分\n\n则 $0 < \\frac{\\alpha \\sin \\beta - \\beta \\sin \\alpha}{\\alpha \\cos \\beta - \\beta \\cos \\alpha} < \\frac{2}{\\pi}$ ——12分",
+   "module": "高数",
+   "topic": "柯西中值定理与不等式",
+   "level": "难题"
+  },
+  {
+   "n": 21,
+   "type": "解答",
+   "stem": "设齐次方程组 $\\left\\{\\begin{aligned}ax_{1}+bx_{2}+bx_{3}+\\cdots+bx_{n}=0\\\\ bx_{1}+ax_{2}+bx_{3}+\\cdots+bx_{n}=0\\\\\\vdots\\\\bx_{1}+bx_{2}+bx_{3}+\\cdots+ax_{n}=0\\end{aligned}\\right.$ ，其中 $a\\neq0,\\ b\\neq0,\\ n\\geq2$ .试讨论：a, b 为何值时，方程组仅有零解，有无穷多解？此时求其全部解.",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "对系数矩阵作初等行变换，把第一行的-1倍分别加到第二行到第 $n$ 行\n$$\\left(\\begin{array}{c c c c c c}a&b&b&\\dots&b&b\\\\b&a&b&&b&b\\\\b&b&a&&b&b\\\\\\vdots&\\vdots&\\vdots&&\\vdots&\\vdots\\\\b&b&b&&a&b\\\\b&b&b&&b&a\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c c c}a&b&b&\\dots&b&b\\\\b - a&a - b&0&&0&0\\\\b - a&0&a - b&&0&0\\\\\\vdots&&&&\\vdots&\\vdots\\\\b - a&0&0&&a - b&0\\\\b - a&0&0&&0&a - b\\end{array}\\right)$$\n①如果 $a=b$ ，则方程组同解方程组 $x_{1}+x_{2}+\\cdots+x_{n}=0$ ——1 分\n\n由于 $n - r(A) = n - 1$ ，——2分\n\n取自由变量为 $x_{2}, x_{3}, \\cdots, x_{n}$ ，得基础解系\n$$\\boldsymbol {\\alpha} _ {1} = (- 1, 1, 0 \\dots , 0) ^ {T}, \\boldsymbol {\\alpha} _ {2} = (- 1, 0, 1 \\dots , 0) ^ {T}, \\dots , \\boldsymbol {\\alpha} _ {n - 1} = (- 1, 0, 0 \\dots , 1) ^ {T}$$\n通解 $k_{1}\\alpha_{1} + k_{2}\\alpha_{2} + \\cdots + k_{n-1}\\alpha_{n-1}$ ——4 分\n\n②如果 $a \\neq b$ ，对系数矩阵作初等行变换，有\n$$\\boldsymbol {A} = \\left(\\begin{array}{c c c c c c}a&b&b&\\dots&b&b\\\\1&- 1&0&\\dots&0&0\\\\1&0&- 1&\\dots&0&0\\\\\\vdots&\\vdots&\\vdots&&\\vdots&\\vdots\\\\1&0&0&&- 1&0\\\\1&0&0&&0&- 1\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c c c}a + (n - 1) b&0&0&\\dots&0&0\\\\1&- 1&0&\\dots&0&0\\\\1&0&- 1&\\dots&0&0\\\\\\vdots&\\vdots&\\vdots&&\\vdots&\\vdots\\\\1&0&0&\\dots&- 1&0\\\\1&0&0&\\dots&0&- 1\\end{array}\\right)$$\n-6分\n\n当 $a \\neq (1 - n)b$ ， $r(A) = n$ ，方程组只有零解——8分当 $a=(1-n)b$ ， $r(A)=n-1$ ，取 $x_{1}$ 为自由变量，基础解系 $\\boldsymbol{\\alpha}=(1,1,\\cdots,1)^{T}$ ，通解 $k\\alpha$ ——12 分",
+   "module": "线代",
+   "topic": "齐次线性方程组求解",
+   "level": "中档"
+  },
+  {
+   "n": 22,
+   "type": "解答",
+   "stem": "为检测传感器的测量误差，做n次独立测试，测量值 $X_{1},X_{2},\\cdots,X_{n}$ 相互独立且同分布， $X_{i}$ 的概率密度 $f(x;\\sigma)=\\left\\{\\begin{aligned}\\frac{1}{2\\sigma}e^{-\\frac{x-\\mu}{\\sigma}} & x>\\mu,\\sigma>0\\\\ \\frac{1}{2\\sigma}e^{\\frac{x-\\mu}{\\sigma}} & x\\leq\\mu\\end{aligned}\\right.$ ，其中 $\\mu$ 为已知常数，实验人员只记录误差绝对值的平方根 $Z_{i}=\\sqrt{|X_{i}-\\mu|}$ ， $i=1,2,\\cdots,n$ ，利用 $Z_{1},Z_{2},\\cdots,Z_{n}$ 估计 $\\sigma$ .(1) 求 $Z_{1}$ 的概率密度;（2）利用一阶原点矩求 $\\sigma$ 的矩估计量；(3) 求 $\\sigma$ 的最大似然估计量.",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "（1）因为 $Z_{1} = \\sqrt{|X_{1} - \\mu|}$ ，所以 $F_{Z_1}(z) = P\\left\\{\\sqrt{|X_1 - \\mu|} \\leq z\\right\\}$ ——1分\n\n①当 $z < 0$ ， $F_{Z_1}(z) = 0$ ——2分\n$$z > 0, F _ {Z _ {1}} (z) = P \\left\\{- z ^ {2} + \\mu \\leq X _ {1} \\leq z ^ {2} + \\mu \\right\\} = F _ {X _ {1}} \\left(z ^ {2} + \\mu\\right) - F _ {X _ {1}} \\left(- z ^ {2} + \\mu\\right) \\\\ f _ {Z _ {1}} (z) = 2 z f _ {X _ {1}} \\left(z ^ {2} + \\mu\\right) + 2 z f _ {X _ {1}} \\left(- z ^ {2} + \\mu\\right) - 3 \\text {分}$$\n故 $f_{Z_1}(z)\\left\\{ \\begin{array}{ll}\\frac{2z}{\\sigma} e^{-\\frac{z^2}{\\sigma}} & z > 0\\\\ 0 & z\\leq 0 \\end{array} \\right.$ —4分\n\n(2) $E(Z) = \\int_{0}^{+\\infty}\\frac{2z^2}{\\sigma} e^{-\\frac{z^2}{\\sigma}}dz = \\int_{0}^{+\\infty} - zde^{-\\frac{z^2}{\\sigma}} = \\int_{0}^{+\\infty}e^{-\\frac{z^2}{\\sigma}}dz$ ——5分\n\n令 $z = \\sqrt{\\sigma} t$ ， $E(Z) = \\int_{0}^{+\\infty}\\sqrt{\\sigma} e^{-t^2}dt = \\frac{\\sqrt{\\pi\\sigma}}{2}$ ——6分\n\n令 $E(Z) = \\frac{1}{n}\\sum_{i = 1}^{n}Z_{i}$ ，则 $\\hat{\\sigma} = \\frac{1}{\\pi}\\left(\\frac{2}{n}\\sum_{i = 1}^{n}Z_{i}\\right)^{2}$ ——7分\n\n(3) $L(\\sigma) = \\prod_{i=1}^{n}\\frac{2z_i}{\\sigma} e^{-\\frac{z_i^2}{\\sigma}}$ ——8分\n$$\\ln L (\\sigma) = \\sum_ {i = 1} ^ {n} \\ln \\left(\\frac {2 z _ {i}}{\\sigma} e ^ {- \\frac {z _ {i} ^ {2}}{\\sigma}}\\right) = \\sum_ {i = 1} ^ {n} \\ln \\left(2 z _ {i}\\right) - n \\ln \\sigma - \\frac {1}{\\sigma} \\sum_ {i = 1} ^ {n} z _ {i} ^ {2} - 9 \\text {分} \\\\ \\frac {d \\ln L (\\sigma)}{d \\sigma} = - \\frac {n}{\\sigma} + \\frac {1}{\\sigma^ {2}} \\sum_ {i = 1} ^ {n} z _ {i} ^ {2} - 1 0 \\text {分}$$\n令 $\\frac{d\\ln L(\\sigma)}{d\\sigma} = 0$ ，得 $\\hat{\\sigma} = \\frac{1}{n}\\sum_{i = 1}^{n}Z_i^2$ ——12分\n\n【注】本题题源：2017年数学一/三23题",
+   "module": "概率",
+   "topic": "矩估计与最大似然估计",
+   "level": "中档"
+  }
+ ],
+ "missingSol": []
+}

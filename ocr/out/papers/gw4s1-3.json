@@ -1,0 +1,304 @@
+{
+ "id": "gw4s1-3",
+ "name": "郭伟四套卷（数一）· 卷三",
+ "source": "2027 郭伟冲刺四套卷（数一）",
+ "subject": 1,
+ "paperPdf": "/Users/feikntn111/Desktop/考研数学资料/27 郭伟冲刺 4 套卷/2027郭伟冲刺四套卷数一（卷三）.pdf",
+ "solPdf": "/Users/feikntn111/Desktop/考研数学资料/27 郭伟冲刺 4 套卷/2027郭伟冲刺四套卷数一（卷三）解析.pdf",
+ "questions": [
+  {
+   "n": 1,
+   "type": "选择",
+   "stem": "曲线 $y = \\frac{(1 + x)^x}{x^{x - 1}} (x > 0)$ 的斜渐近线方程是（ ）",
+   "options": [
+    "$y = ex - \\frac{e}{2}$",
+    "$y = ex + \\frac{e}{2}$",
+    "$y = ex$",
+    "$y = ex + \\frac{e}{4}$"
+   ],
+   "answer": "A",
+   "analysis": "设斜渐近线方程是 $y = kx + b$ ，则 $k = \\lim_{x\\to +\\infty}\\frac{y}{x} = \\lim_{x\\to +\\infty}\\frac{(1 + x)^x}{x^x} = \\lim_{x\\to +\\infty}\\left(1 + \\frac{1}{x}\\right)^x = e$ $b = \\lim_{x\\to +\\infty}(y - kx) = \\lim_{x\\to +\\infty}\\left[\\frac{(1 + x)^x}{x^{x - 1}} -ex\\right] = \\lim_{x\\to +\\infty}x\\left[(1 + \\frac{1}{x})^x -e\\right]$ 令 $x = \\frac{1}{t}$ $b = \\lim_{t\\to 0^{+}}\\frac{1}{t}\\left[(1 + t)^{\\frac{1}{t}} - e\\right] = \\lim_{t\\to 0^{+}}\\frac{e^{t^{\\frac{1}{t}\\ln(1 + t)}} - e}{t} = \\lim_{t\\to 0^{+}}e^{t^{\\frac{1}{t}\\ln (1 + t)}}\\frac{\\frac{t}{1 + t} - \\ln(1 + t)}{t^2}$ $= e\\lim_{t\\to 0^{+}}\\frac{\\frac{t}{1 + t} - \\ln(1 + t)}{t^2} = e\\lim_{t\\to 0^{+}}\\frac{\\frac{1}{(1 + t)^2} - \\frac{1}{1 + t}}{2t} = -\\frac{e}{2}$\n\n故斜渐近线方程是 $y = ex - \\frac{e}{2}$ ，应选A\n\n【注】本题题源：2020年数学二15题",
+   "module": "高数",
+   "topic": "斜渐近线",
+   "level": "中档"
+  },
+  {
+   "n": 2,
+   "type": "选择",
+   "stem": "设 $P = P(x, y, z)$ ， $Q = Q(x, y, z)$ ， $R = R(x, y, z)$ 均为连续函数， $\\Sigma$ 为曲面 $z = \\sqrt{4 - x^{2} - y^{2}} (x \\geq 0, y \\leq 0)$ 的下侧，则 $\\iint_{\\Sigma} R dy dz + P dz dx + Q dx dy = (\\quad)$",
+   "options": [
+    "$\\iint_{\\Sigma} \\left( \\frac{x}{z} R + \\frac{y}{z} P + Q \\right) dx dy$",
+    "$\\iint_{\\Sigma} \\left( -\\frac{x}{z} R - \\frac{y}{z} P + Q \\right) dx dy$",
+    "$-\\iint_{\\Sigma} \\left( \\frac{x}{z} R + \\frac{y}{z} P + Q \\right) dx dy$",
+    "$\\iint_{\\Sigma} \\left( \\frac{x}{z} R + \\frac{y}{z} P - Q \\right) dx dy$"
+   ],
+   "answer": "A",
+   "analysis": "$\\frac{\\partial z}{\\partial x} = -\\frac{x}{\\sqrt{4 - x^2 - y^2}} = -\\frac{x}{z},\\frac{\\partial z}{\\partial y} = -\\frac{y}{\\sqrt{4 - x^2 - y^2}} = -\\frac{y}{z}$ ，那么 $\\iint_{\\Sigma}Rdydz + Pdzdx + Qdxdy = \\iint_{\\Sigma}\\left[R\\left(-\\frac{\\partial z}{\\partial x}\\right) + P\\left(-\\frac{\\partial z}{\\partial y}\\right) + Q\\cdot 1\\right]dxdy$ $= \\iint_{\\Sigma}\\left(\\frac{x}{z} R + \\frac{y}{z} P + Q\\right)dxdy$\n\n故应选A\n\n【注】本题题源：2024年数学一2题",
+   "module": "高数",
+   "topic": "第二型曲面积分",
+   "level": "常规"
+  },
+  {
+   "n": 3,
+   "type": "选择",
+   "stem": "已知方程 $xy' + ay = \\frac{\\sin x}{x^{a - 1}}$ 的解 $y(x)$ 在 $(0,2]$ 上均有界，且 $a > 0$ ，则参数 $a$ 的取值范围是（）",
+   "options": [
+    "(0,3)",
+    "(0,3]",
+    "(0,2]",
+    "$(2,+\\infty)$"
+   ],
+   "answer": "C",
+   "analysis": "(1) 求原方程的解的方法有 2 种\n$$y ^ {\\prime} + \\frac {a}{x} y = \\frac {\\sin x}{x ^ {a}}$$\n依据求解公式得 $y = e^{\\int -\\frac{a}{x} dx}\\left(\\int e^{\\int \\frac{a}{x} dx}\\cdot \\frac{\\sin x}{x^a} dx + C\\right),y = \\frac{\\int\\sin xdx + C}{x^a}$ ，不妨写 $y = \\frac{\\int_0^x\\sin tdt + C_1}{x^a}$\n\n②原方程转化为 $x^{a}y' + ax^{a - 1}y = \\sin x$\n\n那么 $\\left(x^{a}y\\right)^{\\prime} = \\sin x$ ，于是 $x^{a}y = \\int_{0}^{x}\\sin tdt + C_{1},\\quad y = \\frac{\\int_{0}^{x}\\sin tdt + C_{1}}{x^{a}}$\n\n(2) 确定 a 的取值范围\n\n因为 $y(x)$ 在 $(0,2]$ 上有界，所以 $\\lim_{x\\to 0^{+}}y(x)$ 存在又因为 $\\lim_{x\\to 0^{+}}y(x)$ 存在且 $a > 0$ ，所以 $\\lim_{x\\to 0^{+}}\\left(\\int_0^x\\sin tdt + C_1\\right) = 0$ ， $C_1 = 0$ 那么 $\\lim_{x\\to 0^{+}}\\frac{\\int_0^x\\sin tdt}{x^a} = \\lim_{x\\to 0^{+}}\\frac{\\int_0^xtdt}{x^a} = \\lim_{x\\to 0^{+}}\\frac{\\frac{1}{2}x^2}{x^a}$ 存在，从而 $a\\leq 2$ ，应选C\n\n【注】本题题源：1996年数学二",
+   "module": "高数",
+   "topic": "一阶线性微分方程",
+   "level": "难题"
+  },
+  {
+   "n": 4,
+   "type": "选择",
+   "stem": "记曲线 $x^{2} + y^{2} = 1$ ， $x^{2} + y^{2} = 4$ 与直线 $y = \\frac{1}{\\sqrt{3}} x$ ， $y = \\sqrt{3} x$ 在第一象限围成的封闭区域是 $D$ 则 $\\iint_{D}[1 + \\sin (x - y)]dxdy = (\\quad)$",
+   "options": [
+    "$\\frac{\\pi}{2}$",
+    "$\\frac{\\pi}{4}$",
+    "$\\frac{\\pi}{6}$",
+    "$\\frac{\\pi}{8}$"
+   ],
+   "answer": "B",
+   "analysis": "依题知区域 $D$ 关于直线 $y = x$ 对称，那么 $\\iint_{D} \\sin(x - y) d\\sigma = 0, \\iint_{D} [1 + \\sin(x - y)] dx dy = \\iint_{D} dx dy$ 直线 $y = \\frac{1}{\\sqrt{3}} x, y = \\sqrt{3} x$ 的倾斜角分别为 $\\frac{\\pi}{6}, \\frac{\\pi}{3}$ 于是该两条直线夹角为 $\\theta = \\frac{\\pi}{6}$ ，两个圆的半径分别为 $r_1 = 1, r_2 = 2$ 那么 $\\iint_{D} dx dy = \\frac{1}{2} r_2^2 \\theta - \\frac{1}{2} r_1^2 \\theta = \\frac{1}{2} \\times (4 - 1) \\times \\frac{\\pi}{6} = \\frac{\\pi}{4}$ ，应选B\n\n【注】本题题源：2024年数学二/三17题",
+   "module": "高数",
+   "topic": "二重积分计算",
+   "level": "中档"
+  },
+  {
+   "n": 5,
+   "type": "选择",
+   "stem": "在空间直角坐标系 O-xyz 中，三张平面 $\\Pi_{i}: a_{i}x + b_{i}y + c_{i}z = d_{i} (i = 1,2,3)$ 两两相交，且三个平面没有公共点（如图所示），记 $\\alpha_{i} = (a_{i}, b_{i}, c_{i})$ ， $\\beta_{i} = (a_{i}, b_{i}, c_{i}, d_{i})$ ，若 $r\\begin{pmatrix}\\alpha_{1}\\\\ \\alpha_{2}\\\\ \\alpha_{3}\\end{pmatrix} = m$ ， $r\\begin{pmatrix}\\beta_{1}\\\\ \\beta_{2}\\\\ \\beta_{3}\\end{pmatrix} = n$ ，则（ ）<fig>FIG</fig>",
+   "options": [
+    "$m = 2$ ， $n = 3$",
+    "$m = 2$ ， $n = 2$",
+    "$m = 1$ ， $n = 2$",
+    "$m = n = 3$"
+   ],
+   "answer": "A",
+   "analysis": "因为三张平面没有公共交点，所以 $m < n \\leq 3$ ，而三张平面两两相交，所以 $m \\geq 2$ 故 $m = 2$ ，从而 $n = 3$ ，应选A\n\n【注】本题题源：2024年数学一5题",
+   "module": "线代",
+   "topic": "空间平面位置关系与秩",
+   "level": "常规",
+   "has_fig": true
+  },
+  {
+   "n": 6,
+   "type": "选择",
+   "stem": "设 $A_{n \\times m} = (\\alpha_{1}, \\alpha_{2}, \\cdots, \\alpha_{m})$ ， $B_{n \\times m} = (\\beta_{1}, \\beta_{2}, \\cdots, \\beta_{m})$ ，其中 $\\alpha_{1}, \\alpha_{2}, \\cdots, \\alpha_{m}$ 线性无关，则 $\\beta_{1}, \\beta_{2}, \\cdots, \\beta_{m}$ 线性无关的充分必要条件是（）",
+   "options": [
+    "向量组 $\\alpha_{1}, \\alpha_{2}, \\cdots, \\alpha_{m}$ 可由向量组 $\\beta_{1}, \\beta_{2}, \\cdots, \\beta_{m}$ 线性表示",
+    "向量组 $\\beta_{1}, \\beta_{2}, \\cdots, \\beta_{m}$ 可由向量组 $\\alpha_{1}, \\alpha_{2}, \\cdots, \\alpha_{m}$ 线性表示",
+    "向量组 $\\alpha_{1}, \\alpha_{2}, \\cdots, \\alpha_{m}$ 与向量组 $\\beta_{1}, \\beta_{2}, \\cdots, \\beta_{m}$ 等价",
+    "矩阵 A 与矩阵 B 等价"
+   ],
+   "answer": "D",
+   "analysis": "因为 $\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{m}$ 线性无关 $\\Leftrightarrow r(\\alpha_{1},\\alpha_{2},\\cdots,\\alpha_{m})=r(A)=m$ 所以 $\\beta_{1},\\beta_{2},\\cdots,\\beta_{m}$ 线性无关 $\\Leftrightarrow r(\\beta_{1},\\beta_{2},\\cdots,\\beta_{m})=m\\Leftrightarrow r(B)=r(A)=m\\Leftrightarrow$ 矩阵 A 与 B 等价\n另一方面，(A)(B)(C) 均不是 $\\beta_{1},\\beta_{2},\\cdots,\\beta_{m}$ 线性无关的必要条件\n例如： $\\boldsymbol{\\alpha}_{1}=(1,0,0,0)^{T},\\quad\\boldsymbol{\\alpha}_{2}=(0,1,0,0)^{T},\\quad\\boldsymbol{\\beta}_{1}=(0,0,1,0)^{T},\\quad\\boldsymbol{\\beta}_{2}=(0,0,0,1)^{T}$ 则 $\\alpha_{1}$ ， $\\alpha_{2}$ 线性无关，且 $\\beta_{1}$ ， $\\beta_{2}$ 线性无关，但（A）（B）（C）均不成立\n\n【注】本题题源：2000年数学一选择题（4）",
+   "module": "线代",
+   "topic": "向量组线性相关性",
+   "level": "中档"
+  },
+  {
+   "n": 7,
+   "type": "选择",
+   "stem": "设 A，B 都是 n 阶实对称正定矩阵，则下列说法（）①方程 $\\left|\\lambda A - B\\right| = 0$ 的根全大于零；②方程 $\\left|\\lambda A - B\\right| = 0$ 的所有根都等于 1 的充要条件是 $A = B$.",
+   "options": [
+    "①对，②错",
+    "①错，②对",
+    "①②均对",
+    "①②均错"
+   ],
+   "answer": "C",
+   "analysis": "依题知存在可逆矩阵 $C$ 和 $D$ ，使 $A = C^T C$ ， $B = D^T D$ 那么 $\\left|\\lambda A - B\\right| = \\left|\\lambda C^T C - D^T D\\right| = \\left|C^T\\right|\\left|\\lambda E - \\left(C^{-1}\\right)^T D^T DC^{-1}\\right|\\left|C\\right|$ 方程 $\\left|\\lambda A - B\\right| = 0$ 等价于方程 $\\left|\\lambda E - \\left(DC^{-1}\\right)^T DC^{-1}\\right| = 0$\n\n而对于可逆矩阵 C 和 D，矩阵 $DC^{-1}$ 可逆，所以 $\\left(DC^{-1}\\right)^{T}DC^{-1}$ 为正定矩阵，矩阵 $\\left(DC^{-1}\\right)^{T}DC^{-1}$ 的特征值均为正数，故方程 $\\left|\\lambda E-\\left(DC^{-1}\\right)^{T}DC^{-1}\\right|=0$ 和方程 $\\left|\\lambda A-B\\right|=0$ 根全大于 0，①正确\n\n另一方面，方程 $\\left|\\lambda E-\\left(DC^{-1}\\right)^{T}DC^{-1}\\right|=0$ 的根全是1，说明 $\\left(DC^{-1}\\right)^{T}DC^{-1}$ 特征值全是1，即存在正交矩阵Q，使 $Q^{T}\\left(DC^{-1}\\right)^{T}DC^{-1}Q=E,\\quad\\left(DC^{-1}\\right)^{T}DC^{-1}=Q^{T}Q=E$ ，从而 $\\left(C^{T}\\right)^{-1}D^{T}DC^{-1}=E,D^{T}D=C^{T}C,A=B$ ；反过来，若$A=B$，而A,B都是n阶正定矩阵，所以 $\\left|\\lambda A-B\\right|=\\left|\\lambda E-E\\right||A|=0$ ，从而 $\\left|\\lambda E-E\\right|=0$ ，方程 $\\left|\\lambda A-B\\right|=0$ 的所有根都等于1，故②正确\n\n综上应选C",
+   "module": "线代",
+   "topic": "正定矩阵与广义特征值",
+   "level": "难题"
+  },
+  {
+   "n": 8,
+   "type": "选择",
+   "stem": "设 $X_{1}, X_{2}, \\cdots, X_{100}$ 是来自总体 $B(1, 0.02)$ 的简单随机样本，记 $T = \\sum_{i=1}^{100} X_{i}$ ，利用泊松分布近似二项分布，则 $P\\{T \\leq 2\\} \\approx (\\quad)$",
+   "options": [
+    "$\\frac{4}{e^{2}}$",
+    "$\\frac{5}{e^{2}}$",
+    "$\\frac{7}{e^{2}}$",
+    "$\\frac{9}{e^{2}}$"
+   ],
+   "answer": "B",
+   "analysis": "依题知 $T \\sim B(100, 0.02)$ ，那么 $E(T) = 2$ ， $D(T) = 100 \\times 0.02 \\times 0.98 = 1.96$ 故 $P\\{T \\leq 2\\} = P\\{T = 0\\} + P\\{T = 1\\} + P\\{T = 2\\} \\approx e^{-2} + 2e^{-2} + \\frac{2^2}{2}e^{-2} = \\frac{5}{e^2}$ ，应选B\n\n【注】本题题源：2025年数学一9题",
+   "module": "概率",
+   "topic": "泊松定理近似计算",
+   "level": "中档"
+  },
+  {
+   "n": 9,
+   "type": "选择",
+   "stem": "设 $X_{1}, X_{2}, \\cdots, X_{3n}$ 为来自总体 $N(0,1)$ 的简单随机样本，则下列选项错误的是（）",
+   "options": [
+    "$\\frac{\\sqrt{3n - 1}X_1}{\\sqrt{\\sum_{i = 2}^{3n}X_i^2}}\\sim t(3n - 1)$",
+    "$\\sum_{i = 1}^{3n}\\left(X_i - \\frac{1}{3n}\\sum_{j = 1}^{3n}X_j\\right)^2\\sim \\chi^2 (3n - 1)$",
+    "$\\frac{(3n - 4)\\sum_{i = 1}^{4}X_i^2}{4\\sum_{i = 5}^{3n}X_i^2}\\sim F(4,3n - 5)$",
+    "$\\frac{1}{3}\\sum_{i = 1}^{3n}X_i^2 +\\frac{2}{3}\\sum_{i = 1}^{n}\\big(X_{3i - 2}X_{3i - 1} + X_{3i - 1}X_{3i} + X_{3i - 2}X_{3i}\\big)\\sim \\chi^2 (n)$"
+   ],
+   "answer": "C",
+   "analysis": "A 选项： $\\frac{\\sqrt{3n-1}X_{1}}{\\sqrt{\\sum_{i=2}^{3n}X_{i}^{2}}}=\\frac{X_{1}}{\\sqrt{\\frac{\\sum_{i=2}^{3n}X_{i}^{2}}{3n-1}}}\\sim t(3n-1)$ B 选项： $\\frac{\\sum_{j=1}^{3n}X_{j}}{3n}=\\overline{X}$ ，由已知 $\\sigma^{2}=1$ ，知 $\\frac{(3n-1)S^{2}}{\\sigma^{2}}=\\frac{\\sum_{i=1}^{3n}\\left(X_{i}-\\overline{X}\\right)^{2}}{\\sigma^{2}}=\\sum_{i=1}^{3n}\\left(X_{i}-\\overline{X}\\right)^{2}\\sim\\chi^{2}(3n-1)$ C 选项： $\\frac{(3n-4)\\sum_{i=1}^{4}X_{i}^{2}}{4\\sum_{i=5}^{3n}X_{i}^{2}}=\\frac{\\frac{1}{4}\\sum_{i=1}^{4}X_{i}^{2}}{\\frac{1}{3n-4}\\sum_{i=5}^{3n}X_{i}^{2}}\\sim F(4,3n-4)$ ，故 C 选项错误，应选 C\n\nD 选项：\n$$\\begin{array}{l} \\frac {1}{3} \\sum_ {i = 1} ^ {3 n} X _ {i} ^ {2} + \\frac {2}{3} \\sum_ {i = 1} ^ {n} \\left(X _ {3 i - 2} X _ {3 i - 1} + X _ {3 i - 1} X _ {3 i} + X _ {3 i - 2} X _ {3 i}\\right) \\\\ = \\frac {1}{3} \\sum_ {i = 1} ^ {n} \\left(X _ {3 i - 2} ^ {2} + X _ {3 i - 1} ^ {2} + X _ {3 i} ^ {2} + 2 X _ {3 i - 2} X _ {3 i - 1} + 2 X _ {3 i - 1} X _ {3 i} + 2 X _ {3 i - 2} X _ {3 i}\\right) \\\\ = \\sum_ {i = 1} ^ {n} \\left(\\frac {X _ {3 i - 2} + X _ {3 i - 1} + X _ {3 i}}{\\sqrt {3}}\\right) ^ {2} \\sim \\chi^ {2} (n) \\end{array}$$\n这里 $\\frac{X_{3i - 2} + X_{3i - 1} + X_{3i}}{\\sqrt{3}}\\sim N(0,1)$",
+   "module": "概率",
+   "topic": "三大抽样分布",
+   "level": "中档"
+  },
+  {
+   "n": 10,
+   "type": "选择",
+   "stem": "随机试验 E 有 4 种两两不相容的结果 $A_{1}$ ， $A_{2}$ ， $A_{3}$ ， $A_{4}$ ，每种发生概率都是 $\\frac{1}{4}$ ，将试验独立重复 2 次，X 为 2 次中 $A_{1}$ 发生次数，Y 为 2 次中 $A_{2}$ 发生次数，则 X 与 Y 相关系数为（）",
+   "options": [
+    "$-\\frac{1}{3}$",
+    "$-\\frac{1}{4}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{3}$"
+   ],
+   "answer": "A",
+   "analysis": "记两次试验中 $A_{3}$ 与 $A_{4}$ 发生次数之和为 $Z$ ，则 $X + Y = 2 - Z$\n\n依题有 $X \\sim B\\left(2, \\frac{1}{4}\\right)$ , $Y \\sim B\\left(2, \\frac{1}{4}\\right)$ , $Z \\sim B\\left(2, \\frac{1}{2}\\right)$\n$$D (X) = D (Y) = 2 \\times \\frac {1}{4} \\times \\frac {3}{4} = \\frac {3}{8}, D (Z) = 2 \\times \\frac {1}{2} \\times \\frac {1}{2} = \\frac {1}{2}$$\n于是 $D(X + Y) = D(2 - Z)$ ， $D(X) + D(Y) + 2Cov(X,Y) = D(Z)$ ， $Cov(X,Y) = -\\frac{1}{8}$ $\\rho_{XY} = \\frac{Cov(X,Y)}{\\sqrt{D(X)}\\sqrt{D(Y)}} = -\\frac{1}{3}$ ，应选A\n\n【注】本题题源：2016年数学一8题",
+   "module": "概率",
+   "topic": "相关系数",
+   "level": "中档"
+  },
+  {
+   "n": 11,
+   "type": "填空",
+   "stem": "$\\vec{v}_1 = (x,0,z)$ ， $\\vec{v}_2 = (2,y,1)$ ， $\\vec{F} (x,y,z) = \\vec{v}_1\\times \\vec{v}_2$ ，则 $\\mathrm{div}\\vec{F} =$",
+   "options": null,
+   "answer": "0",
+   "analysis": "$\\vec{v}_1\\times \\vec{v}_2 = \\left| \\begin{array}{lll}\\vec{i} & \\vec{j} & \\vec{k}\\\\ x & 0 & z\\\\ 2 & y & 1 \\end{array} \\right| = (-yz,2z - x,xy),\\mathrm{div}\\overrightarrow{F} = \\frac{\\partial P}{\\partial x} +\\frac{\\partial Q}{\\partial y} +\\frac{\\partial R}{\\partial z} = 0$\n\n【注】本题题源：2026年数学一11题",
+   "module": "高数",
+   "topic": "向量叉积与散度",
+   "level": "常规"
+  },
+  {
+   "n": 12,
+   "type": "填空",
+   "stem": "$\\lim_{x\\to 0}\\left(\\frac{1}{x} -\\frac{e^x - 1}{x\\tan x}\\right) =$",
+   "options": null,
+   "answer": "$-\\frac{1}{2}$",
+   "analysis": "$\\lim_{x\\to 0}\\left(\\frac{1}{x} -\\frac{e^x - 1}{x\\tan x}\\right) = \\lim_{x\\to 0}\\frac{\\tan x - (e^x - 1)}{x\\tan x} = \\lim_{x\\to 0}\\frac{x + o(x^2) - \\left[(x + \\frac{x^2}{2} + o(x^2))\\right]}{x^2} = -\\frac{1}{2}$",
+   "module": "高数",
+   "topic": "泰勒展开求极限",
+   "level": "常规"
+  },
+  {
+   "n": 13,
+   "type": "填空",
+   "stem": "设 L 是曲线 $y = \\sin x$ 从点 $(0,0)$ 到点 $(\\pi,0)$ 上的有向弧段，则 $\\int_{L} \\frac{xy}{2-y^{2}} dx =$ $\\underline{\\qquad\\quad}$",
+   "options": null,
+   "answer": "$\\frac{\\pi^2}{4}$",
+   "analysis": "$\\int_{L}\\frac{xy}{2 - y^{2}} dx = \\int_{0}^{\\pi}\\frac{x\\sin x}{2 - \\sin^{2}x} dx = \\frac{1}{2}\\int_{0}^{\\pi}\\frac{(x + \\pi - x)\\sin x}{2 - \\sin^{2}x} dx$ $= \\frac{\\pi}{2}\\int_{0}^{\\pi}\\frac{\\sin x}{1 + \\cos^2x} dx = \\frac{\\pi}{2}\\arctan (-\\cos x)\\bigg|_0^\\pi = \\frac{\\pi^2}{4}$",
+   "module": "高数",
+   "topic": "第二型曲线积分",
+   "level": "常规"
+  },
+  {
+   "n": 14,
+   "type": "填空",
+   "stem": "设 S 为 $z = \\frac{1}{2}(x^{2} + y^{2})$ 介于平面 $z = 0$ 与 $z = 2$ 之间部分的下侧，则 $\\iint_{S}(z^{2} + x)dydz - zdxdy =$",
+   "options": null,
+   "answer": "$8\\pi$",
+   "analysis": "如图，补面 $\\Sigma : \\begin{cases} z = 2 \\\\ x^2 + y^2 \\leq 4 \\end{cases}$ 取上侧，记 $\\Omega$ 是由曲面 $S$ 和平面 $\\Sigma$ 围成的空间闭区域于是 $\\iint_{S} (z^2 + x) dy dz - z dx dy = \\oiint_{S + \\Sigma} (z^2 + x) dy dz - z dx dy - \\iint_{\\Sigma} (z^2 + x) dy dz - z dx dy$\n\n根据高斯公式 $\\oiint_{S + \\Sigma}(z^2 + x)dydz - zdxdy = \\iiint_{\\Omega}[1 + (-1)]dV = 0$ 另一方面 $\\iint_{\\Sigma}(z^2 + x)dydz - zdxdy = \\iint_{x^2 + y^2 \\leq 4} -2dxdy = (-2)\\cdot \\pi \\cdot 4 = -8\\pi$ 故 $\\iint_{S}(z^2 + x)dydz - zdxdy = 0 - (-8\\pi) = 8\\pi$\n\n<fig>figs/mock/gw4s1-3-q14-sol-6d2cd17c.jpg</fig>\n\n【注】本题题源：2006年数学一填空题（3）题",
+   "module": "高数",
+   "topic": "高斯公式与曲面积分",
+   "level": "中档"
+  },
+  {
+   "n": 15,
+   "type": "填空",
+   "stem": "设2阶矩阵 $A$ ， $B$ 满足 $r(BA) - r(AB) = 1$ ，则 $r(BAB) =$",
+   "options": null,
+   "answer": "0",
+   "analysis": "因为 $r(BA) = 1 + r(AB)$ ，所以 $r(BA) \\neq r(AB)$ ，矩阵 $A$ 和 $B$ 不可逆 $r(B) < 2$ ，那么 $r(BA) \\leq r(B) < 2$ ，从而 $1 + r(AB) < 2$ ， $r(AB) < 1$ 进一步由 $0 \\leq r(AB) < 1$ 知， $r(AB) = 0$ ，故 $r(ABA) = r(BAB) = 0$\n\n【注】本题题源：2025年数学二10题",
+   "module": "线代",
+   "topic": "矩阵的秩",
+   "level": "中档"
+  },
+  {
+   "n": 16,
+   "type": "填空",
+   "stem": "设随机变量 X, Y 独立，且均服从参数为 1 的泊松分布，n 为正整数，则 $E\\left(X^{2} \\mid X + Y = n\\right) =$ $\\underline{\\qquad\\quad}$",
+   "options": null,
+   "answer": "$\\frac{n(n+1)}{4}$",
+   "analysis": "因为随机变量 $X, Y$ 独立，且均服从参数为1的泊松分布，所以 $X + Y \\sim P(2)$ 下面先求 $X + Y = n$ 条件下， $X$ 的分布 $P\\{X = k | X + Y = n\\} = \\frac{P\\{X = k, X + Y = n\\}}{P\\{X + Y = n\\}}$ $= \\frac{P\\{X = k\\}P\\{Y = n - k\\}}{P\\{X + Y = n\\}} = C_n^k \\left( \\frac{1}{2} \\right)^k \\left( \\frac{1}{2} \\right)^{n-k}$ 故在 $X + Y = n$ 条件下， $X \\sim B\\left( n, \\frac{1}{2} \\right)$ $E(X | X + Y = n) = \\frac{n}{2}, D(X | X + Y = n) = \\frac{n}{4}, E(X^2 | X + Y = n) = \\frac{n^2}{4} + \\frac{n}{4} = \\frac{n(n + 1)}{4}$",
+   "module": "概率",
+   "topic": "条件分布与数字特征",
+   "level": "难题"
+  },
+  {
+   "n": 17,
+   "type": "解答",
+   "stem": "设锐角 $\\triangle ABC$ 周长为8，三条边长分别为 $|BC| = a$ ， $|AC| = b$ ， $|AB| = c$ ，三角形面积与三边长之间的关系为 $S = \\sqrt{4(4 - a)(4 - b)(4 - c)}$ ，将 $\\triangle ABC$ 绕 $AC$ 边旋转而构成一立体，试求使得立体体积最大的三边长 $a$ ， $b$ ， $c$ 的取值.",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "设 $AC$ 上的高为 $h$ （如图所示），则旋转体体积为 $V = \\frac{1}{3}\\pi h^2 b$ ——1分\n\n<fig>figs/mock/gw4s1-3-q17-sol-d2a2fa7f.jpg</fig>\n\n于是 $h = \\frac{2S}{b} = \\frac{4}{b}\\sqrt{(4 - a)(4 - b)(4 - c)}$ ，所以 $V = \\frac{16\\pi(4 - a)(4 - b)(4 - c)}{3b}$ ——2分\n\n构造 $F(a,b,c,\\lambda) = \\frac{16\\pi(4 - a)(4 - b)(4 - c)}{3b} +\\lambda (a + b + c - 8)$ ——4分\n\n解方程组 $\\left\\{ \\begin{array}{l} F_{a}^{\\prime} = -\\frac{16\\pi}{3b} (4 - b)(4 - c) + \\lambda = 0 \\\\ F_{b}^{\\prime} = -\\frac{16\\pi}{3b^{2}} (4 - a)(4 - b)(4 - c) - \\frac{16\\pi}{3b} (4 - a)(4 - c) + \\lambda = 0 \\\\ F_{c}^{\\prime} = -\\frac{16\\pi}{3b} (4 - a)(4 - b) + \\lambda = 0 \\\\ F_{\\lambda}^{\\prime} = a + b + c - 8 = 0 \\end{array} \\right.$\n\n由 $S = \\sqrt{4(4 - a)(4 - b)(4 - c)}$ 得，三角形三边长均小于4\n\n由 $\\left\\{\\begin{aligned}F_{a}^{\\prime}&=0\\\\ F_{c}^{\\prime}&=0\\end{aligned}\\right.$ 得，a=c——7 分\n\n再联立 $\\left\\{ \\begin{array}{l} F_{a}^{\\prime} = 0 \\\\ F_{b}^{\\prime} = 0 \\\\ a = c \\\\ F_{\\lambda}^{\\prime} = 0 \\end{array} \\right.$ 得， $\\left\\{ \\begin{array}{l} b(b - a) + (4 - a)(4 - b) = 0 \\\\ 2a + b - 8 = 0 \\end{array} \\right.$ ，进一步得 $b^{2} - 2b = 0$ ——8分\n\n解得 $b=2$，a=c=3——9 分\n\n故 $a = 3$ ， $b = 2$ ， $c = 3$ 时所得立体体积最大——10分\n\n【注】本题题源：2018年数学一16题/二19题/三17题",
+   "module": "高数",
+   "topic": "旋转体体积与条件极值",
+   "level": "中档"
+  },
+  {
+   "n": 18,
+   "type": "解答",
+   "stem": "设幂级数 $\\sum_{n=0}^{\\infty} a_n x^n$ 在 $(- \\infty, +\\infty)$ 内收敛，其和函数 $f(x)$ 满足$$f ^ {\\prime \\prime} (x) + x f ^ {\\prime} (x) + f (x) = 0, f (0) = \\frac{1}{\\sqrt{2 \\pi}}, f ^ {\\prime} (0) = 0.$$（1）证明 $a_{n+2}=-\\frac{1}{n+2}a_{n},(n=1,2,\\cdots)$ ;(2) 求 $f(x)$ 表达式.",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "(1) $f(x) = \\sum_{n=0}^{\\infty} a_n x^n$ , $f'(x) = \\sum_{n=1}^{\\infty} na_n x^{n-1}$\n$$f ^ {\\prime \\prime} (x) = \\sum_ {n = 2} ^ {\\infty} n (n - 1) a _ {n} x ^ {n - 2} - 1 \\text {分} \\\\ \\begin{array}{r l} f ^ {\\prime \\prime} (x) + x f ^ {\\prime} (x) + f (x) & = \\sum_ {n = 0} ^ {\\infty} a _ {n} x ^ {n} + \\sum_ {n = 1} ^ {\\infty} n a _ {n} x ^ {n} + \\sum_ {n = 2} ^ {\\infty} n (n - 1) a _ {n} x ^ {n - 2} \\\\ & = \\sum_ {n = 0} ^ {\\infty} a _ {n} x ^ {n} + \\sum_ {n = 0} ^ {\\infty} n a _ {n} x ^ {n} + \\sum_ {n = 0} ^ {\\infty} (n + 2) (n + 1) a _ {n + 2} x ^ {n} - 3 \\text {分} \\\\ & = \\sum_ {n = 0} ^ {\\infty} [ (n + 1) a _ {n} + (n + 2) (n + 1) a _ {n + 2} ] x ^ {n} = 0 \\end{array}$$\n于是 $a_{n} + (n + 2)a_{n + 2} = 0,(n = 0,1,2\\dots)$\n\n故 $a_{n+2}=-\\frac{1}{n+2}a_{n},(n=1,2,\\cdots)$ ——4分\n\n(2) 注意到 $a_0 = \\frac{1}{\\sqrt{2\\pi}}, a_1 = f'(0) = 0, a_2 = \\frac{f''(0)}{2} = -\\frac{f(0)}{2} = -\\frac{1}{2\\sqrt{2\\pi}}$ ——5分\n\n故 $n = 1,2,\\dots$ 有 $a_{2n - 1} = 0$ ——6分\n$$\\begin{array}{r l} a _ {2 n} & = (- 1) ^ {1} \\frac {1}{2 n} a _ {2 n - 2} = (- 1) ^ {2} \\frac {1}{2 n (2 n - 2)} a _ {2 n - 4} = (- 1) ^ {2} \\frac {1}{2 ^ {2} n (n - 1)} a _ {2 n - 4} \\\\ & = (- 1) ^ {3} \\frac {1}{2 ^ {2} n (n - 1) (2 n - 4)} a _ {2 n - 6} = (- 1) ^ {3} \\frac {1}{2 ^ {3} n (n - 1) (n - 2)} a _ {2 n - 6} \\end{array}$$\n故 $a_{2n} = (-1)^{n}\\frac{1}{2^{n}n!} a_{0} = \\frac{1}{\\sqrt{2\\pi}}\\frac{(-1)^{n}}{n!}\\left(\\frac{1}{2}\\right)^{n}$\n\n故 $f(x) = \\sum_{n=0}^{\\infty} a_n x^n = \\sum_{n=0}^{\\infty} a_{2n} x^{2n} = \\frac{1}{\\sqrt{2\\pi}} \\sum_{n=0}^{\\infty} \\frac{1}{n!} \\left(-\\frac{1}{2}\\right)^n x^{2n} = \\frac{1}{\\sqrt{2\\pi}} \\sum_{n=0}^{\\infty} \\frac{1}{n!} \\left(-\\frac{x^2}{2}\\right)^n$ ——10分又 $e^x = \\sum_{n=0}^{\\infty} \\frac{x^n}{n!}$ ，故 $f(x) = \\frac{1}{\\sqrt{2\\pi}} e^{-\\frac{x^2}{2}}, x \\in R$ ——12分\n\n【注】本题题源：2007年数学一20题",
+   "module": "高数",
+   "topic": "幂级数展开与求和",
+   "level": "难题"
+  },
+  {
+   "n": 19,
+   "type": "解答",
+   "stem": "设 $\\Sigma$ 为光滑闭曲面，取外侧 $I = \\iint_{\\Sigma}\\left(x^{3} - x\\right)dydz + \\left(y^{3} - 2y\\right)dzdx + \\left(z^{3} - 3z\\right)dxdy.$（1）确定曲面 $\\Sigma$ 使得 $I$ 最小；（2）若满足（1）的曲面 $\\Sigma$ 被锥面 $z = 2\\sqrt{x^2 + y^2}$ 所截且位于锥面上方的部分为 $\\Sigma_{1}$ ，曲面 $\\Sigma_{1}$ 的法向量向上，求 $\\iint_{\\Sigma_1} xdydz + ydzdx + zdxdy$ 。",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "（1）记 $\\Omega$ 是由 $\\Sigma$ 包含的空间闭区域， $I = \\iiint_{\\Omega} (3x^2 + 3y^2 + 3z^2 - 6)dv$ ——1分当 $x^2 + y^2 + z^2 \\leq 2$ 时， $I < 0$ 那么当 $\\Omega$ 是由球 $x^2 + y^2 + z^2 = 2$ 包围而成时， $I$ 取得最小值，曲面 $\\Sigma$ 方程 $x^2 + y^2 + z^2 = 2$ ——3分\n\n（2）联立 $\\left\\{ \\begin{array}{l} x^2 + y^2 + z^2 = 2 \\\\ z = 2\\sqrt{x^2 + y^2} \\end{array} \\right.$ 得 $x^{2} + y^{2} = \\frac{2}{5}$ ，记 $D = \\left\\{(x, y) \\mid x^{2} + y^{2} \\leq \\frac{2}{5}\\right\\}$ ——4分\n\n法一： $I_{1} = \\iint_{\\Sigma_{1}} xdydz + ydzdx + zdxdy$ ，曲面 $\\Sigma_{1}$ 的法向量为 $\\frac{1}{\\sqrt{2}}(x, y, z)$ ——6分于是 $I_{1} = \\iint_{\\Sigma_{1}} \\left( \\frac{x^{2}}{\\sqrt{2}} + \\frac{y^{2}}{\\sqrt{2}} + \\frac{z^{2}}{\\sqrt{2}} \\right) ds = \\sqrt{2} \\iint_{\\Sigma_{1}} ds = \\sqrt{2} \\iint_{D} \\sqrt{\\left(-\\frac{x}{z}\\right)^{2} + \\left(-\\frac{y}{z}\\right)^{2} + 1} dx dy$ ——8分化简得 $I_{1} = 2 \\iint_{D} \\frac{1}{\\sqrt{2 - x^{2} - y^{2}}} dx dy$ ——10分令 $x = r\\cos \\theta$ ， $y = r\\sin \\theta$\n$$I _ {1} = 2 \\int_ {0} ^ {2 \\pi} d \\theta \\int_ {0} ^ {\\sqrt {\\frac {2}{5}}} \\frac {r}{\\sqrt {2 - r ^ {2}}} d r = 4 \\pi \\left(- \\sqrt {2 - r ^ {2}}\\right) \\Big | _ {0} ^ {\\sqrt {\\frac {2}{5}}} = 4 \\sqrt {2} \\pi \\left(1 - \\frac {2}{\\sqrt {5}}\\right) - 1 2 \\text {分}$$\n\n法二：补面 $\\Sigma_{2}:\\left\\{ \\begin{array}{l}z = 2\\sqrt{\\frac{2}{5}}\\\\ x^{2} + y^{2}\\leq \\frac{2}{5} \\end{array} \\right.$ ，取上侧——5分\n\n$\\Sigma_{1}$ 与 $\\Sigma_{2}$ 包围的封闭区域为 $\\Omega$ ，那么\n$$I _ {1} = \\left(\\oiint_ {\\Sigma_ {1} + \\Sigma_ {2} ^ {-}} + \\iint_ {\\Sigma_ {2}}\\right) x d y d z + y d z d x + z d x d y = \\iiint_ {\\Omega} 3 d V + \\iint_ {x ^ {2} + y ^ {2} \\leq \\frac {2}{5}} 2 \\sqrt {\\frac {2}{5}} d x d y - 7 \\text {分} \\\\ \\iiint_ {\\Omega} d V = \\int_ {2 \\sqrt {\\frac {2}{5}}} ^ {\\sqrt {2}} d z \\iint_ {x ^ {2} + y ^ {2} \\leq 2 - z ^ {2}} d x d y = \\int_ {2 \\sqrt {\\frac {2}{5}}} ^ {\\sqrt {2}} \\pi (2 - z ^ {2}) d z = \\pi \\left(\\frac {4 \\sqrt {2}}{3} - \\frac {4 4 \\sqrt {2}}{1 5 \\sqrt {5}}\\right) - 9 \\text {分} \\\\ \\iint_ {x ^ {2} + y ^ {2} \\leq \\frac {2}{5}} 2 \\sqrt {\\frac {2}{5}} d x d y = 2 \\sqrt {\\frac {2}{5}} \\cdot \\pi \\cdot \\frac {2}{5} = \\frac {4 \\sqrt {2} \\pi}{5 \\sqrt {5}} - 1 1 \\text {分}$$\n故 $I_{1} = 4\\sqrt{2}\\pi -\\frac{44\\sqrt{2}\\pi}{5\\sqrt{5}} +\\frac{4\\sqrt{2}\\pi}{5\\sqrt{5}} = 4\\sqrt{2}\\pi \\left(1 - \\frac{2}{\\sqrt{5}}\\right)$ ——12分\n\n【注】本题题源：2021年数学一20题",
+   "module": "高数",
+   "topic": "高斯公式与曲面积分",
+   "level": "中档"
+  },
+  {
+   "n": 20,
+   "type": "解答",
+   "stem": "设 $f(x)$ 在 $[0,1]$ 上一阶可导，且 $M = \\max_{x\\in [0,1]}\\left\\{\\left|f'(x)\\right|\\right\\}$ . 证明：对任意 $x\\in (0,1)$ ，均有$$\\left| \\frac{\\int_ {0} ^ {x} f (t) d t}{x} - \\int_ {0} ^ {1} f (x) d x \\right| \\leq \\frac{M}{8 x}.$$",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "欲证 $\\left|\\frac{\\int_0^x f(t)dt}{x} -\\int_0^1 f(x)dx\\right|\\leq \\frac{M}{8x}$ ，只需证 $\\left|\\int_0^x f(t)dt - x\\int_0^1 f(x)dx\\right|\\leq \\frac{M}{8}$\n\n令 $F(x) = \\int_0^x f(t)dt$\n\n于是 $F(1) = F(x) + F'(x)(1 - x) + \\frac{F''(\\xi_1)}{2}(1 - x)^2$ ①——2分\n\n$F(0)=0=F(x)+F'(x)(-x)+\\frac{F''(\\xi_{2})}{2}x^{2}$ ②，其中 $0<\\xi_{2}<x<\\xi_{1}<1$ ——4分\n\n①×x+②×(1-x)，得 $xF(1) = F(x) + \\frac{F''(\\xi_1)}{2}(1 - x)^2 x + \\frac{F''(\\xi_2)}{2}(1 - x)x^2$\n\n代入 $F(1) = \\int_{0}^{1} f(t) dt$ ， $F''(x) = f'(x)$ ，得\n$$\\left| \\int_ {0} ^ {x} f (t) d t - x \\int_ {0} ^ {1} f (x) d x \\right| = \\left| \\frac {f ^ {\\prime} (\\xi_ {1})}{2} (1 - x) ^ {2} x + \\frac {f ^ {\\prime} (\\xi_ {2})}{2} (1 - x) x ^ {2} \\right| - 6 \\text {分}$$\n$\\forall x \\in (0,1)$ ，有 $\\left|\\frac{f'(\\xi_1)}{2}(1 - x)^2 x + \\frac{f'(\\xi_2)}{2}(1 - x) x^2\\right| \\leq \\frac{(1 - x)x}{2}\\left[\\left|f'(\\xi_1)\\right|(1 - x) + \\left|f'(\\xi_2)\\right|x\\right]$\n\n因为 $\\left|f'(x)\\right|\\leq M$ 恒成立，所以 $\\forall x\\in(0,1)$ ，有\n$$\\left| \\int_ {0} ^ {x} f (t) d t - x \\int_ {0} ^ {1} f (x) d x \\right| \\leq \\frac {(1 - x) x}{2} [ M (1 - x) + M x ] = \\frac {M (1 - x) x}{2} - 9$$\n因为 $\\frac{(1 - x)x}{2} \\leq \\frac{1}{2} \\cdot \\left( \\frac{1 - x + x}{2} \\right)^2 = \\frac{1}{8}$\n\n即对任意 $x \\in (0,1)$ ，均有 $\\left|\\frac{\\int_0^x f(t)dt}{x} - \\int_0^1 f(x)dx\\right| \\leq \\frac{M}{8x}$ ——12分\n\n【注】本题题源：2024年数学一19题/数学二21题/数学三20题",
+   "module": "高数",
+   "topic": "泰勒公式与积分不等式",
+   "level": "难题"
+  },
+  {
+   "n": 21,
+   "type": "解答",
+   "stem": "设二次型 $f(x_{1},x_{2})$ 的二次型矩阵为 $A = \\begin{pmatrix} 2 & -1 \\\\ -1 & 1 \\end{pmatrix}$ ，二次型 $g(x_{1},x_{2}) = x_{1}^{2} - x_{1}x_{2} + ax_{2}^{2}$ .（1）求一个可逆矩阵 D，使 $A = D^{T}D$ ；（2）若 $\\max_{x\\neq 0}\\frac{g(x)}{f(x)} = \\frac{3}{2}$ ，其中 $x = \\binom{x_1}{x_2}$ ，求参数 $a$ 的值.",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "法一：（1） $f(x_{1},x_{2})=x^{T}Ax=2x_{1}^{2}-2x_{1}x_{2}+x_{2}^{2}=x_{1}^{2}+(x_{1}-x_{2})^{2}$\n\n令 $\\left\\{ \\begin{array}{l} x_{1} = y_{1} \\\\ x_{1} - x_{2} = y_{2} \\end{array} \\right.$ ，得 $f(x_{1},x_{2}) = y_{1}^{2} + y_{2}^{2} = y^{T}Ey$ ，且 $\\left( \\begin{array}{c}x_{1}\\\\ x_{2} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 0\\\\ 1 & -1 \\end{array} \\right)\\left( \\begin{array}{c}y_{1}\\\\ y_{2} \\end{array} \\right)$ ——1分\n\n取 $D_{1} = \\left( \\begin{array}{cc}1 & 0\\\\ 1 & -1 \\end{array} \\right)$ ，则 $x = D_{1}y$ ， $x^{T}Ax = y^{T}D_{1}^{T}AD_{1}y = y^{T}Ey$ ——3分\n故 $D_1^T AD_1 = E$ ， $A = \\left(D_1^{-1}\\right)^TD_{1}^{-1}$ ，取 $D = D_{1}^{-1}$ 即可\n又 $D_{1}^{-1} = \\left( \\begin{array}{cc}1 & 0\\\\ 1 & -1 \\end{array} \\right)$ ，所以存在 $D = \\left( \\begin{array}{cc}1 & 0\\\\ 1 & -1 \\end{array} \\right)$ ，使得 $A = D^{T}D$ ——5分\n（2） $g(x_{1},x_{2}) = x^{T}Bx = (x_{1},x_{2})\\left( \\begin{array}{cc}1 & -\\frac{1}{2}\\\\ -\\frac{1}{2} & a \\end{array} \\right)\\left( \\begin{array}{c}x_{1}\\\\ x_{2} \\end{array} \\right)$ 需先化简 $\\frac{g(x)}{f(x)}$ 为分子分母只含平方项\n由（1）得 $\\frac{g(x)}{f(x)} = \\frac{x^TBx}{x^TAx}\\frac{x = D_1y}{y^TD_1^T BD_1y} = \\frac{y^TD_1^T BD_1y}{y^TD_1^T AD_1y} = \\frac{y^TD_1^T BD_1y}{y^Ty}$ ——6分 $\\because \\left(D_1^T BD_1\\right)^T = D_1^TB^T D_1 = D_1^T BD_1$ ∴正交矩阵 $Q$ ，使得 $Q^{T}\\left(D_{1}^{T}BD_{1}\\right)Q = \\Lambda$ ，且 $Q^{T}Q = E$ ， $\\Lambda = \\left( \\begin{array}{cc}\\lambda_{1} & 0\\\\ 0 & \\lambda_{2} \\end{array} \\right)$ 则 $\\frac{g(x)}{f(x)}\\stackrel {x = D_1y}{=} \\frac{y^TD_1^T BD_1y}{y^Ty}\\stackrel {y = Qz}{=} \\frac{z^TO^T(D_1^T BD_1)Qz}{z^TO^TOz} = \\frac{z^TTz}{z^TZ} = \\frac{\\lambda_1z_1^2 + \\lambda_2z_2^2}{z_1^2 + z_2^2}$ ——8分\n故 $\\max_{x\\neq 0}\\frac{g(x)}{f(x)} = \\max_{z\\neq 0}\\frac{\\lambda_1z_1^2 + \\lambda_2z_2^2}{z_1^2 + z_2^2} = \\max \\{\\lambda_1,\\lambda_2\\}$ ——9分\n问题转化为求 $D_{1}^{T}BD_{1}$ 的特征值，特征向量 $D_{1}^{T}BD_{1} = \\left( \\begin{array}{cc}1 & 1\\\\ 0 & -1 \\end{array} \\right)\\left( \\begin{array}{cc}1 & -\\frac{1}{2}\\\\ -\\frac{1}{2} & a \\end{array} \\right)\\left( \\begin{array}{cc}1 & 0\\\\ 1 & -1 \\end{array} \\right) = \\left( \\begin{array}{cc}a & \\frac{1}{2} -a\\\\ \\frac{1}{2} -a & a \\end{array} \\right)$ $|\\lambda E - D_1^T BD_1| = \\left| \\begin{array}{cc}\\lambda -a & a - \\frac{1}{2}\\\\ a - \\frac{1}{2} & \\lambda -a \\end{array} \\right| = (\\lambda -a)^2 -\\left(a - \\frac{1}{2}\\right)^2 = (\\lambda -\\frac{1}{2})\\left(\\lambda -2a + \\frac{1}{2}\\right) = 0$ 则 $\\lambda_{1} = \\frac{1}{2},\\lambda_{2} = 2a - \\frac{1}{2}$ ——10分\n\n$\\max_{x \\neq 0} \\frac{g(x)}{f(x)} = \\max_{z \\neq 0} \\frac{\\lambda_1 z_1 + \\lambda_2 z_2}{z_1^2 + z_2^2} = \\max \\left\\{\\frac{1}{2}, 2a - \\frac{1}{2}\\right\\}$ ——11分\n而 $\\max_{x \\neq 0} \\frac{g(x)}{f(x)} = \\frac{3}{2}$ ，故 $2a - \\frac{1}{2} = \\frac{3}{2} \\Rightarrow a = 1$ ——12分\n综上， $a = 1$\n\n法二：（1）依题知 $f(x_1, x_2) = 2x_1^2 - 2x_1x_2 + x_2^2 = 2\\left(x_1 - \\frac{1}{2}x_2\\right)^2 + \\frac{1}{2}x_2^2$ ——2分\n令 $\\left\\{ \\begin{array}{c} \\sqrt{2}x_1 - \\frac{\\sqrt{2}}{2}x_2 = y_1 \\\\ \\frac{1}{\\sqrt{2}}x_2 = y_2 \\end{array} \\right.$ ，得 $\\left\\{ \\begin{array}{c} x_1 = \\frac{1}{\\sqrt{2}}y_1 + \\frac{1}{\\sqrt{2}}y_2 \\\\ x_2 = \\sqrt{2}y_2 \\end{array} \\right.$ ——4分\n取 $D = \\begin{pmatrix} \\sqrt{2} & -\\frac{\\sqrt{2}}{2} \\\\ 0 & \\frac{1}{\\sqrt{2}} \\end{pmatrix}$ ——5分\n则 $A = D^T D = \\begin{pmatrix} \\sqrt{2} & 0 \\\\ -\\frac{\\sqrt{2}}{2} & \\frac{1}{\\sqrt{2}} \\end{pmatrix} \\begin{pmatrix} \\sqrt{2} & -\\frac{\\sqrt{2}}{2} \\\\ 0 & \\frac{1}{\\sqrt{2}} \\end{pmatrix} = \\begin{pmatrix} 2 & -1 \\\\ -1 & 1 \\end{pmatrix}$ ——6分\n（2）当 $x = D^{-1}y$ 时， $f(x_1, x_2) = x^T A x = y^T y = y_1^2 + y_2^2$ ——7分 $g(x_1, x_2) = (x_1 - \\frac{1}{2}x_2)^2 + (a - \\frac{1}{4})x_2^2 = (\\frac{1}{\\sqrt{2}}y_1)^2 + (a - \\frac{1}{4})(\\sqrt{2}y_2)^2 = \\frac{y_1^2}{2} + (2a - \\frac{1}{2})y_2^2$ ——9分\n那么 $\\max_{x \\neq 0} \\frac{g(x)}{f(x)} = \\max_{y \\neq 0} \\frac{\\frac{1}{2}y_1^2 + (2a - \\frac{1}{2})y_2^2}{y_1^2 + y_2^2} = \\max \\left\\{\\frac{1}{2}, 2a - \\frac{1}{2}\\right\\}$ ——11分\n因为 $\\max \\left\\{\\frac{1}{2}, 2a - \\frac{1}{2}\\right\\} = \\frac{3}{2}$ 所以 $2a - \\frac{1}{2} = \\frac{3}{2}$ ，即 $a = 1$ ——12分\n\n【注】本题题源：2022年数学二 22 题/三 21 题",
+   "module": "线代",
+   "topic": "正定二次型与瑞利商",
+   "level": "中档"
+  },
+  {
+   "n": 22,
+   "type": "解答",
+   "stem": "设 $X_{1}, X_{2}, \\cdots, X_{n}$ 为来自正态总体 $N\\left(\\mu, \\sigma^{2}\\right)$ 的简单随机样本， $Y_{1}, Y_{2}, \\cdots, Y_{m}$ 为来自正态总体 $N\\left(2\\mu, \\sigma^{2}\\right)$ 的简单随机样本，且两样本相互独立，其中 $\\mu$ 是未知参数， $\\sigma$ 是已知的正实数，利用样本 $X_{1}, X_{2}, \\cdots, X_{n}$ ， $Y_{1}, Y_{2}, \\cdots, Y_{m}$ ，求 $\\mu$ 的最大似然估计量 $\\hat{\\mu}$ ，并求 $D\\left(\\hat{\\mu}\\right)$ .",
+   "options": null,
+   "answer": "见解析",
+   "analysis": "$f_{X}(x) = \\frac{1}{\\sqrt{2\\pi}\\sigma} e^{-\\frac{(x - \\mu)^{2}}{2\\sigma^{2}}}, f_{Y}(y) = \\frac{1}{\\sqrt{2\\pi}\\sigma} e^{-\\frac{(y - 2\\mu)^{2}}{2\\sigma^{2}}} - 1$ 分\n\n构造似然函数， $L(\\mu) = (2\\pi)^{-\\frac{n}{2}}\\sigma^{-n}e^{-\\frac{1}{2\\sigma^2}\\sum_{i = 1}^{n}(x_i - \\mu)^2}(2\\pi)^{-\\frac{m}{2}}\\sigma^{-m}e^{-\\frac{1}{2\\sigma^2}\\sum_{j = 1}^{m}(y_j - 2\\mu)^2}$ —3分\n$$\\ln L (\\mu) = - \\frac {m + n}{2} \\ln (2 \\pi) - (m + n) \\ln \\sigma - \\frac {1}{2 \\sigma^ {2}} \\left[ \\sum_ {i = 1} ^ {n} \\left(x _ {i} - \\mu\\right) ^ {2} + \\sum_ {j = 1} ^ {m} \\left(y _ {j} - 2 \\mu\\right) ^ {2} \\right] - 4 \\text {分}$$\n$\\frac{d\\ln L(\\mu)}{d\\mu} = \\frac{1}{2\\sigma^2}\\left[2\\sum_{i = 1}^{n}(x_i - \\mu) + 4\\sum_{j = 1}^{m}(y_j - 2\\mu)\\right]$ ，令 $\\frac{d\\ln L(\\mu)}{d\\mu} = 0$ ——6分\n\n得 $\\hat{\\mu} = \\frac{1}{n + 4m}\\left(\\sum_{i=1}^{n}X_i + 2\\sum_{j=1}^{m}Y_j\\right)$ ——8分\n\n于是 $D\\left(\\hat{\\mu}\\right) = \\frac{1}{(n + 4m)^2}\\left[D\\left(\\sum_{i=1}^{n}X_i\\right) + 4D\\left(\\sum_{j=1}^{m}Y_j\\right)\\right] = \\frac{1}{(n + 4m)^2}\\left(n\\sigma^2 + 4m\\sigma^2\\right)$ ——10分\n\n即 $D\\left(\\hat{\\mu}\\right) = \\frac{\\sigma^2}{n + 4m}$ ——12分\n\n【注】本题题源：2022年数学一/三22题",
+   "module": "概率",
+   "topic": "最大似然估计与方差",
+   "level": "常规"
+  }
+ ],
+ "missingSol": []
+}
