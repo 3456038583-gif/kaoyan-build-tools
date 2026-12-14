@@ -9,6 +9,7 @@ kaoyan-hub/figs/mock/ and kaoyan-math-standalone/figs/mock/, writes out/papers/z
 and updates papers.json.
 """
 import glob
+import html as html_lib
 import json
 import os
 import re
@@ -145,12 +146,21 @@ def patch_paper_chunk(pid, md):
             'B. $\\left.\\frac{\\partial f}{\\partial x}\\right|_{(0,0)}=\\left.\\frac{\\partial f}{\\partial y}\\right|_{(0,0)}$ ，且 $\\left.\\frac{\\partial^{2}f}{\\partial y\\partial x}\\right|_{(0,0)}=\\left.\\frac{\\partial^{2}f}{\\partial x\\partial y}\\right|_{(0,0)}.$',
             'B. $\\left.\\frac{\\partial f}{\\partial x}\\right|_{(0,0)}=\\left.\\frac{\\partial f}{\\partial y}\\right|_{(0,0)}$ ，且 $\\left.\\frac{\\partial^{2}f}{\\partial y\\partial x}\\right|_{(0,0)}\\neq\\left.\\frac{\\partial^{2}f}{\\partial x\\partial y}\\right|_{(0,0)}.$'
         )
-    # Fix upside-down header artifact in s3-1 Q20
+    # Fix upside-down header artifact in s3-1 Q20 & stray bleed-through / footer
     if pid == 'zyx3s3-1':
         md = md.replace('## (代 SI 令部题本)\n', '')
+    if pid == 'zyx3s3-3':
+        md = re.sub(r'\n*\$\$\s*\\frac\s*\{e\}\{e\}\s*\$\$\n*', '\n', md)
+    if pid == 'zyx3s2-2':
+        md = md.replace('2027 年全国硕士研究生招生考试', '')
     # Fix minor OCR typo 一1倍 -> -1倍 in s2-2 Q9
     if pid == 'zyx3s2-2':
         md = md.replace('第1行的一1倍', '第1行的 $-1$ 倍')
+    # Wrap plain-text math options consistently
+    md = md.replace('A. y = 2x - 2.', 'A. $y = 2x - 2$.')
+    md = md.replace('A.y = 2x - 2.', 'A. $y = 2x - 2$.')
+    md = md.replace('C. p < 0, q > 0.', 'C. $p < 0, q > 0$.')
+    md = md.replace('D. p > 0, q > 0.', 'D. $p > 0, q > 0$.')
     # Fix Greek alpha typo in s1-3 Q6 / s2-3 Q9
     md = md.replace('(-α_{2}, α_{1} + α_{3}, 2α_{1} + 2α_{3})', r'(-\alpha_{2}, \alpha_{1} + \alpha_{3}, 2\alpha_{1} + 2\alpha_{3})')
     md = md.replace('(\\alpha_{1} + \\alpha_{3}, -α_{2}, 2α_{1} - α_{3})', r'(\alpha_{1} + \alpha_{3}, -\alpha_{2}, 2\alpha_{1} - \alpha_{3})')
@@ -281,11 +291,25 @@ def parse_paper_questions(pid, md, raw_dir):
                 stem = stem + '\n' + '\n'.join(fig_tags)
             qs.append({'n': n, 'stem': stem, 'options': opts})
         else:
-            # Fill-in or essay
-            stem = raw.replace('\\_\\_\\_\\_', '\\underline{\\qquad\\quad}')
-            stem = re.sub(r'_{3,}', r'\\underline{\\qquad\\quad}', stem)
-            stem = re.sub(r'=\s*\\_\s*\.?$', r'= \\underline{\\qquad\\quad}.', stem)
-            qs.append({'n': n, 'stem': stem, 'options': None})
+            # Fill-in or essay: ensure all blanks are valid KaTeX math ($\underline{\qquad\quad}$)
+            stem = raw
+            # If \_\_\_\_ or ____ or \_ is already inside $...$, replace directly without adding extra $
+            stem = re.sub(r'=\s*(?:\\_){1,}\s*\$', r'= \\underline{\\qquad\\quad}$', stem)
+            stem = re.sub(r'=\s*_{3,}\s*\$', r'= \\underline{\\qquad\\quad}$', stem)
+            # Replace raw markdown blanks \_\_\_\_ or ____ outside math with $\underline{\qquad\quad}$
+            stem = stem.replace('\\_\\_\\_\\_', r'$\underline{\qquad\quad}$')
+            stem = re.sub(r'(?:\\_){2,}|_{3,}', r'$\\underline{\\qquad\\quad}$', stem)
+            stem = re.sub(r'=\s*\\_\s*([.。．]?)$', r'= $\\underline{\\qquad\\quad}$\1', stem)
+            # Fix un-mathed 'a = $\underline{\qquad\quad}$' -> '$a = \underline{\qquad\quad}$'
+            stem = re.sub(r'(?:^|\n)\s*([a-zA-Z])\s*=\s*\$\\underline\{\\qquad\\quad\}\$', r' $\1 = \\underline{\\qquad\\quad}$', stem)
+            # Merge adjacent '$... =$' + ' $\underline{\qquad\quad}$' -> '$... = \underline{\qquad\quad}$'
+            stem = re.sub(r'=\s*\$\s*\$\\underline\{\\qquad\\quad\}\$', r'= \\underline{\\qquad\\quad}$', stem)
+            # If a fill-in question (11..16) still ends with bare '= $' (or '= $ .'), insert \underline{\qquad\quad}
+            if 11 <= n <= 16 and r'\underline' not in stem:
+                stem = re.sub(r'=\s*\$\s*([.。．]?)$', r'= \\underline{\\qquad\\quad}$\1', stem)
+                if r'\underline' not in stem:
+                    stem = re.sub(r'([.。．]?)$', r' $\\underline{\\qquad\\quad}$\1', stem)
+            qs.append({'n': n, 'stem': stem.strip(), 'options': None})
     return qs
 
 
@@ -336,38 +360,78 @@ def split_sol_blocks(md):
     return blocks
 
 
+def html_table_to_tbl(m):
+    """Convert MinerU HTML <table>...</table> into site <tbl>...</tbl> syntax."""
+    tbl_html = html_lib.unescape(m.group(0))
+    rows = []
+    for tr in re.findall(r'<tr[^>]*>([\s\S]*?)</tr>', tbl_html, re.I):
+        cells = re.findall(r'<t[dh][^>]*>([\s\S]*?)</t[dh]>', tr, re.I)
+        cleaned = []
+        for c in cells:
+            c = re.sub(r'<[^>]+>', '', c).strip()
+            c = c.replace('∞', r'\infty')
+            # Wrap pure math-like cells (intervals, signs, variable headers, f''(x)) in $...$ if not already
+            if c and '$' not in c and not re.search(r'[\u4e00-\u9fff]', c):
+                c = f'${c}$'
+            cleaned.append(c.replace('|', r'\|').replace(';', r'\;'))
+        if any(cleaned):
+            rows.append('|'.join(cleaned))
+    if not rows:
+        return ''
+    return '\n<tbl>' + ';'.join(rows) + '</tbl>\n'
+
+
 def clean_sol_body(text, pid, n, raw_dir):
     def repl_img(m):
         tag = copy_fig(raw_dir, m.group(1).strip(), pid, n, 'sol')
         return f'\n{tag}\n' if tag else ''
     text = re.sub(r'!\[[^\]]*\]\(([^)]+)\)', repl_img, text)
+    # Convert HTML tables to <tbl>...</tbl> BEFORE stripping other HTML tags
+    text = re.sub(r'<table[\s\S]*?</table>', html_table_to_tbl, text, flags=re.I)
+    text = html_lib.unescape(text)
     out_lines = []
     for ln in text.splitlines():
         ln = re.sub(r'^\s*#{1,6}\s*', '', ln)
         ln = re.sub(r'\*\*([^*]+)\*\*', r'\1', ln)
         ln = ln.replace('<br>', ' ').replace('<br/>', ' ')
-        ln = re.sub(r'</?[A-Za-z][A-Za-z0-9]*(?:\s[^<>]*)?/?>',
-                    lambda m: m.group(0) if m.group(0).startswith('<fig') or m.group(0) == '</fig>' else '', ln)
+        # Keep <fig> and <tbl> tags; strip only genuine HTML tags (not math inequalities)
+        ln = re.sub(r'</?(?:div|span|p|sup|sub|table|tr|td|th|thead|tbody|center|font|small|u)(?:\s[^<>]*)?/?>', '', ln, flags=re.I)
+        # Drop known reverse-page bleed-through lines in s3-2 Q12 etc.
+        if ln.strip() in ('面从', '景干', '次因', '解答题', '[1]', '[Unreadable]', '题答案：', '图2-10', r'$$\frac {8}{4} = 0$$'):
+            continue
         out_lines.append(ln.rstrip())
     text = '\n'.join(out_lines)
+    # Fix escaped subscripts outside math: x=P\_{1}z -> $x = P_1 z$
+    text = text.replace(r'x=P\_{1}z', r'$x = P_1 z$').replace(r'y=P\_{2}z', r'$y = P_2 z$')
+    # Fix minor OCR typos & bare Chinese in math
+    text = text.replace('己 $D = ', '记 $D = ')
+    text = text.replace(r'\mathrm{原式}', r'\text{原式}')
+    text = re.sub(r'(?<!\\text\{)(?<!\\text \{)(其他\.?)', lambda m: m.group(1), text)
+    text = re.sub(r'(&\s*(?:\\quad\s*)?)其他(\.?)', r'\1\\text{其他}\2', text)
     text = re.sub(r'\n*\$\$\s*\n([\s\S]*?)\n\s*\$\$\n*', lambda m: '\n$$' + m.group(1).strip() + '$$\n', text)
     text = re.sub(r'\n{3,}', '\n\n', text).strip()
     return text
 
 
 def shorten_topic(kp_text):
-    """Turn '本题考查斜渐近线的求法以及函数极限计算.' into a concise 4-10 char topic tag."""
+    """Turn '本题考查斜渐近线的求法以及函数极限计算.' into a clean, non-truncated topic tag."""
     s = kp_text.strip()
     s = re.sub(r'^本题考查', '', s)
     s = re.sub(r'[。．.]$', '', s)
-    # Take first clause if long
-    parts = re.split(r'[，,；;。]|以及|和|与', s)
-    t = parts[0].strip()
+    parts = [p.strip() for p in re.split(r'[，,；;。、]|以及|和|与|及', s) if p.strip()]
+    t = parts[0] if parts else s
     if len(t) <= 3 and len(parts) > 1:
-        t = (parts[0] + '与' + parts[1]).strip()
-    t = re.sub(r'的求法$|的计算$|的判定$|的判断$|的概念$|的性质$|的应用$|问题$', '', t).strip()
-    if len(t) > 12:
-        t = t[:12]
+        t = parts[0] + '与' + parts[1]
+    t = re.sub(r'的(?:求法|计算|判定|判断|概念|性质|应用|求解|分类|意义|关系|条件|证明|定义|问题)$', '', t).strip()
+    t = re.sub(r'(?:问题|的求|的计)$', '', t).strip()
+    # Keep complete phrases instead of chopping mid-word
+    if len(t) > 14:
+        t = re.sub(r'^利用|^求|^根据', '', t).strip()
+        if len(t) > 14 and '的' in t:
+            cand = t.split('的', 1)[1].strip()
+            if len(cand) >= 4:
+                t = cand
+    t = re.sub(r'[、，,的之与和及]$', '', t).strip()
     return t or '综合题'
 
 
@@ -389,6 +453,7 @@ def parse_sol_block(pid, n, raw, raw_dir):
     elif n <= 16:
         ans = re.sub(r'^应填\s*', '', ans).strip()
         ans = re.sub(r'[。．.]$', '', ans).strip()
+        ans = re.sub(r'[。．.]\$$', '$', ans).strip()
     else:
         ans = '见解析'
 
@@ -415,9 +480,10 @@ def default_level(n):
 
 
 def norm_key(stem):
-    """Normalize a question stem for cross-subject matching (Math II <- Math I/III)."""
+    """Normalize a question stem for cross-subject matching (Math II/III <- Math I)."""
     s = re.sub(r'\s+', '', stem or '')
     s = re.sub(r'\\(?:mathrm|mathbf|boldsymbol|pmb|left|right|displaystyle|quad|qquad|underline|,|;|\s)', '', s)
+    s = re.sub(r'[{}$]', '', s)
     s = s.replace('，', ',').replace('。', '.').replace('．', '.').replace('（', '(').replace('）', ')')
     return s[:60]
 
@@ -484,6 +550,7 @@ def main():
     sol_lookup = {}  # norm_key(stem) -> (ans, analysis, topic)
 
     # First process Math I & Math III (which have complete official solutions)
+    # Process Math I first so its cleaner scan is preserved in sol_lookup and reused for identical Math III & Math II questions.
     for subj, p_chunks, s_chunks, p_key, s_key in [
         (1, s1_p_chunks, s1_s_chunks, 's1-paper', 's1-sol'),
         (3, s3_p_chunks, s3_s_chunks, 's3-paper', 's3-sol'),
@@ -499,6 +566,14 @@ def main():
                 n = q['n']
                 raw_sol = s_blocks.get(n, '')
                 ans, analysis, topic = parse_sol_block(pid, n, raw_sol, os.path.join(RAW_ROOT, s_key))
+                nk = norm_key(q['stem'])
+                # For Math III, if an identical question exists in cleaner Math I scan, prefer Math I's clean solution
+                if subj == 3 and nk in sol_lookup:
+                    s1_ans, s1_analysis, s1_topic = sol_lookup[nk]
+                    if s1_ans.rstrip('.。') == ans.rstrip('.。') or (n >= 17 and s1_ans == '见解析'):
+                        analysis = s1_analysis
+                        if s1_topic:
+                            topic = s1_topic
                 q_obj = {
                     'n': n,
                     'module': M.module_of(subj, n) if hasattr(M, 'module_of') else (
@@ -512,8 +587,8 @@ def main():
                     'analysis': analysis,
                 }
                 final_qs.append(q_obj)
-                if ans and analysis:
-                    sol_lookup[norm_key(q['stem'])] = (ans, analysis, topic)
+                if ans and analysis and nk not in sol_lookup:
+                    sol_lookup[nk] = (ans, analysis, topic)
             out_path = os.path.join(OUT_PAPERS, f'{pid}.json')
             with open(out_path, 'w', encoding='utf-8') as f:
                 json.dump({'id': pid, 'questions': final_qs}, f, ensure_ascii=False, indent=2)

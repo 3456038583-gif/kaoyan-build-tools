@@ -1,303 +1,303 @@
 {
- "id": "gw4s1-4",
- "name": "郭伟四套卷（数一）· 卷四",
- "source": "2027 郭伟冲刺四套卷（数一）",
- "subject": 1,
- "paperPdf": "/Users/feikntn111/Desktop/考研数学资料/27 郭伟冲刺 4 套卷/2027郭伟冲刺四套卷数一（卷四）.pdf",
- "solPdf": "/Users/feikntn111/Desktop/考研数学资料/27 郭伟冲刺 4 套卷/2027郭伟冲刺四套卷数一（卷四）解析.pdf",
- "questions": [
-  {
-   "n": 1,
-   "type": "选择",
-   "stem": "设 $f(x)$ 在 $(- \\infty, + \\infty)$ 内连续，下述 4 个命题正确的个数为（）①对任意正常数 $a$ ， $\\int_{-a}^{a}f(x)dx = 0\\Leftrightarrow f(x)$ 为奇函数②对任意正常数 $a$ ， $\\int_{-a}^{a}f(x)dx = 2\\int_0^a f(x)dx\\Leftrightarrow f(x)$ 为偶函数③对任意常数 $a$ 及常数 $\\omega > 0$ ， $\\int_{a}^{a + \\omega} f(x) dx$ 与 $a$ 无关 $\\Leftrightarrow f(x)$ 有周期 $\\omega$④ $\\int_0^x f(t)dt$ 对 $x$ 有周期 $\\omega \\Leftrightarrow \\int_0^\\omega f(t)dt = 0$",
-   "options": [
-    "4个",
-    "3个",
-    "2个",
-    "1个"
-   ],
-   "answer": "B",
-   "analysis": "①②③正确，④不正确\n对于①，将a看成变量，两边对a求导\n由 $\\int_{-a}^{a}f(x)dx=0\\Rightarrow f(a)-(-f(-a))=0\\Rightarrow f(a)=-f(-a)\\Rightarrow f(x)$ 为奇函数\n反之，设 $f(x)$ 为奇函数 $f(x)=-f(-x)\\Rightarrow\\int_{-a}^{a}f(x)dx=\\int_{a}^{-a}f(-x)d(-x)\\Rightarrow\\int_{-a}^{a}f(x)dx=\\int_{a}^{-a}f(x)dx\\Rightarrow\\int_{-a}^{a}f(x)dx=0$ 对于②，其证明与①类似\n对于③，设 $\\int_{a}^{a+\\omega}f(x)dx$ 与a无关，于是 $\\left(\\int_{a}^{a+\\omega}f(x)dx\\right)_{a}^{\\prime}=0\\Rightarrow f(a+\\omega)-f(a)=0\\Rightarrow f(x)$ 具有周期 $\\omega$ 反之，设 $f(a+\\omega)-f(a)=0\\Rightarrow\\left(\\int_{a}^{a+\\omega}f(x)dx\\right)_{a}^{\\prime}=f(a+\\omega)-f(a)=0\\Rightarrow\\int_{a}^{a+\\omega}f(x)dx$ 与a无关\n顺便可得出 $\\int_{a}^{a+\\omega}f(x)dx=\\int_{0}^{\\omega}f(x)dx$ 对于④可举出反例，例如 $f(x)=x-1,\\int_{0}^{2}(x-1)dx=0$ ，但 $\\int_{0}^{x}f(t)dt$ 并不是周期函数\n\n【注】本题题源：2020年数学三3题",
-   "module": "高数",
-   "topic": "定积分奇偶性与周期性",
-   "level": "常规"
-  },
-  {
-   "n": 2,
-   "type": "选择",
-   "stem": "已知函数 $f(x)=\\left\\{\\begin{aligned}&2x,&x \\leq 0\\\\&\\frac{1}{\\sqrt{n}},\\quad \\sqrt{n+1}-\\sqrt{n}<x \\leq \\sqrt{n}-\\sqrt{n-1},n=1,2,3,\\cdots\\end{aligned}\\right.$ ，则（）",
-   "options": [
-    "x=0 是 $f(x)$ 的第一类间断点",
-    "x=0 是 $f(x)$ 的第二类间断点",
-    "$f(x)$ 在 x=0 处连续但不可导",
-    "$f(x)$ 在 x=0 处可导"
-   ],
-   "answer": "D",
-   "analysis": "因为 $x \\leq 0$ 时， $f(x) = 2x$ ，所以 $f(x)$ 在 $x = 0$ 处存在左导数，且 $f_{-}^{\\prime}(0) = 2$ 当 $\\sqrt{n + 1} - \\sqrt{n} < x \\leq \\sqrt{n} - \\sqrt{n - 1}$ 时，即 $\\frac{1}{\\sqrt{n + 1} + \\sqrt{n}} < x \\leq \\frac{1}{\\sqrt{n} + \\sqrt{n - 1}}$ ，且 $n \\to \\infty \\Leftrightarrow x \\to 0^{+}$ 那么 $f_{+}^{\\prime}(0) = \\lim_{x \\to 0^{+}} \\frac{f(x) - f(0)}{x} = \\lim_{x \\to 0^{+}} \\frac{\\frac{1}{\\sqrt{n}} - 0}{x} = \\lim_{x \\to 0^{+}} \\frac{1}{\\sqrt{n} x} = \\lim_{n \\to \\infty} \\frac{1}{\\sqrt{n} x}$ 注意到 $\\frac{\\sqrt{n}}{\\sqrt{n + 1} + \\sqrt{n}} < \\sqrt{n} x \\leq \\frac{\\sqrt{n}}{\\sqrt{n} + \\sqrt{n - 1}}$ 于是 $\\frac{1}{2} \\leq \\lim_{n \\to \\infty} \\sqrt{n} x \\leq \\frac{1}{2}$ ， $\\lim_{n \\to \\infty} \\frac{1}{\\sqrt{n} x} = 2$ ， $f_{+}^{\\prime}(0) = 2$ 综上所述 $f'(0) = 2$ ， $f(x)$ 在 $x = 0$ 处可导，应选D\n\n【注】本题题源：2016年数一4题",
-   "module": "高数",
-   "topic": "间断点分类与可导性",
-   "level": "难题"
-  },
-  {
-   "n": 3,
-   "type": "选择",
-   "stem": "已知函数 $f(x)$ 在 R 上可导，且 $f(0)=a$ ， $0<f'(x)<1-a$ ，a 为 $(0,1)$ 上的常数，设数列 $x_{n+1}=f(x_n)$ ， $n=1,2,\\cdots$ ，则下列说法正确的个数是（）①级数 $\\sum_{n=1}^{\\infty}(x_{n+1}-x_n)$ 收敛；② $\\lim_{n\\to\\infty}x_n$ 存在；③ $0<\\lim_{n\\to\\infty}x_n<1$",
-   "options": [
-    "3",
-    "2",
-    "1",
-    "0"
-   ],
-   "answer": "A",
-   "analysis": "（1）先讨论方程 $x = f(x)$ 根的取值范围\n构造 $g(x)=f(x)-x$ ，则 $g'(x)=f'(x)-1<1-a-1<0$ ， $g(x)$ 递减而 $g(0) = a > 0$ ， $g(1) = f(1) - 1 = f(1) - f(0) + a - 1 = f'(\\eta) + a - 1$ ， $0 < \\eta < 1$ 因为 $0 < f'(x) < 1 - a$ ，所以 $g(1) < 0$ 故 $g(x)$ 存在唯一零点 $A$ ，且 $0 < A < 1$ ，方程 $x = f(x)$ 在 $R$ 上存在唯一实根\n\n（2）再判断表述①②③\n因为 $x_{n+1}-x_{n}=f(x_{n})-f(x_{n-1})$ 所以存在 $\\xi$ 介于 $x_{n}$ 与 $x_{n-1}$ 之间，使得 $x_{n+1}-x_{n}=f'(\\xi)(x_{n}-x_{n-1})$ 由 $f'(x)\\in(0,1-a)$ ， $\\left|x_{n+1}-x_{n}\\right|\\leq(1-a)\\left|x_{n}-x_{n-1}\\right|\\leq(1-a)^{2}\\left|x_{n-1}-x_{n-2}\\right|\\leq\\cdots\\leq(1-a)^{n-1}\\left|x_{2}-x_{1}\\right|$ 因为级数 $\\sum_{n=1}^{\\infty}(1-a)^{n-1}$ 收敛，所以级数 $\\sum_{n=1}^{\\infty}\\left|x_{n+1}-x_{n}\\right|$ 收敛，故①正确\n不妨设 $\\sum_{n=1}^{\\infty}\\left(x_{n+1}-x_{n}\\right)=s$ ，则 $\\lim_{n\\to\\infty}x_{n+1}-x_{1}=s$ ，即 $\\lim_{n\\to\\infty}x_n$ 存在，故②正确\n不妨设 $\\lim_{n\\to\\infty}x_n=l$ ，则 $x_{n+1}=f(x_n)$ 两边取极限，得 $l=f(l)$ ，从而 $l=A\\in(0,1)$ 故 $0 < \\lim_{n\\to\\infty}x_n < 1$ ，③正确，应选 A\n\n【注】本题题源：2016年数学一19题",
-   "module": "高数",
-   "topic": "中值定理与数列极限",
-   "level": "难题"
-  },
-  {
-   "n": 4,
-   "type": "选择",
-   "stem": "设二阶常系数非齐次线性微分方程 $y'' + \\alpha y' + \\beta y = \\gamma e^x$ 的一个特解为 $y = e^{2x} + (1 + x)e^x$ ，则 $(\\alpha ,\\beta ,\\gamma) = (\\quad)$",
-   "options": [
-    "(3,2,-1)",
-    "(3,2,1)",
-    "(-3,2,-1)",
-    "(3,-2,-1)"
-   ],
-   "answer": "C",
-   "analysis": "$$r _ {1} = 1, r _ {2} = 2 \\\\ r ^ {2} - 3 r + 2 = 0 \\\\ y ^ {\\prime \\prime} - 3 y ^ {\\prime} + 2 y = 0$$\n将 $y^{*} = xe^{x}$ 代入方程 $y'' - 3y' + 2y = f(x)$ ，则 $f(x) = -e^x$\n\n综上所述， $\\alpha = -3,\\beta = 2,\\gamma = -1$ ，应选C",
-   "module": "高数",
-   "topic": "二阶常系数微分方程",
-   "level": "中档"
-  },
-  {
-   "n": 5,
-   "type": "选择",
-   "stem": "设 $\\alpha_{1}, \\alpha_{2}, \\alpha_{3}, \\alpha_{4}$ 是 n 维列向量， $\\alpha_{1}, \\alpha_{2}, \\alpha_{3}$ 线性无关， $\\alpha_{4} = \\alpha_{1} + \\alpha_{2}$ ，方程 $x\\alpha_{1} + y\\alpha_{2} + z\\alpha_{3} = \\alpha_{4}$ 在 Oxyz 中的图形为（）",
-   "options": [
-    "过原点平面",
-    "空间中的一个点",
-    "不过原点平面",
-    "过原点直线"
-   ],
-   "answer": "B",
-   "analysis": "依题意有 $x\\alpha_{1} + y\\alpha_{2} + z\\alpha_{3} = \\alpha_{1} + \\alpha_{2}$ ，于是 $(x - 1)\\alpha_{1} + (y - 1)\\alpha_{2} + z\\alpha_{3} = 0$ 因为 $r(\\pmb{\\alpha}_1,\\pmb{\\alpha}_2,\\pmb{\\alpha}_3) = 3$ ，所以 $x = y = 1$ ， $z = 0$ ，应选B\n\n【注】本题题源：2025年数学一6题",
-   "module": "线代",
-   "topic": "向量组线性无关与几何",
-   "level": "常规"
-  },
-  {
-   "n": 6,
-   "type": "选择",
-   "stem": "设 $\\xi_1, \\xi_2, \\xi_3$ 为方程组 $Ax = 0$ 的三个不同解，下列说法正确的有（）个①如果 $\\xi_1, \\xi_2, \\xi_3$ 与 $Ax = 0$ 的一个基础解系等价，则 $\\xi_1, \\xi_2, \\xi_3$ 也是一个基础解系②如果 $\\xi_1, \\xi_2, \\xi_3$ 与 $Ax = 0$ 的一个基础解系等价，且 $r(\\xi_1, \\xi_2, \\xi_3) = 3$ ，则 $\\xi_1, \\xi_2, \\xi_3$ 也是一个基础解系③如果 $Ax=0$ 的每个解均可由 $\\xi_{1},\\xi_{2},\\xi_{3}$ 表出且表法唯一，则 $\\xi_{1},\\xi_{2},\\xi_{3}$ 是一个基础解系④如果 $n-r(A)=3$ ，则 $\\xi_{1},\\xi_{2},\\xi_{3}$ 是一个基础解系",
-   "options": [
-    "4",
-    "3",
-    "2",
-    "1"
-   ],
-   "answer": "C",
-   "analysis": "①虽然 $\\xi_1, \\xi_2, \\xi_3$ 与基础解系等价，但不能说明 $\\xi_1, \\xi_2, \\xi_3$ 无关，不一定是基础解系\n② $\\xi_1, \\xi_2, \\xi_3$ 与基础解系等价，且 $r(\\xi_1, \\xi_2, \\xi_3) = 3$ ，则 $\\xi_1, \\xi_2, \\xi_3$ 无关，且基础解系中有3个解向量，则 $\\xi_1, \\xi_2, \\xi_3$ 是基础解系，正确\n③由基础解系的定义，可知该选项正确\n④不能说明 $\\xi_1, \\xi_2, \\xi_3$ 无关，不一定是基础解系\n综上，应选C",
-   "module": "线代",
-   "topic": "线性方程组基础解系",
-   "level": "中档"
-  },
-  {
-   "n": 7,
-   "type": "选择",
-   "stem": "已知二次型 $f(x_{1},x_{2},x_{3}) = 5x_{1}^{2} + x_{2}^{2} + ax_{3}^{2} + 2x_{1}x_{2} - 6x_{1}x_{3} + 2x_{2}x_{3}$ 可经可逆线性变换但不可经正交变换化为 $g(y_{1},y_{2},y_{3}) = by_{1}^{2} + 8y_{2}^{2}$ ，则 $a + b$ 取值范围是（）",
-   "options": [
-    "(5, $+\\infty$ )",
-    "[8, $+\\infty$ )",
-    "[5, $+\\infty$ )",
-    "(5,8) $\\cup (8, +\\infty)$"
-   ],
-   "answer": "D",
-   "analysis": "设 $f(x_{1},x_{2},x_{3})$ 和 $g(y_{1},y_{2},y_{3})$ 的二次型矩阵分别为 $\\pmb{A}$ 和 $\\pmb{B}$ 依题知 $\\pmb{A}$ 与 $\\pmb{B}$ 合同且 $\\pmb{A}$ 不相似于 $\\pmb{B}$ ， $\\pmb{A} = \\begin{pmatrix} 5 & 1 & -3 \\\\ 1 & 1 & 1 \\\\ -3 & 1 & a \\end{pmatrix}$ ， $\\pmb{B} = \\begin{pmatrix} b & 0 & 0 \\\\ 0 & 8 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ 由 $|\\pmb{B}| = 0$ 得 $|\\pmb{A}| = 0$ ，从而 $4(a - 5) = 0$ ， $a = 5$ ，矩阵 $\\pmb{A}$ 的特征值为 $0,3,8$ 若 $\\pmb{A}$ 与 $\\pmb{B}$ 合同且 $\\pmb{A}$ 不相似于 $\\pmb{B}$ ，那么 $b > 0$ 且 $b \\neq 3$ ，故 $a + b > 5$ 且 $a + b \\neq 8$ ，应选D\n\n【注】本题题源：2023年数学一21题",
-   "module": "线代",
-   "topic": "二次型合同与相似",
-   "level": "常规"
-  },
-  {
-   "n": 8,
-   "type": "选择",
-   "stem": "设随机变量 X 服从参数为 1 的泊松分布，则 $D\\left(\\left|X-E(X)\\right|\\right)=$ （）",
-   "options": [
-    "$1-\\frac{2}{e}$",
-    "$1-\\frac{4}{e^{2}}$",
-    "$\\frac{2}{e}$",
-    "1"
-   ],
-   "answer": "B",
-   "analysis": "$P\\{X=k\\}=\\frac{e^{-1}}{k!},\\quad k=0,1,2,\\cdots,\\quad E(X)=D(X)=1$ ，那么 $D\\left(\\left|X-E(X)\\right|\\right)=D\\left(\\left|X-1\\right|\\right)=E\\left[\\left(X-1\\right)^{2}\\right]-\\left[E\\left(\\left|X-1\\right|\\right)\\right]^{2}$ $E\\left[\\left(X-1\\right)^{2}\\right]=E\\left(X^{2}-2X+1\\right)=E\\left(X^{2}\\right)-2E(X)+1$ $=D(X)+\\left[E(X)\\right]^{2}-2E(X)+1=D(X)-E(X)+1=1$ $E\\left(\\left|X-1\\right|\\right)=\\sum_{k=0}^{\\infty}\\left|k-1\\right|\\cdot\\frac{e^{-1}}{k!}=e^{-1}\\left(1+\\sum_{k=2}^{\\infty}\\frac{k-1}{k!}\\right)$ $=e^{-1}\\left[1+\\sum_{k=2}^{\\infty}\\frac{1}{(k-1)!}-\\sum_{k=2}^{\\infty}\\frac{1}{k!}\\right]=e^{-1}\\left(1+\\sum_{k=1}^{\\infty}\\frac{1}{k!}-\\sum_{k=2}^{\\infty}\\frac{1}{k!}\\right)=e^{-1}(1+1)=\\frac{2}{e}$\n\n故 $D\\left(\\left|X - E(X)\\right|\\right) = 1 - \\frac{4}{e^2}$ ，应选B\n\n【注】本题题源：2023年数学一8题",
-   "module": "概率",
-   "topic": "泊松分布与数字特征",
-   "level": "中档"
-  },
-  {
-   "n": 9,
-   "type": "选择",
-   "stem": "设随机变量 X,Y 相互独立且服从同一个正态分布，X 的概率密度 $f(x)$ 在 $x=-2$ 处取得最大值，且 $P\\left\\{\\max\\{X,Y\\}>\\alpha\\right\\}=P\\left\\{\\min\\{X,Y\\}\\leq\\alpha\\right\\}$ ，则 $\\alpha=(\\quad)$",
-   "options": [
-    "-2",
-    "2",
-    "$-\\frac{1}{2}$",
-    "$\\frac{1}{2}$"
-   ],
-   "answer": "A",
-   "analysis": "由正态分布概率密度函数性质知 $X \\sim N\\left(-2, \\sigma^2\\right)$ ， $\\sigma > 0$ $P\\left\\{\\max \\{X, Y\\} > \\alpha\\right\\} = 1 - P\\left\\{\\max \\{X, Y\\} \\leq \\alpha\\right\\} = 1 - P\\{X \\leq \\alpha\\} P\\{Y \\leq \\alpha\\}$ 记 $F(\\alpha) = P\\{X \\leq \\alpha\\}$ ，于是 $P\\left\\{\\max \\{X, Y\\} > \\alpha\\right\\} = 1 - F^2(\\alpha)$ 同理 $P\\left\\{\\min \\{X, Y\\} \\leq \\alpha\\right\\} = 1 - \\left[1 - F(\\alpha)\\right]^2$ 化简 $1 - F^2(\\alpha) = 1 - \\left[1 - F(\\alpha)\\right]^2$ 得 $F(\\alpha) = \\frac{1}{2}$ ，故 $\\alpha = \\mu = -2$",
-   "module": "概率",
-   "topic": "正态分布与次序统计量",
-   "level": "中档"
-  },
-  {
-   "n": 10,
-   "type": "选择",
-   "stem": "设随机事件 $A,B$ 相互独立， $P(A) = \\frac{1}{3}$ ，且 $P(A\\overline{B}) = P(\\overline{A} B)$ ，令 $X = \\begin{cases} 1, & A \\text{发生} \\\\ 0, & A \\text{不发生} \\end{cases}$ ， $Y = \\begin{cases} 1, & AB \\text{发生} \\\\ 0, & AB \\text{不发生} \\end{cases}$ ，则 $Cov(X,Y) = (\\quad)$",
-   "options": [
-    "$\\frac{1}{9}$",
-    "$\\frac{1}{27}$",
-    "$\\frac{2}{27}$",
-    "$\\frac{1}{81}$"
-   ],
-   "answer": "C",
-   "analysis": "$$P (A \\overline {{B}}) = P (A) - P (A B), \\quad P (\\overline {{A}} B) = P (B) - P (A B) \\\\ P (A) = P (B) = \\frac {1}{3} \\\\ E (X) = P (A) = \\frac {1}{3} \\\\ E (Y) = P (A B) = P (A) P (B) = \\frac {1}{9} \\\\ E (X Y) = P \\{X = 1, Y = 1 \\} = P \\{A \\text{发生}, AB \\text{发生}\\} = P (A B) = \\frac {1}{9}$$\n故 $Cov(X,Y) = E(XY) - E(X)E(Y) = \\frac{1}{9} -\\frac{1}{27} = \\frac{2}{27}$ ，应选C\n\n【注】本题题源：2022年数学三10题",
-   "module": "概率",
-   "topic": "独立性与协方差",
-   "level": "中档"
-  },
-  {
-   "n": 11,
-   "type": "填空",
-   "stem": "设函数 $f(x) = \\begin{cases} \\varphi(x) \\sin \\frac{1}{x}, & x \\neq 0 \\\\ 0, & x = 0 \\end{cases}$ ，且 $f(x), \\varphi(x)$ 在 $x = 0$ 处均可导，则 $f'(0) + \\varphi'(0) =$",
-   "options": null,
-   "answer": "0",
-   "analysis": "因为 $f(x),\\varphi (x)$ 在 $x = 0$ 处均可导\n$$\\lim _ {x \\rightarrow 0} \\varphi (x) = \\varphi (0) \\\\ \\lim _ {x \\rightarrow 0} f (x) = \\lim _ {x \\rightarrow 0} \\left[ \\varphi (x) \\sin \\frac {1}{x} \\right] = 0 \\\\ \\varphi (0) \\neq 0 \\\\ \\lim _ {x \\rightarrow 0} f (x) = \\varphi (0) \\lim _ {x \\rightarrow 0} \\sin \\frac {1}{x}$$\n因此 $\\varphi(0) = 0$ ，并且 $\\lim_{x\\to 0}\\frac{\\varphi(x) - \\varphi(0)}{x} = \\lim_{x\\to 0}\\frac{\\varphi(x)}{x} = \\varphi'(0)$ 存在\n\n若 $\\varphi'(0) \\neq 0$ ，则 $f'(0) = \\lim_{x \\to 0} \\frac{f(x) - f(0)}{x} = \\lim_{x \\to 0} \\frac{\\varphi(x) \\sin \\frac{1}{x}}{x} = \\varphi'(0) \\lim_{x \\to 0} \\sin \\frac{1}{x}$ 不存在\n$$\\varphi^ {\\prime} (0) = 0 \\\\ f ^ {\\prime} (0) = 0 \\\\ f ^ {\\prime} (0) + \\varphi^ {\\prime} (0) = 0$$\n\n【注】本题题源：1993年数学三选择题（1）",
-   "module": "高数",
-   "topic": "导数定义与可导性",
-   "level": "常规"
-  },
-  {
-   "n": 12,
-   "type": "填空",
-   "stem": "已知函数 $u(x, y, z) = x^2 yz$ ，向量 $n = (1, 2, -2)$ ，则 $\\left.\\frac{\\partial u}{\\partial n}\\right|_{(1, 1, 1)} =$ $\\underline{\\qquad\\quad}$",
-   "options": null,
-   "answer": "$\\frac{2}{3}$",
-   "analysis": "$u_x' = 2xyz$ ， $u_y' = x^2 z$ ， $u_z' = x^2 y$ 于是 $\\left(u_x',u_y',u_z'\\right)\\Big|_{(1,1,1)} = (2,1,1)$ ，向量 $\\pmb{n}$ 方向余弦 $\\pmb {m} = \\frac{1}{3} (1,2, - 2)$ 则 $\\left.\\frac{\\partial u}{\\partial\\pmb{n}}\\right|_{(1,1,1)} = (2,1,1)\\left(\\frac{1}{3},\\frac{2}{3}, - \\frac{2}{3}\\right) = \\frac{2}{3}$\n\n【注】本题题源：2025年数学一13题",
-   "module": "高数",
-   "topic": "方向导数",
-   "level": "常规"
-  },
-  {
-   "n": 13,
-   "type": "填空",
-   "stem": "设 C 是平面上一条不经过原点、将原点 O 围在内部的光滑简单闭曲线，方向为逆时针，则曲线积分 $\\oint_{C}\\frac{xdy-ydx}{x^{2}+(\\pi y)^{2}}=$ $\\underline{\\qquad\\quad}$",
-   "options": null,
-   "answer": "2",
-   "analysis": "依题知 $P(x,y) = -\\frac{y}{x^2 + (\\pi y)^2}$ ， $Q(x,y) = \\frac{x}{x^2 + (\\pi y)^2}$\n\n那么 $\\frac{\\partial P}{\\partial y} = \\frac{\\pi^2y^2 - x^2}{[x^2 + (\\pi y)^2]^2}$ ， $\\frac{\\partial Q}{\\partial x} = \\frac{\\pi^2y^2 - x^2}{[x^2 + (\\pi y)^2]^2}$ ，显然 $\\frac{\\partial P}{\\partial y} = \\frac{\\partial Q}{\\partial x}$\n\n取 $C_1$ 是正向曲线 $x^{2} + \\pi^{2}y^{2} = \\varepsilon^{2}$ ， $\\varepsilon$ 是任意小的正数，则\n$$\\oint_ {C} \\frac {x d y - y d x}{x ^ {2} + (\\pi y) ^ {2}} = \\frac {1}{\\varepsilon^ {2}} \\oint_ {C _ {1}} x d y - y d x = \\frac {1}{\\varepsilon^ {2}} \\iint_ {x ^ {2} + (\\pi y) ^ {2} \\leq \\varepsilon^ {2}} 2 d \\sigma = \\frac {1}{\\varepsilon^ {2}} \\cdot 2 \\cdot \\pi \\cdot \\varepsilon \\cdot \\frac {\\varepsilon}{\\pi} = 2$$\n\n【注】本题题源：2017年数学一11题",
-   "module": "高数",
-   "topic": "格林公式与曲线积分",
-   "level": "中档"
-  },
-  {
-   "n": 14,
-   "type": "填空",
-   "stem": "设连续函数 $f(x)$ 满足 $f\\left(x + \\frac{\\pi}{2}\\right) - f(x) = \\sin x$ ， $\\int_{0}^{\\frac{\\pi}{2}} f(x) dx = 1$ ，则 $\\int_{\\frac{\\pi}{2}}^{\\pi} f(x) dx =$ $\\underline{\\qquad\\quad}$",
-   "options": null,
-   "answer": "2",
-   "analysis": "令 $x = u + \\frac{\\pi}{2}$ ，则\n$$\\begin{array}{r l} \\int_ {\\frac {\\pi}{2}} ^ {\\pi} f (x) d x & = \\int_ {0} ^ {\\frac {\\pi}{2}} f \\left(u + \\frac {\\pi}{2}\\right) d u = \\int_ {0} ^ {\\frac {\\pi}{2}} [ f (u) + \\sin u ] d u \\\\ & = \\int_ {0} ^ {\\frac {\\pi}{2}} f (u) d u + \\int_ {0} ^ {\\frac {\\pi}{2}} \\sin u d u = 1 + 1 = 2 \\end{array}$$\n\n【注】本题题源：2023数学一14题/数学二15题",
-   "module": "高数",
-   "topic": "定积分换元法",
-   "level": "中档"
-  },
-  {
-   "n": 15,
-   "type": "填空",
-   "stem": "设矩阵 $A=\\begin{pmatrix}1&3&0\\\\0&a&2\\\\0&2&a\\end{pmatrix}$ ， $B=\\begin{pmatrix}a&-1&-1\\\\-1&2&-1\\\\-1&1&a\\end{pmatrix}$ ，记 $f(X)$ 表示 3 阶矩阵 X 的实特征值中的最大特征值，若 $f(A)>f(B)$ ，则 a 的取值范围是 $\\underline{\\qquad\\quad}$",
-   "options": null,
-   "answer": "$(0, + \\infty)$",
-   "analysis": "由 $|\\lambda E - A| = 0$ 得 $\\lambda_1 = 1$ ， $\\lambda_{2} = a - 2$ ， $\\lambda_3 = a + 2$\n\n由 $\\left|\\mu E - B\\right| = 0$ 得 $\\mu_{1} = 2$ ， $\\mu_{2} = a - 1$ ， $\\mu_{3} = a + 1$\n$$f (A) = \\max \\{1, a - 2, a + 2 \\} = \\max \\{1, a + 2 \\} \\\\ f (\\boldsymbol {B}) = \\max \\{2, a - 1, a + 1 \\} = \\max \\{2, a + 1 \\}$$\n在平面直角坐标系中做出 $f(A)$ 与 $f(B)$ 图象，于是 $f(A) > f(B)$ 时， $a \\in (0, +\\infty)$\n\n<fig>figs/mock/gw4s1-4-q15-sol-847b1b44.jpg</fig>\n\n【注】本题题源：2026年数学一15题",
-   "module": "线代",
-   "topic": "矩阵特征值",
-   "level": "中档"
-  },
-  {
-   "n": 16,
-   "type": "填空",
-   "stem": "设 $X_{1}, X_{2}, \\cdots, X_{n}$ 是来自均匀分布 $U(0,2)$ 的简单随机样本，令 $Y_{n} = \\sqrt[n]{\\prod_{i=1}^{n} X_{i}}$ ，则由辛钦大数定律， $Y_{n}$ 依概率收敛于 $\\underline{\\qquad\\quad}$",
-   "options": null,
-   "answer": "$\\frac{2}{e}$",
-   "analysis": "$\\ln Y_{n} = \\frac{1}{n}\\sum_{i = 1}^{n}\\ln X_{i},\\quad E(\\ln X) = \\int_{0}^{2}\\ln x\\cdot \\frac{1}{2} dx = \\ln 2 - 1$\n\n由辛钦大数定律： $\\frac{1}{n}\\sum_{i = 1}^{n}\\ln X_i\\xrightarrow{P}\\ln 2 - 1$ ，于是 $Y_{n} = e^{\\frac{1}{n}\\sum_{i = 1}^{n}\\ln X_{i}}\\xrightarrow{P}e^{\\ln 2 - 1} = \\frac{2}{e}$\n\n【注】本题题源：2003年数学三填空题（6）",
-   "module": "概率",
-   "topic": "辛钦大数定律",
-   "level": "常规"
-  },
-  {
-   "n": 17,
-   "type": "解答",
-   "stem": "已知 $a > 0$ ，曲线 $y = ax^{2}(x\\geq 0)$ 和曲线 $y = 1 - x^2$ 交于点 $A$ ，直线 $OA$ 与抛物线 $y = ax^{2}$ 围成平面区域 $D$ ：（1）计算区域 D 绕 x 轴旋转一周的旋转体体积 $V(a)$ ;(2) 求体积 $V(a)$ 最大时 a 的值.",
-   "options": null,
-   "answer": "见解析",
-   "analysis": "(1) 联立 $\\left\\{\\begin{aligned}y&=ax^{2}\\\\ y&=1-x^{2}\\end{aligned}\\right.$ 得曲线 $y=ax^{2}$ 与曲线 $y=1-x^{2}$ 的交点为 $\\left(\\frac{1}{\\sqrt{1+a}},\\frac{a}{1+a}\\right)$ ——1 分\n直线 OA 方程为 $y=\\frac{a}{\\sqrt{1+a}}x$ ，那么\n$$V (a) = \\int_ {0} ^ {\\frac {1}{\\sqrt {1 + a}}} \\left[ \\pi \\left(\\frac {a x}{\\sqrt {1 + a}}\\right) ^ {2} - \\pi \\left(a x ^ {2}\\right) ^ {2} \\right] d x = \\frac {2 \\pi}{1 5} \\cdot \\frac {a ^ {2}}{(1 + a) ^ {\\frac {5}{2}}} - 5 \\text {分}$$\n(2) $\\ln V(a) = \\ln \\frac{2\\pi}{15} + 2\\ln a - \\frac{5}{2}\\ln (1 + a)$ , $\\frac{V'(a)}{V(a)} = \\frac{2}{a} - \\frac{5}{2} \\cdot \\frac{1}{1 + a} = \\frac{4 - a}{2a(1 + a)}$ ——7分\n$$0 < a < 4 \\\\ V ^ {\\prime} (a) > 0 \\\\ a \\geq 4 \\\\ V ^ {\\prime} (a) \\leq 0 \\\\ V (a)$$\n\n【注】本题题源：2024年数学二19题",
-   "module": "高数",
-   "topic": "旋转体体积与极值",
-   "level": "中档"
-  },
-  {
-   "n": 18,
-   "type": "解答",
-   "stem": "已知二元函数 $z = f(x,y)$ 的全微分为 $dz = 2xdx - 2ydy$ ，且满足条件 $f(1,1) = 2$ ，求 $f(x,y)$ 在椭圆闭区域 $D = \\{(x,y)\\big|4x^{2} + y^{2}\\leq 4\\}$ 上的最值.",
-   "options": null,
-   "answer": "见解析",
-   "analysis": "法一：由 $dz = 2xdx - 2ydy = d(x^2 - y^2)$ 可知 $z = f(x, y) = x^2 - y^2 + C$ ——1分再由 $f(1,1) = 2$ 得 $C = 2$ ，故 $z = f(x, y) = x^2 - y^2 + 2$ ——3分令 $\\frac{\\partial f}{\\partial x} = 2x = 0, \\frac{\\partial f}{\\partial y} = -2y = 0$ ，解得驻点 $(0,0)$ ——5分且 $f(0,0) = 2$ ——6分考查椭圆边界 $x^2 + \\frac{y^2}{4} = 1$ ，即 $y^2 = 4 - 4x^2$ 代入 $z = f(x, y) = x^2 - y^2 + 2$ 得 $z = f(x, y) = x^2 - (4 - 4x^2) + 2 = 5x^2 - 2(-1 \\leq x \\leq 1)$ ——7分设 $\\varphi(x) = 5x^2 - 2(-1 \\leq x \\leq 1)$ 令 $\\varphi'(x) = 10x = 0$ ，则 $x = 0$ ，且 $\\varphi(0) = -2$ ， $\\varphi(-1) = \\varphi(1) = 3$ ——9分\n$$d z = 2 x d x - 2 y d y = d \\left(x ^ {2} - y ^ {2}\\right) \\\\ z = f (x, y) = x ^ {2} - y ^ {2} + C \\\\ z = f (x, y) = x ^ {2} - y ^ {2} + 2$$\n令 $\\frac{\\partial f}{\\partial x} = 2x = 0, \\frac{\\partial f}{\\partial y} = -2y = 0$ ，解得驻点 $(0,0)$ ——5分\n\n且 $f(0,0) = 2$ ——6分\n\n考查椭圆边界 $x^{2} + \\frac{y^{2}}{4} = 1$ ：设 $L = x^{2} - y^{2} + 2 + \\lambda \\left(x^{2} + \\frac{y^{2}}{4} - 1\\right)$ ——7分\n\n令 $\\left\\{ \\begin{array}{ll}L_x' = 2x + 2\\lambda x = 0 & ①\\\\ L_y' = -2y + \\frac{\\lambda}{2} y = 0 & ②\\\\ L_\\lambda' = x^2 +\\frac{y^2}{4} -1 = 0 & ③ \\end{array} \\right.$ ，由 $①②$ 可得 $2x\\cdot \\frac{y}{2} = (-2y)\\cdot 2x$ ，于是 $xy = 0$ ——8分\n\n由 $x^{2} + \\frac{y^{2}}{4} = 1$ 可知 $x,y$ 不能均为零，若 $x$ 与 $y$ 均为零，方程组无解\n\n则解得 $\\left\\{ \\begin{array}{l} x = 0 \\\\ y = 2 \\end{array} \\right.$ 或 $\\left\\{ \\begin{array}{l} x = 0 \\\\ y = -2 \\end{array} \\right.$ 或 $\\left\\{ \\begin{array}{l} x = 1 \\\\ y = 0 \\end{array} \\right.$ 或 $\\left\\{ \\begin{array}{l} x = -1 \\\\ y = 0 \\end{array} \\right.$ ——10分\n\n又 $f(0,2) = -2$ ， $f(0, - 2) = -2$ ， $f(1,0) = 3$ ， $f(-1,0) = 3$ ——11分\n$$f (0, 0) = 2$$",
-   "module": "高数",
-   "topic": "全微分与条件极值",
-   "level": "中档"
-  },
-  {
-   "n": 19,
-   "type": "解答",
-   "stem": "设 $f(x,y)$ 在区域 $D = \\{(x,y)|0\\leq x\\leq 1,0\\leq y\\leq 1\\}$ 上有二阶连续偏导数，且 $f(x,0) = f(0,y) = 0$ ，在区域 $D$ 上 $\\left|\\frac{\\partial^2f(x,y)}{\\partial x\\partial y}\\right|\\leq 4$ ，证明： $\\left|\\iint_{D}f(x,y)d\\sigma \\right|\\leq 1$ 恒成立.",
-   "options": null,
-   "answer": "见解析",
-   "analysis": "令 $I = \\iint_{D}f(x,y)dxdy = \\int_0^1 dx\\int_0^1 f(x,y)dy$\n\n由题知 $f(x,0) = f(0,y) = 0$ ，则\n$$\\int_ {0} ^ {1} f (x, y) d y = \\int_ {0} ^ {1} f (x, y) d (y - 1) = (y - 1) f (x, y) \\big | _ {0} ^ {1} - \\int_ {0} ^ {1} (y - 1) f _ {y} ^ {\\prime} (x, y) d y = \\int_ {0} ^ {1} (1 - y) f _ {y} ^ {\\prime} (x, y) d y$$\n则 $I=\\int_{0}^{1}dx\\int_{0}^{1}(1-y)f_{y}^{\\prime}(x,y)dy=\\int_{0}^{1}(1-y)dy\\int_{0}^{1}f_{y}^{\\prime}(x,y)dx$ ——4 分\n另一方面 $\\int_{0}^{1}f_{y}^{\\prime}(x,y)dx=\\int_{0}^{1}f_{y}^{\\prime}(x,y)d(x-1)=f_{y}^{\\prime}(0,y)-\\int_{0}^{1}(x-1)f_{yx}^{\\prime}(x,y)dx$ ——6 分 $f(0,y)=0 \\Rightarrow f_{y}^{\\prime}(0,y)=0$ ——8 分\n\n故\n$$I = \\int_ {0} ^ {1} (1 - y) d y \\int_ {0} ^ {1} (1 - x) f _ {y x} ^ {\\prime \\prime} (x, y) d x = \\iint_ {D} (1 - x) (1 - y) f _ {x y} ^ {\\prime \\prime} d \\sigma \\quad 1 0$$\n那么 $I = \\iint_{D}f(x,y)dxdy = \\iint_{D}(1 - x)(1 - y)f_{xy}^{\\prime \\prime}d\\sigma$\n\n因为 $\\left|f_{xy}^{\\prime \\prime}\\right|\\leq 4$ ，所以 $\\left|\\iint_{D}(1 - x)(1 - y)f_{xy}^{\\prime \\prime}d\\sigma \\right|\\leq \\iint_{D}(1 - x)(1 - y)\\left|f_{xy}^{\\prime \\prime}\\right|d\\sigma \\leq 4\\iint_{D}(1 - x)(1 - y)d\\sigma$\n$$\\left| \\iint_ {D} f (x, y) d \\sigma \\right| \\leq 4 \\iint_ {D} (1 - x) (1 - y) d \\sigma = 4 \\int_ {0} ^ {1} (1 - x) d x \\int_ {0} ^ {1} (1 - y) d y = 1 - 1 2$$\n综上： $\\left|\\iint_{D}f(x,y)d\\sigma \\right|\\leq 1$\n\n【注】本题题源：2011年数学一19题/数学二21题",
-   "module": "高数",
-   "topic": "二重积分不等式证明",
-   "level": "难题"
-  },
-  {
-   "n": 20,
-   "type": "解答",
-   "stem": "计算曲面积分 $I = \\iint_{\\Sigma}\\left(\\frac{x^3}{\\sqrt{2}z} +\\frac{y^3}{\\sqrt{2}z} -\\frac{z^2}{\\sqrt{2}}\\right)dS$ ，其中 $\\Sigma$ 为锥面 $z = \\sqrt{x^2 + y^2}$ 介于 $z = 0$ 及 $z = h$ 之间部分的下侧， $h > 0$ .",
-   "options": null,
-   "answer": "见解析",
-   "analysis": "取曲面 $\\Sigma$ 的法向量 $(\\cos \\alpha ,\\cos \\beta ,\\cos \\gamma) = \\frac{1}{\\sqrt{2}}\\Big(z_x',z_y', - 1\\Big) = \\frac{1}{\\sqrt{2}}\\Big(\\frac{x}{z},\\frac{y}{z}, - 1\\Big)$ ——1分于是 $I = \\iint_{\\Sigma}\\left(x^{2},y^{2},z^{2}\\right)\\left(\\frac{x}{\\sqrt{2}z},\\frac{y}{\\sqrt{2}z}, - \\frac{1}{\\sqrt{2}}\\right)dS = \\iint_{\\Sigma}x^{2}dydz + y^{2}dzdx + z^{2}dxdy$ ——4分补平面 $\\Sigma_1:\\left\\{ \\begin{array}{ll}z = h\\\\ x^2 +y^2\\leq h^2 \\end{array} \\right.$ ，取上侧，记 $\\Omega$ 是曲面 $\\Sigma$ 与 $\\Sigma_{1}$ 围成的闭区域\n$$I = \\left(\\iint_ {\\Sigma + \\Sigma_ {1}} - \\iint_ {\\Sigma_ {1}}\\right) x ^ {2} d y d z + y ^ {2} d z d x + z ^ {2} d x d y = 2 \\iiint_ {\\Omega} (x + y + z) d V - \\iint_ {x ^ {2} + y ^ {2} \\leq h ^ {2}} h ^ {2} d x d y.$$\n根据 $\\Omega$ 的对称关系，得 $\\iiint_{\\Omega} x dV = \\iiint_{\\Omega} y dV = 0$ ——9分\n$$I = 2 \\iiint_ {\\Omega} z d V - h ^ {2} \\cdot \\pi h ^ {2} = 2 \\int_ {0} ^ {h} z d z \\iint_ {x ^ {2} + y ^ {2} \\leq z ^ {2}} d x d y - \\pi h ^ {4} = 2 \\int_ {0} ^ {h} \\pi z ^ {3} d z - \\pi h ^ {4} = \\frac {\\pi h ^ {4}}{2} - \\pi h ^ {4} = - \\frac {\\pi h ^ {4}}{2}$$\n——12 分",
-   "module": "高数",
-   "topic": "高斯公式与曲面积分",
-   "level": "中档"
-  },
-  {
-   "n": 21,
-   "type": "解答",
-   "stem": "已知 A, B 均是 $2 \\times 4$ 矩阵，$Ax = 0$ 有基础解系 $\\gamma_{1} = (1, 2, 0, 1)^{T}$ ， $\\gamma_{2} = (2, 1, -1, 3)^{T}$ ，$Bx = 0$ 有基础解系 $\\eta_{1} = (1, 0, 1, 2)^{T}$ ， $\\eta_{2} = (0, 2, -1, b + 2)^{T}$ .（1）求出所有的矩阵 A；（2）求参数 $b$ 的值，使 $Ax = 0$ 和 $Bx = 0$ 有非零公共解，并写出该非零公共解.",
-   "options": null,
-   "answer": "见解析",
-   "analysis": "(1) 矩阵 A 的秩 $r(A)=4-2=2$ ——1 分\n\n不妨设 $\\pmb{A}$ 的行向量为 $\\alpha_{1}^{T},\\alpha_{2}^{T}$ ，即 $A = \\binom{\\pmb{\\alpha}_1^T}{\\pmb{\\alpha}_2^T}$ ，且 $r(\\pmb{\\alpha}_1,\\pmb{\\alpha}_2) = 2$\n\n依题知 $A(\\gamma_1, \\gamma_2) = \\begin{pmatrix} \\boldsymbol{\\alpha}_1^T \\\\ \\boldsymbol{\\alpha}_2^T \\end{pmatrix} (\\gamma_1, \\gamma_2) = \\mathbf{0}$ ，那么 $\\begin{pmatrix} \\gamma_1^T \\\\ \\gamma_2^T \\end{pmatrix} (\\boldsymbol{\\alpha}_1, \\boldsymbol{\\alpha}_2) = \\mathbf{0}$\n\n向量组 $\\alpha_{1}, \\alpha_{2}$ 是方程组 $\\left\\{\\begin{aligned}\\boldsymbol{\\gamma}_{1}^{T}\\boldsymbol{x}&=0\\\\ \\boldsymbol{\\gamma}_{2}^{T}\\boldsymbol{x}&=0\\end{aligned}\\right.$ 的两个线性无关解向量——2 分\n\n$\\begin{pmatrix} \\boldsymbol{\\gamma}_{1}^{T} \\\\ \\boldsymbol{\\gamma}_{2}^{T} \\end{pmatrix} = \\begin{pmatrix} 1 & 2 & 0 & 1 \\\\ 2 & 1 & -1 & 3 \\end{pmatrix} \\to \\begin{pmatrix} 1 & 2 & 0 & 1 \\\\ 0 & -3 & -1 & 1 \\end{pmatrix}$ ，取 $\\xi_{1} = \\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\\\ 0 \\end{pmatrix}, \\xi_{2} = \\begin{pmatrix} -5 \\\\ 1 \\\\ 0 \\\\ 3 \\end{pmatrix}$ ——3分\n$$\\boldsymbol {\\alpha} _ {1} = k _ {1} \\boldsymbol {\\xi} _ {1} + k _ {2} \\boldsymbol {\\xi} _ {2}, \\quad \\boldsymbol {\\alpha} _ {2} = l _ {1} \\boldsymbol {\\xi} _ {1} + l _ {2} \\boldsymbol {\\xi} _ {2} \\\\ \\boldsymbol {A} = \\binom{k _ {1} \\boldsymbol {\\xi} _ {1} ^ {T} + k _ {2} \\boldsymbol {\\xi} _ {2} ^ {T}}{l _ {1} \\boldsymbol {\\xi} _ {1} ^ {T} + l _ {2} \\boldsymbol {\\xi} _ {2} ^ {T}}$$\n因为 $A=\\begin{pmatrix}k_{1}&k_{2}\\\\l_{1}&l_{2}\\end{pmatrix}\\begin{pmatrix}\\boldsymbol{\\xi}_{1}^{T}\\\\ \\boldsymbol{\\xi}_{2}^{T}\\end{pmatrix},\\quad r(A)=r(\\boldsymbol{\\xi}_{1},\\boldsymbol{\\xi}_{2})=2$ ，所以 $\\begin{vmatrix}k_{1}&k_{2}\\\\l_{1}&l_{2}\\end{vmatrix}=k_{1}l_{2}-k_{2}l_{1}\\neq0$\n\n综上 $A=\\begin{pmatrix}k_{1}\\xi_{1}^{T}+k_{2}\\xi_{2}^{T}\\\\l_{1}\\xi_{1}^{T}+l_{2}\\xi_{2}^{T}\\end{pmatrix},\\quad k_{1}l_{2}\\neq k_{2}l_{1}$ ——5 分\n\n（2）\n\n方法一：若方程组 $Ax=0$ 和 $Bx=0$ 有非零公共解，那么存在实数 $x_{1}, x_{2}, x_{3}, x_{4}$ 使得 $x_{1}\\gamma_{1} + x_{2}\\gamma_{2} = x_{3}\\eta_{1} + x_{4}\\eta_{2}$ ，其中 $x_{1}^{2} + x_{2}^{2} \\neq 0, x_{3}^{2} + x_{4}^{2} \\neq 0$ ——6 分\n\n即方程组 $\\left(\\gamma_{1},\\gamma_{2},\\eta_{1},\\eta_{2}\\right)\\left( \\begin{array}{c}x_{1}\\\\ x_{2}\\\\ -x_{3}\\\\ -x_{4} \\end{array} \\right) = 0$ 有非零解，则 $\\left|\\gamma_1,\\gamma_2,\\eta_1,\\eta_2\\right| = 0$ ——8分\n$$\\left(\\boldsymbol {\\gamma} _ {1}, \\boldsymbol {\\gamma} _ {2}, \\boldsymbol {\\eta} _ {1}, \\boldsymbol {\\eta} _ {2}\\right) = \\left(\\begin{array}{c c c c}1&2&1&0\\\\2&1&0&2\\\\0&- 1&1&- 1\\\\1&3&2&b + 2\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c}1&0&3&- 2\\\\0&1&0&0\\\\0&0&1&- 1\\\\0&0&0&b + 3\\end{array}\\right)$$\n于是 $b = -3$ ，且 $\\left(x_{1},x_{2}, - x_{3}, - x_{4}\\right)^{T} = \\left(k,0, - k, - k\\right)^{T},k\\neq 0$ ——10分方程组 $\\left\\{ \\begin{array}{l}\\boldsymbol {A}\\boldsymbol {x} = \\boldsymbol {0}\\\\ \\boldsymbol {B}\\boldsymbol {x} = \\boldsymbol {0} \\end{array} \\right.$ 的非零公共解为 $k\\gamma_{1} = k\\left( \\begin{array}{c}1\\\\ 2\\\\ 0\\\\ 1 \\end{array} \\right),k\\neq 0$ ——12分综上 $b = -3$ ，非零公共解为 $\\left( \\begin{array}{c}k\\\\ 2k\\\\ 0\\\\ k \\end{array} \\right),k\\neq 0$\n\n方法二：若方程组 $Ax=0$ 和 $Bx=0$ 有非零公共解，那么存在实数 $x_{1}, x_{2}, x_{3}, x_{4}$ 使得 $x_{1}\\gamma_{1} + x_{2}\\gamma_{2} = x_{3}\\eta_{1} + x_{4}\\eta_{2}$ ，其中 $x_{1}^{2} + x_{2}^{2} \\neq 0, x_{3}^{2} + x_{4}^{2} \\neq 0$ ——6 分\n\n问题转化为 $x_{1}\\gamma_{1} + x_{2}\\gamma_{2}$ 可以由 $\\eta_1,\\eta_2$ 线性表出——7分\n$$\\left(\\boldsymbol {\\eta} _ {1}, \\boldsymbol {\\eta} _ {2}, x _ {1} \\boldsymbol {\\gamma} _ {1} + x _ {2} \\boldsymbol {\\gamma} _ {2}\\right) = \\left(\\begin{array}{c c c}1&0&x _ {1} + 2 x _ {2}\\\\0&2&2 x _ {1} + x _ {2}\\\\1&- 1&- x _ {2}\\\\2&b + 2&x _ {1} + 3 x _ {2}\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c}1&0&x _ {1} + 2 x _ {2}\\\\0&1&x _ {1} + 3 x _ {2}\\\\0&0&x _ {2}\\\\0&0&(b + 3) x _ {1} + (3 b - 7) x _ {2}\\end{array}\\right)$$\n那么 $\\left\\{ \\begin{array}{l} x_{2} = 0 \\\\ (b + 3)x_{1} + (3b - 7)x_{2} = 0 \\end{array} \\right.$ ，而 $x_{1}^{2} + x_{2}^{2} \\neq 0$ ，故 $x_{1} \\neq 0$ ，从而 $b = -3$ ——10分\n\n方程组 $\\left\\{ \\begin{array}{l} Ax = 0 \\\\ Bx = 0 \\end{array} \\right.$ 的非零公共解为 $x_{1}\\gamma_{1} = x_{1}\\left( \\begin{array}{c}1\\\\ 2\\\\ 0\\\\ 1 \\end{array} \\right),x_{1}\\neq 0$ ——12分综上 $b = -3$ ，非零公共解为 $\\left( \\begin{array}{c}k\\\\ 2k\\\\ 0\\\\ k \\end{array} \\right),k\\neq 0$\n\n【注】本题题源：1994年数学一第八题",
-   "module": "线代",
-   "topic": "线性方程组公共解",
-   "level": "难题"
-  },
-  {
-   "n": 22,
-   "type": "解答",
-   "stem": "设 $X_{1}, X_{2}, \\cdots, X_{n}$ 为来自均值为 $\\frac{a}{\\theta}$ 的指数分布总体的简单随机样本，记$$X (n) = \\min \\left\\{X _ {1}, X _ {2}, \\dots , X _ {n} \\right\\} $$其中 $nX(n)$ 是 $\\frac{1}{\\theta}$ 的无偏估计，求常数 $a$ 及 $D(X(n))$ （其中 $\\theta, a > 0$ ）.",
-   "options": null,
-   "answer": "见解析",
-   "analysis": "$$\\begin{array}{r l} {P \\left\\{X (n) \\leq x \\right\\} = P \\left\\{\\min \\left\\{X _ {1}, X _ {2}, \\dots , X _ {n} \\right\\} \\leq x \\right\\} - 1 \\text {分}} \\\\ & {\\quad = 1 - P \\left\\{\\min \\left\\{X _ {1}, X _ {2}, \\dots , X _ {n} \\right\\} > x \\right\\} = 1 - P \\left\\{X _ {1} > x, X _ {2} > x, \\dots , X _ {n} > x \\right\\}} \\\\ & {\\quad = 1 - P \\left\\{X _ {1} > x \\right\\} P \\left\\{X _ {2} > x \\right\\} \\dots P \\left\\{X _ {n} > x \\right\\} = 1 - \\left(P \\left\\{X _ {1} > x \\right\\}\\right) ^ {n}} \\\\ & {\\quad = 1 - \\left(1 - p \\left\\{X _ {1} \\leq x \\right\\}\\right) ^ {n} = 1 - \\left[ 1 - F (x) \\right] ^ {n} - 2 \\text {分}} \\end{array}$$\n又因为 $X_{i}\\sim E\\left(\\frac{\\theta}{a}\\right)$ ，所以 $F(x) = \\left\\{ \\begin{array}{ll}1 - e^{-\\frac{\\theta}{a} x} & x\\geq 0\\\\ 0, & \\text{else} \\end{array} \\right.$ ， $f(x) = \\left\\{ \\begin{array}{ll}\\frac{\\theta}{a} e^{-\\frac{\\theta}{a} x} & x\\geq 0\\\\ 0, & \\text{else} \\end{array} \\right.$\n\n所以 $G(x) = P\\{X(n)\\leq x\\} = 1 - \\left[1 - F(x)\\right]^n$ ——3分\n$$G ^ {\\prime} (x) = - n [ 1 - F (x) ] ^ {n - 1} [ - f (x) ] = n f (x) [ 1 - F (x) ] ^ {n - 1}$$\n所以 $g(x)=\\left\\{\\begin{aligned}&n\\frac{\\theta}{a}e^{-\\frac{\\theta}{a}x}\\left(e^{-\\frac{\\theta}{a}x}\\right)^{n-1},&x>0\\\\ &0,\\quad\\text{else}\\end{aligned}\\right.=\\left\\{\\begin{aligned}&n\\frac{\\theta}{a}e^{-\\frac{n\\theta}{a}x},&x>0\\\\ &0,\\quad\\text{else}\\end{aligned}\\right.$ ——4 分\n\n方法一：\n$$\\begin{array}{r l} E (n X (n)) & = \\int_ {0} ^ {+ \\infty} n g (x) \\cdot x \\mathrm{d} x = \\int_ {0} ^ {+ \\infty} n x \\cdot \\frac {n \\theta}{a} e ^ {- \\frac {n \\theta x}{a}} \\mathrm{d} x - 5 \\text {分} \\\\ & = \\int_ {0} ^ {+ \\infty} (- n x) d \\left(e ^ {- \\frac {n \\theta x}{a}}\\right) = (- n x) e ^ {- \\frac {n \\theta x}{a}} \\Bigg | _ {0} ^ {+ \\infty} + \\int_ {0} ^ {+ \\infty} n e ^ {- \\frac {n \\theta x}{a}} \\mathrm{d} x = \\frac {n}{- \\frac {n \\theta}{a}} e ^ {- \\frac {n \\theta x}{a}} \\Bigg | _ {0} ^ {+ \\infty} = \\frac {a}{\\theta} = \\frac {1}{\\theta} - \\\\ & \\Rightarrow a = 1 - 8 \\text {分} \\end{array}$$\n-7分\n\n则 $g(x) = \\left\\{ \\begin{array}{ll}n\\theta e^{-\\theta nx}, & x > 0\\\\ 0, & \\mathrm{else} \\end{array} \\right.$\n$$E (X (n)) = \\frac {1}{n \\theta} - 9 \\text {分} \\\\ \\begin{array}{r l} E \\left(X ^ {2} (n)\\right) & = \\int_ {0} ^ {+ \\infty} x ^ {2} g (x) \\mathrm{d} x = \\int_ {0} ^ {+ \\infty} - x ^ {2} \\mathrm{d} \\left(e ^ {- \\theta n x}\\right) \\\\ & = - x ^ {2} e ^ {- \\theta n x} \\Big | _ {0} ^ {+ \\infty} - \\int_ {0} ^ {+ \\infty} e ^ {- \\theta n x} (- 2 x) \\mathrm{d} x = 2 \\int_ {0} ^ {+ \\infty} x e ^ {- \\theta n x} \\mathrm{d} x = \\frac {2}{\\theta^ {2} n ^ {2}} \\end{array} — — 1 0 \\text {分} \\\\ D (X (n)) = E \\left(X ^ {2} (n)\\right) - \\left[ E (X (n)) \\right] ^ {2} = \\frac {2}{\\theta^ {2} n ^ {2}} - \\frac {1}{n ^ {2} \\theta^ {2}} = \\frac {1}{n ^ {2} \\theta^ {2}} - 1 2 \\text {分}$$\n\n方法二：由于 $g(x) = \\left\\{ \\begin{array}{ll}n\\frac{\\theta}{a} e^{-\\frac{\\theta}{a} x}\\left(e^{-\\frac{\\theta}{a} x}\\right)^{n - 1}, & x > 0\\\\ 0, & \\text{else} \\end{array} \\right.$ $= \\left\\{ \\begin{array}{ll}\\frac{n\\theta}{a} e^{-\\frac{n\\theta}{a} x}, & x > 0\\\\ 0, & \\text{else} \\end{array} \\right.$\n\n根据指数分布定义，有 $X(n)\\sim E\\left(\\frac{n\\theta}{a}\\right)$ ——7分\n\n故\n$$\\begin{array}{r l} & {E \\big (n X (n) \\big) = n E \\big (X (n) \\big) = n \\cdot \\frac {a}{n \\theta} = \\frac {a}{\\theta} = \\frac {1}{\\theta} — — 9 \\text {分}} \\\\ & {\\qquad \\Rightarrow a = 1 — — 1 0 \\text {分}} \\end{array}$$\n所以 $X(n)\\sim E(n\\theta)$ ——11分\n\n则 $D\\left[X(n)\\right] = \\frac{1}{n^2\\theta^2}$ ——12分",
-   "module": "概率",
-   "topic": "次序统计量与无偏估计",
-   "level": "中档"
-  }
- ],
- "missingSol": []
+  "id": "gw4s1-4",
+  "name": "郭伟四套卷（数一）· 卷四",
+  "source": "2027 郭伟冲刺四套卷（数一）",
+  "subject": 1,
+  "paperPdf": "/Users/feikntn111/Desktop/考研数学资料/27 郭伟冲刺 4 套卷/2027郭伟冲刺四套卷数一（卷四）.pdf",
+  "solPdf": "/Users/feikntn111/Desktop/考研数学资料/27 郭伟冲刺 4 套卷/2027郭伟冲刺四套卷数一（卷四）解析.pdf",
+  "questions": [
+    {
+      "n": 1,
+      "type": "选择",
+      "stem": "设 $f(x)$ 在 $(- \\infty, + \\infty)$ 内连续，下述 4 个命题正确的个数为（）①对任意正常数 $a$ ， $\\int_{-a}^{a}f(x)dx = 0\\Leftrightarrow f(x)$ 为奇函数②对任意正常数 $a$ ， $\\int_{-a}^{a}f(x)dx = 2\\int_0^a f(x)dx\\Leftrightarrow f(x)$ 为偶函数③对任意常数 $a$ 及常数 $\\omega > 0$ ， $\\int_{a}^{a + \\omega} f(x) dx$ 与 $a$ 无关 $\\Leftrightarrow f(x)$ 有周期 $\\omega$④ $\\int_0^x f(t)dt$ 对 $x$ 有周期 $\\omega \\Leftrightarrow \\int_0^\\omega f(t)dt = 0$",
+      "options": [
+        "4个",
+        "3个",
+        "2个",
+        "1个"
+      ],
+      "answer": "B",
+      "analysis": "①②③正确，④不正确\n对于①，将a看成变量，两边对a求导\n由 $\\int_{-a}^{a}f(x)dx=0\\Rightarrow f(a)-(-f(-a))=0\\Rightarrow f(a)=-f(-a)\\Rightarrow f(x)$ 为奇函数\n反之，设 $f(x)$ 为奇函数 $f(x)=-f(-x)\\Rightarrow\\int_{-a}^{a}f(x)dx=\\int_{a}^{-a}f(-x)d(-x)\\Rightarrow\\int_{-a}^{a}f(x)dx=\\int_{a}^{-a}f(x)dx\\Rightarrow\\int_{-a}^{a}f(x)dx=0$ 对于②，其证明与①类似\n对于③，设 $\\int_{a}^{a+\\omega}f(x)dx$ 与a无关，于是 $\\left(\\int_{a}^{a+\\omega}f(x)dx\\right)_{a}^{\\prime}=0\\Rightarrow f(a+\\omega)-f(a)=0\\Rightarrow f(x)$ 具有周期 $\\omega$ 反之，设 $f(a+\\omega)-f(a)=0\\Rightarrow\\left(\\int_{a}^{a+\\omega}f(x)dx\\right)_{a}^{\\prime}=f(a+\\omega)-f(a)=0\\Rightarrow\\int_{a}^{a+\\omega}f(x)dx$ 与a无关\n顺便可得出 $\\int_{a}^{a+\\omega}f(x)dx=\\int_{0}^{\\omega}f(x)dx$ 对于④可举出反例，例如 $f(x)=x-1,\\int_{0}^{2}(x-1)dx=0$ ，但 $\\int_{0}^{x}f(t)dt$ 并不是周期函数\n\n【注】本题题源：2020年数学三3题",
+      "module": "高数",
+      "topic": "定积分奇偶性与周期性",
+      "level": "常规"
+    },
+    {
+      "n": 2,
+      "type": "选择",
+      "stem": "已知函数 $f(x)=\\left\\{\\begin{aligned}&2x,&x \\leq 0\\\\&\\frac{1}{\\sqrt{n}},\\quad \\sqrt{n+1}-\\sqrt{n}<x \\leq \\sqrt{n}-\\sqrt{n-1},n=1,2,3,\\cdots\\end{aligned}\\right.$ ，则（）",
+      "options": [
+        "x=0 是 $f(x)$ 的第一类间断点",
+        "x=0 是 $f(x)$ 的第二类间断点",
+        "$f(x)$ 在 x=0 处连续但不可导",
+        "$f(x)$ 在 x=0 处可导"
+      ],
+      "answer": "D",
+      "analysis": "因为 $x \\leq 0$ 时， $f(x) = 2x$ ，所以 $f(x)$ 在 $x = 0$ 处存在左导数，且 $f_{-}^{\\prime}(0) = 2$ 当 $\\sqrt{n + 1} - \\sqrt{n} < x \\leq \\sqrt{n} - \\sqrt{n - 1}$ 时，即 $\\frac{1}{\\sqrt{n + 1} + \\sqrt{n}} < x \\leq \\frac{1}{\\sqrt{n} + \\sqrt{n - 1}}$ ，且 $n \\to \\infty \\Leftrightarrow x \\to 0^{+}$ 那么 $f_{+}^{\\prime}(0) = \\lim_{x \\to 0^{+}} \\frac{f(x) - f(0)}{x} = \\lim_{x \\to 0^{+}} \\frac{\\frac{1}{\\sqrt{n}} - 0}{x} = \\lim_{x \\to 0^{+}} \\frac{1}{\\sqrt{n} x} = \\lim_{n \\to \\infty} \\frac{1}{\\sqrt{n} x}$ 注意到 $\\frac{\\sqrt{n}}{\\sqrt{n + 1} + \\sqrt{n}} < \\sqrt{n} x \\leq \\frac{\\sqrt{n}}{\\sqrt{n} + \\sqrt{n - 1}}$ 于是 $\\frac{1}{2} \\leq \\lim_{n \\to \\infty} \\sqrt{n} x \\leq \\frac{1}{2}$ ， $\\lim_{n \\to \\infty} \\frac{1}{\\sqrt{n} x} = 2$ ， $f_{+}^{\\prime}(0) = 2$ 综上所述 $f'(0) = 2$ ， $f(x)$ 在 $x = 0$ 处可导，应选D\n\n【注】本题题源：2016年数一4题",
+      "module": "高数",
+      "topic": "间断点分类与可导性",
+      "level": "难题"
+    },
+    {
+      "n": 3,
+      "type": "选择",
+      "stem": "已知函数 $f(x)$ 在 R 上可导，且 $f(0)=a$ ， $0<f'(x)<1-a$ ，a 为 $(0,1)$ 上的常数，设数列 $x_{n+1}=f(x_n)$ ， $n=1,2,\\cdots$ ，则下列说法正确的个数是（）①级数 $\\sum_{n=1}^{\\infty}(x_{n+1}-x_n)$ 收敛；② $\\lim_{n\\to\\infty}x_n$ 存在；③ $0<\\lim_{n\\to\\infty}x_n<1$",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": "A",
+      "analysis": "（1）先讨论方程 $x = f(x)$ 根的取值范围\n构造 $g(x)=f(x)-x$ ，则 $g'(x)=f'(x)-1<1-a-1<0$ ， $g(x)$ 递减而 $g(0) = a > 0$ ， $g(1) = f(1) - 1 = f(1) - f(0) + a - 1 = f'(\\eta) + a - 1$ ， $0 < \\eta < 1$ 因为 $0 < f'(x) < 1 - a$ ，所以 $g(1) < 0$ 故 $g(x)$ 存在唯一零点 $A$ ，且 $0 < A < 1$ ，方程 $x = f(x)$ 在 $R$ 上存在唯一实根\n\n（2）再判断表述①②③\n因为 $x_{n+1}-x_{n}=f(x_{n})-f(x_{n-1})$ 所以存在 $\\xi$ 介于 $x_{n}$ 与 $x_{n-1}$ 之间，使得 $x_{n+1}-x_{n}=f'(\\xi)(x_{n}-x_{n-1})$ 由 $f'(x)\\in(0,1-a)$ ， $\\left|x_{n+1}-x_{n}\\right|\\leq(1-a)\\left|x_{n}-x_{n-1}\\right|\\leq(1-a)^{2}\\left|x_{n-1}-x_{n-2}\\right|\\leq\\cdots\\leq(1-a)^{n-1}\\left|x_{2}-x_{1}\\right|$ 因为级数 $\\sum_{n=1}^{\\infty}(1-a)^{n-1}$ 收敛，所以级数 $\\sum_{n=1}^{\\infty}\\left|x_{n+1}-x_{n}\\right|$ 收敛，故①正确\n不妨设 $\\sum_{n=1}^{\\infty}\\left(x_{n+1}-x_{n}\\right)=s$ ，则 $\\lim_{n\\to\\infty}x_{n+1}-x_{1}=s$ ，即 $\\lim_{n\\to\\infty}x_n$ 存在，故②正确\n不妨设 $\\lim_{n\\to\\infty}x_n=l$ ，则 $x_{n+1}=f(x_n)$ 两边取极限，得 $l=f(l)$ ，从而 $l=A\\in(0,1)$ 故 $0 < \\lim_{n\\to\\infty}x_n < 1$ ，③正确，应选 A\n\n【注】本题题源：2016年数学一19题",
+      "module": "高数",
+      "topic": "中值定理与数列极限",
+      "level": "难题"
+    },
+    {
+      "n": 4,
+      "type": "选择",
+      "stem": "设二阶常系数非齐次线性微分方程 $y'' + \\alpha y' + \\beta y = \\gamma e^x$ 的一个特解为 $y = e^{2x} + (1 + x)e^x$ ，则 $(\\alpha ,\\beta ,\\gamma) = (\\quad)$",
+      "options": [
+        "(3,2,-1)",
+        "(3,2,1)",
+        "(-3,2,-1)",
+        "(3,-2,-1)"
+      ],
+      "answer": "C",
+      "analysis": "$$r _ {1} = 1, r _ {2} = 2 \\\\ r ^ {2} - 3 r + 2 = 0 \\\\ y ^ {\\prime \\prime} - 3 y ^ {\\prime} + 2 y = 0$$\n将 $y^{*} = xe^{x}$ 代入方程 $y'' - 3y' + 2y = f(x)$ ，则 $f(x) = -e^x$\n\n综上所述， $\\alpha = -3,\\beta = 2,\\gamma = -1$ ，应选C",
+      "module": "高数",
+      "topic": "二阶常系数微分方程",
+      "level": "中档"
+    },
+    {
+      "n": 5,
+      "type": "选择",
+      "stem": "设 $\\alpha_{1}, \\alpha_{2}, \\alpha_{3}, \\alpha_{4}$ 是 n 维列向量， $\\alpha_{1}, \\alpha_{2}, \\alpha_{3}$ 线性无关， $\\alpha_{4} = \\alpha_{1} + \\alpha_{2}$ ，方程 $x\\alpha_{1} + y\\alpha_{2} + z\\alpha_{3} = \\alpha_{4}$ 在 Oxyz 中的图形为（）",
+      "options": [
+        "过原点平面",
+        "空间中的一个点",
+        "不过原点平面",
+        "过原点直线"
+      ],
+      "answer": "B",
+      "analysis": "依题意有 $x\\alpha_{1} + y\\alpha_{2} + z\\alpha_{3} = \\alpha_{1} + \\alpha_{2}$ ，于是 $(x - 1)\\alpha_{1} + (y - 1)\\alpha_{2} + z\\alpha_{3} = 0$ 因为 $r(\\pmb{\\alpha}_1,\\pmb{\\alpha}_2,\\pmb{\\alpha}_3) = 3$ ，所以 $x = y = 1$ ， $z = 0$ ，应选B\n\n【注】本题题源：2025年数学一6题",
+      "module": "线代",
+      "topic": "向量组线性无关与几何",
+      "level": "常规"
+    },
+    {
+      "n": 6,
+      "type": "选择",
+      "stem": "设 $\\xi_1, \\xi_2, \\xi_3$ 为方程组 $Ax = 0$ 的三个不同解，下列说法正确的有（）个①如果 $\\xi_1, \\xi_2, \\xi_3$ 与 $Ax = 0$ 的一个基础解系等价，则 $\\xi_1, \\xi_2, \\xi_3$ 也是一个基础解系②如果 $\\xi_1, \\xi_2, \\xi_3$ 与 $Ax = 0$ 的一个基础解系等价，且 $r(\\xi_1, \\xi_2, \\xi_3) = 3$ ，则 $\\xi_1, \\xi_2, \\xi_3$ 也是一个基础解系③如果 $Ax=0$ 的每个解均可由 $\\xi_{1},\\xi_{2},\\xi_{3}$ 表出且表法唯一，则 $\\xi_{1},\\xi_{2},\\xi_{3}$ 是一个基础解系④如果 $n-r(A)=3$ ，则 $\\xi_{1},\\xi_{2},\\xi_{3}$ 是一个基础解系",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": "C",
+      "analysis": "①虽然 $\\xi_1, \\xi_2, \\xi_3$ 与基础解系等价，但不能说明 $\\xi_1, \\xi_2, \\xi_3$ 无关，不一定是基础解系\n② $\\xi_1, \\xi_2, \\xi_3$ 与基础解系等价，且 $r(\\xi_1, \\xi_2, \\xi_3) = 3$ ，则 $\\xi_1, \\xi_2, \\xi_3$ 无关，且基础解系中有3个解向量，则 $\\xi_1, \\xi_2, \\xi_3$ 是基础解系，正确\n③由基础解系的定义，可知该选项正确\n④不能说明 $\\xi_1, \\xi_2, \\xi_3$ 无关，不一定是基础解系\n综上，应选C",
+      "module": "线代",
+      "topic": "线性方程组基础解系",
+      "level": "中档"
+    },
+    {
+      "n": 7,
+      "type": "选择",
+      "stem": "已知二次型 $f(x_{1},x_{2},x_{3}) = 5x_{1}^{2} + x_{2}^{2} + ax_{3}^{2} + 2x_{1}x_{2} - 6x_{1}x_{3} + 2x_{2}x_{3}$ 可经可逆线性变换但不可经正交变换化为 $g(y_{1},y_{2},y_{3}) = by_{1}^{2} + 8y_{2}^{2}$ ，则 $a + b$ 取值范围是（）",
+      "options": [
+        "(5, $+\\infty$ )",
+        "[8, $+\\infty$ )",
+        "[5, $+\\infty$ )",
+        "(5,8) $\\cup (8, +\\infty)$"
+      ],
+      "answer": "D",
+      "analysis": "设 $f(x_{1},x_{2},x_{3})$ 和 $g(y_{1},y_{2},y_{3})$ 的二次型矩阵分别为 $\\pmb{A}$ 和 $\\pmb{B}$ 依题知 $\\pmb{A}$ 与 $\\pmb{B}$ 合同且 $\\pmb{A}$ 不相似于 $\\pmb{B}$ ， $\\pmb{A} = \\begin{pmatrix} 5 & 1 & -3 \\\\ 1 & 1 & 1 \\\\ -3 & 1 & a \\end{pmatrix}$ ， $\\pmb{B} = \\begin{pmatrix} b & 0 & 0 \\\\ 0 & 8 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ 由 $|\\pmb{B}| = 0$ 得 $|\\pmb{A}| = 0$ ，从而 $4(a - 5) = 0$ ， $a = 5$ ，矩阵 $\\pmb{A}$ 的特征值为 $0,3,8$ 若 $\\pmb{A}$ 与 $\\pmb{B}$ 合同且 $\\pmb{A}$ 不相似于 $\\pmb{B}$ ，那么 $b > 0$ 且 $b \\neq 3$ ，故 $a + b > 5$ 且 $a + b \\neq 8$ ，应选D\n\n【注】本题题源：2023年数学一21题",
+      "module": "线代",
+      "topic": "二次型合同与相似",
+      "level": "常规"
+    },
+    {
+      "n": 8,
+      "type": "选择",
+      "stem": "设随机变量 X 服从参数为 1 的泊松分布，则 $D\\left(\\left|X-E(X)\\right|\\right)=$ （）",
+      "options": [
+        "$1-\\frac{2}{e}$",
+        "$1-\\frac{4}{e^{2}}$",
+        "$\\frac{2}{e}$",
+        "1"
+      ],
+      "answer": "B",
+      "analysis": "$P\\{X=k\\}=\\frac{e^{-1}}{k!},\\quad k=0,1,2,\\cdots,\\quad E(X)=D(X)=1$ ，那么 $D\\left(\\left|X-E(X)\\right|\\right)=D\\left(\\left|X-1\\right|\\right)=E\\left[\\left(X-1\\right)^{2}\\right]-\\left[E\\left(\\left|X-1\\right|\\right)\\right]^{2}$ $E\\left[\\left(X-1\\right)^{2}\\right]=E\\left(X^{2}-2X+1\\right)=E\\left(X^{2}\\right)-2E(X)+1$ $=D(X)+\\left[E(X)\\right]^{2}-2E(X)+1=D(X)-E(X)+1=1$ $E\\left(\\left|X-1\\right|\\right)=\\sum_{k=0}^{\\infty}\\left|k-1\\right|\\cdot\\frac{e^{-1}}{k!}=e^{-1}\\left(1+\\sum_{k=2}^{\\infty}\\frac{k-1}{k!}\\right)$ $=e^{-1}\\left[1+\\sum_{k=2}^{\\infty}\\frac{1}{(k-1)!}-\\sum_{k=2}^{\\infty}\\frac{1}{k!}\\right]=e^{-1}\\left(1+\\sum_{k=1}^{\\infty}\\frac{1}{k!}-\\sum_{k=2}^{\\infty}\\frac{1}{k!}\\right)=e^{-1}(1+1)=\\frac{2}{e}$\n\n故 $D\\left(\\left|X - E(X)\\right|\\right) = 1 - \\frac{4}{e^2}$ ，应选B\n\n【注】本题题源：2023年数学一8题",
+      "module": "概率",
+      "topic": "泊松分布与数字特征",
+      "level": "中档"
+    },
+    {
+      "n": 9,
+      "type": "选择",
+      "stem": "设随机变量 X,Y 相互独立且服从同一个正态分布，X 的概率密度 $f(x)$ 在 $x=-2$ 处取得最大值，且 $P\\left\\{\\max\\{X,Y\\}>\\alpha\\right\\}=P\\left\\{\\min\\{X,Y\\}\\leq\\alpha\\right\\}$ ，则 $\\alpha=(\\quad)$",
+      "options": [
+        "-2",
+        "2",
+        "$-\\frac{1}{2}$",
+        "$\\frac{1}{2}$"
+      ],
+      "answer": "A",
+      "analysis": "由正态分布概率密度函数性质知 $X \\sim N\\left(-2, \\sigma^2\\right)$ ， $\\sigma > 0$ $P\\left\\{\\max \\{X, Y\\} > \\alpha\\right\\} = 1 - P\\left\\{\\max \\{X, Y\\} \\leq \\alpha\\right\\} = 1 - P\\{X \\leq \\alpha\\} P\\{Y \\leq \\alpha\\}$ 记 $F(\\alpha) = P\\{X \\leq \\alpha\\}$ ，于是 $P\\left\\{\\max \\{X, Y\\} > \\alpha\\right\\} = 1 - F^2(\\alpha)$ 同理 $P\\left\\{\\min \\{X, Y\\} \\leq \\alpha\\right\\} = 1 - \\left[1 - F(\\alpha)\\right]^2$ 化简 $1 - F^2(\\alpha) = 1 - \\left[1 - F(\\alpha)\\right]^2$ 得 $F(\\alpha) = \\frac{1}{2}$ ，故 $\\alpha = \\mu = -2$",
+      "module": "概率",
+      "topic": "正态分布与次序统计量",
+      "level": "中档"
+    },
+    {
+      "n": 10,
+      "type": "选择",
+      "stem": "设随机事件 $A,B$ 相互独立， $P(A) = \\frac{1}{3}$ ，且 $P(A\\overline{B}) = P(\\overline{A} B)$ ，令 $X = \\begin{cases} 1, & A \\text{发生} \\\\ 0, & A \\text{不发生} \\end{cases}$ ， $Y = \\begin{cases} 1, & AB \\text{发生} \\\\ 0, & AB \\text{不发生} \\end{cases}$ ，则 $Cov(X,Y) = (\\quad)$",
+      "options": [
+        "$\\frac{1}{9}$",
+        "$\\frac{1}{27}$",
+        "$\\frac{2}{27}$",
+        "$\\frac{1}{81}$"
+      ],
+      "answer": "C",
+      "analysis": "$$P (A \\overline {{B}}) = P (A) - P (A B), \\quad P (\\overline {{A}} B) = P (B) - P (A B) \\\\ P (A) = P (B) = \\frac {1}{3} \\\\ E (X) = P (A) = \\frac {1}{3} \\\\ E (Y) = P (A B) = P (A) P (B) = \\frac {1}{9} \\\\ E (X Y) = P \\{X = 1, Y = 1 \\} = P \\{A \\text{发生}, AB \\text{发生}\\} = P (A B) = \\frac {1}{9}$$\n故 $Cov(X,Y) = E(XY) - E(X)E(Y) = \\frac{1}{9} -\\frac{1}{27} = \\frac{2}{27}$ ，应选C\n\n【注】本题题源：2022年数学三10题",
+      "module": "概率",
+      "topic": "独立性与协方差",
+      "level": "中档"
+    },
+    {
+      "n": 11,
+      "type": "填空",
+      "stem": "设函数 $f(x) = \\begin{cases} \\varphi(x) \\sin \\frac{1}{x}, & x \\neq 0 \\\\ 0, & x = 0 \\end{cases}$ ，且 $f(x), \\varphi(x)$ 在 $x = 0$ 处均可导，则 $f'(0) + \\varphi'(0) = \\underline{\\qquad\\quad}$",
+      "options": null,
+      "answer": "0",
+      "analysis": "因为 $f(x),\\varphi (x)$ 在 $x = 0$ 处均可导\n$$\\lim _ {x \\rightarrow 0} \\varphi (x) = \\varphi (0) \\\\ \\lim _ {x \\rightarrow 0} f (x) = \\lim _ {x \\rightarrow 0} \\left[ \\varphi (x) \\sin \\frac {1}{x} \\right] = 0 \\\\ \\varphi (0) \\neq 0 \\\\ \\lim _ {x \\rightarrow 0} f (x) = \\varphi (0) \\lim _ {x \\rightarrow 0} \\sin \\frac {1}{x}$$\n因此 $\\varphi(0) = 0$ ，并且 $\\lim_{x\\to 0}\\frac{\\varphi(x) - \\varphi(0)}{x} = \\lim_{x\\to 0}\\frac{\\varphi(x)}{x} = \\varphi'(0)$ 存在\n\n若 $\\varphi'(0) \\neq 0$ ，则 $f'(0) = \\lim_{x \\to 0} \\frac{f(x) - f(0)}{x} = \\lim_{x \\to 0} \\frac{\\varphi(x) \\sin \\frac{1}{x}}{x} = \\varphi'(0) \\lim_{x \\to 0} \\sin \\frac{1}{x}$ 不存在\n$$\\varphi^ {\\prime} (0) = 0 \\\\ f ^ {\\prime} (0) = 0 \\\\ f ^ {\\prime} (0) + \\varphi^ {\\prime} (0) = 0$$\n\n【注】本题题源：1993年数学三选择题（1）",
+      "module": "高数",
+      "topic": "导数定义与可导性",
+      "level": "常规"
+    },
+    {
+      "n": 12,
+      "type": "填空",
+      "stem": "已知函数 $u(x, y, z) = x^2 yz$ ，向量 $n = (1, 2, -2)$ ，则 $\\left.\\frac{\\partial u}{\\partial n}\\right|_{(1, 1, 1)} =$ $\\underline{\\qquad\\quad}$",
+      "options": null,
+      "answer": "$\\frac{2}{3}$",
+      "analysis": "$u_x' = 2xyz$ ， $u_y' = x^2 z$ ， $u_z' = x^2 y$ 于是 $\\left(u_x',u_y',u_z'\\right)\\Big|_{(1,1,1)} = (2,1,1)$ ，向量 $\\pmb{n}$ 方向余弦 $\\pmb {m} = \\frac{1}{3} (1,2, - 2)$ 则 $\\left.\\frac{\\partial u}{\\partial\\pmb{n}}\\right|_{(1,1,1)} = (2,1,1)\\left(\\frac{1}{3},\\frac{2}{3}, - \\frac{2}{3}\\right) = \\frac{2}{3}$\n\n【注】本题题源：2025年数学一13题",
+      "module": "高数",
+      "topic": "方向导数",
+      "level": "常规"
+    },
+    {
+      "n": 13,
+      "type": "填空",
+      "stem": "设 C 是平面上一条不经过原点、将原点 O 围在内部的光滑简单闭曲线，方向为逆时针，则曲线积分 $\\oint_{C}\\frac{xdy-ydx}{x^{2}+(\\pi y)^{2}}=$ $\\underline{\\qquad\\quad}$",
+      "options": null,
+      "answer": "2",
+      "analysis": "依题知 $P(x,y) = -\\frac{y}{x^2 + (\\pi y)^2}$ ， $Q(x,y) = \\frac{x}{x^2 + (\\pi y)^2}$\n\n那么 $\\frac{\\partial P}{\\partial y} = \\frac{\\pi^2y^2 - x^2}{[x^2 + (\\pi y)^2]^2}$ ， $\\frac{\\partial Q}{\\partial x} = \\frac{\\pi^2y^2 - x^2}{[x^2 + (\\pi y)^2]^2}$ ，显然 $\\frac{\\partial P}{\\partial y} = \\frac{\\partial Q}{\\partial x}$\n\n取 $C_1$ 是正向曲线 $x^{2} + \\pi^{2}y^{2} = \\varepsilon^{2}$ ， $\\varepsilon$ 是任意小的正数，则\n$$\\oint_ {C} \\frac {x d y - y d x}{x ^ {2} + (\\pi y) ^ {2}} = \\frac {1}{\\varepsilon^ {2}} \\oint_ {C _ {1}} x d y - y d x = \\frac {1}{\\varepsilon^ {2}} \\iint_ {x ^ {2} + (\\pi y) ^ {2} \\leq \\varepsilon^ {2}} 2 d \\sigma = \\frac {1}{\\varepsilon^ {2}} \\cdot 2 \\cdot \\pi \\cdot \\varepsilon \\cdot \\frac {\\varepsilon}{\\pi} = 2$$\n\n【注】本题题源：2017年数学一11题",
+      "module": "高数",
+      "topic": "格林公式与曲线积分",
+      "level": "中档"
+    },
+    {
+      "n": 14,
+      "type": "填空",
+      "stem": "设连续函数 $f(x)$ 满足 $f\\left(x + \\frac{\\pi}{2}\\right) - f(x) = \\sin x$ ， $\\int_{0}^{\\frac{\\pi}{2}} f(x) dx = 1$ ，则 $\\int_{\\frac{\\pi}{2}}^{\\pi} f(x) dx =$ $\\underline{\\qquad\\quad}$",
+      "options": null,
+      "answer": "2",
+      "analysis": "令 $x = u + \\frac{\\pi}{2}$ ，则\n$$\\begin{array}{r l} \\int_ {\\frac {\\pi}{2}} ^ {\\pi} f (x) d x & = \\int_ {0} ^ {\\frac {\\pi}{2}} f \\left(u + \\frac {\\pi}{2}\\right) d u = \\int_ {0} ^ {\\frac {\\pi}{2}} [ f (u) + \\sin u ] d u \\\\ & = \\int_ {0} ^ {\\frac {\\pi}{2}} f (u) d u + \\int_ {0} ^ {\\frac {\\pi}{2}} \\sin u d u = 1 + 1 = 2 \\end{array}$$\n\n【注】本题题源：2023数学一14题/数学二15题",
+      "module": "高数",
+      "topic": "定积分换元法",
+      "level": "中档"
+    },
+    {
+      "n": 15,
+      "type": "填空",
+      "stem": "设矩阵 $A=\\begin{pmatrix}1&3&0\\\\0&a&2\\\\0&2&a\\end{pmatrix}$ ， $B=\\begin{pmatrix}a&-1&-1\\\\-1&2&-1\\\\-1&1&a\\end{pmatrix}$ ，记 $f(X)$ 表示 3 阶矩阵 X 的实特征值中的最大特征值，若 $f(A)>f(B)$ ，则 a 的取值范围是 $\\underline{\\qquad\\quad}$",
+      "options": null,
+      "answer": "$(0, + \\infty)$",
+      "analysis": "由 $|\\lambda E - A| = 0$ 得 $\\lambda_1 = 1$ ， $\\lambda_{2} = a - 2$ ， $\\lambda_3 = a + 2$\n\n由 $\\left|\\mu E - B\\right| = 0$ 得 $\\mu_{1} = 2$ ， $\\mu_{2} = a - 1$ ， $\\mu_{3} = a + 1$\n$$f (A) = \\max \\{1, a - 2, a + 2 \\} = \\max \\{1, a + 2 \\} \\\\ f (\\boldsymbol {B}) = \\max \\{2, a - 1, a + 1 \\} = \\max \\{2, a + 1 \\}$$\n在平面直角坐标系中做出 $f(A)$ 与 $f(B)$ 图象，于是 $f(A) > f(B)$ 时， $a \\in (0, +\\infty)$\n\n<fig>figs/mock/gw4s1-4-q15-sol-847b1b44.jpg</fig>\n\n【注】本题题源：2026年数学一15题",
+      "module": "线代",
+      "topic": "矩阵特征值",
+      "level": "中档"
+    },
+    {
+      "n": 16,
+      "type": "填空",
+      "stem": "设 $X_{1}, X_{2}, \\cdots, X_{n}$ 是来自均匀分布 $U(0,2)$ 的简单随机样本，令 $Y_{n} = \\sqrt[n]{\\prod_{i=1}^{n} X_{i}}$ ，则由辛钦大数定律， $Y_{n}$ 依概率收敛于 $\\underline{\\qquad\\quad}$",
+      "options": null,
+      "answer": "$\\frac{2}{e}$",
+      "analysis": "$\\ln Y_{n} = \\frac{1}{n}\\sum_{i = 1}^{n}\\ln X_{i},\\quad E(\\ln X) = \\int_{0}^{2}\\ln x\\cdot \\frac{1}{2} dx = \\ln 2 - 1$\n\n由辛钦大数定律： $\\frac{1}{n}\\sum_{i = 1}^{n}\\ln X_i\\xrightarrow{P}\\ln 2 - 1$ ，于是 $Y_{n} = e^{\\frac{1}{n}\\sum_{i = 1}^{n}\\ln X_{i}}\\xrightarrow{P}e^{\\ln 2 - 1} = \\frac{2}{e}$\n\n【注】本题题源：2003年数学三填空题（6）",
+      "module": "概率",
+      "topic": "辛钦大数定律",
+      "level": "常规"
+    },
+    {
+      "n": 17,
+      "type": "解答",
+      "stem": "已知 $a > 0$ ，曲线 $y = ax^{2}(x\\geq 0)$ 和曲线 $y = 1 - x^2$ 交于点 $A$ ，直线 $OA$ 与抛物线 $y = ax^{2}$ 围成平面区域 $D$ ：（1）计算区域 D 绕 x 轴旋转一周的旋转体体积 $V(a)$ ;(2) 求体积 $V(a)$ 最大时 a 的值.",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "(1) 联立 $\\left\\{\\begin{aligned}y&=ax^{2}\\\\ y&=1-x^{2}\\end{aligned}\\right.$ 得曲线 $y=ax^{2}$ 与曲线 $y=1-x^{2}$ 的交点为 $\\left(\\frac{1}{\\sqrt{1+a}},\\frac{a}{1+a}\\right)$ ——1 分\n直线 OA 方程为 $y=\\frac{a}{\\sqrt{1+a}}x$ ，那么\n$$V (a) = \\int_ {0} ^ {\\frac {1}{\\sqrt {1 + a}}} \\left[ \\pi \\left(\\frac {a x}{\\sqrt {1 + a}}\\right) ^ {2} - \\pi \\left(a x ^ {2}\\right) ^ {2} \\right] d x = \\frac {2 \\pi}{1 5} \\cdot \\frac {a ^ {2}}{(1 + a) ^ {\\frac {5}{2}}} \\quad\\text{（5分）}$$\n(2) $\\ln V(a) = \\ln \\frac{2\\pi}{15} + 2\\ln a - \\frac{5}{2}\\ln (1 + a)$ , $\\frac{V'(a)}{V(a)} = \\frac{2}{a} - \\frac{5}{2} \\cdot \\frac{1}{1 + a} = \\frac{4 - a}{2a(1 + a)}$ ——7分\n$$0 < a < 4 \\\\ V ^ {\\prime} (a) > 0 \\\\ a \\geq 4 \\\\ V ^ {\\prime} (a) \\leq 0 \\\\ V (a)$$\n\n【注】本题题源：2024年数学二19题",
+      "module": "高数",
+      "topic": "旋转体体积与极值",
+      "level": "中档"
+    },
+    {
+      "n": 18,
+      "type": "解答",
+      "stem": "已知二元函数 $z = f(x,y)$ 的全微分为 $dz = 2xdx - 2ydy$ ，且满足条件 $f(1,1) = 2$ ，求 $f(x,y)$ 在椭圆闭区域 $D = \\{(x,y)\\big|4x^{2} + y^{2}\\leq 4\\}$ 上的最值.",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "法一：由 $dz = 2xdx - 2ydy = d(x^2 - y^2)$ 可知 $z = f(x, y) = x^2 - y^2 + C$ ——1分再由 $f(1,1) = 2$ 得 $C = 2$ ，故 $z = f(x, y) = x^2 - y^2 + 2$ ——3分令 $\\frac{\\partial f}{\\partial x} = 2x = 0, \\frac{\\partial f}{\\partial y} = -2y = 0$ ，解得驻点 $(0,0)$ ——5分且 $f(0,0) = 2$ ——6分考查椭圆边界 $x^2 + \\frac{y^2}{4} = 1$ ，即 $y^2 = 4 - 4x^2$ 代入 $z = f(x, y) = x^2 - y^2 + 2$ 得 $z = f(x, y) = x^2 - (4 - 4x^2) + 2 = 5x^2 - 2(-1 \\leq x \\leq 1)$ ——7分设 $\\varphi(x) = 5x^2 - 2(-1 \\leq x \\leq 1)$ 令 $\\varphi'(x) = 10x = 0$ ，则 $x = 0$ ，且 $\\varphi(0) = -2$ ， $\\varphi(-1) = \\varphi(1) = 3$ ——9分\n$$d z = 2 x d x - 2 y d y = d \\left(x ^ {2} - y ^ {2}\\right) \\\\ z = f (x, y) = x ^ {2} - y ^ {2} + C \\\\ z = f (x, y) = x ^ {2} - y ^ {2} + 2$$\n令 $\\frac{\\partial f}{\\partial x} = 2x = 0, \\frac{\\partial f}{\\partial y} = -2y = 0$ ，解得驻点 $(0,0)$ ——5分\n\n且 $f(0,0) = 2$ ——6分\n\n考查椭圆边界 $x^{2} + \\frac{y^{2}}{4} = 1$ ：设 $L = x^{2} - y^{2} + 2 + \\lambda \\left(x^{2} + \\frac{y^{2}}{4} - 1\\right)$ ——7分\n\n令 $\\left\\{ \\begin{array}{ll}L_x' = 2x + 2\\lambda x = 0 & ①\\\\ L_y' = -2y + \\frac{\\lambda}{2} y = 0 & ②\\\\ L_\\lambda' = x^2 +\\frac{y^2}{4} -1 = 0 & ③ \\end{array} \\right.$ ，由 $①②$ 可得 $2x\\cdot \\frac{y}{2} = (-2y)\\cdot 2x$ ，于是 $xy = 0$ ——8分\n\n由 $x^{2} + \\frac{y^{2}}{4} = 1$ 可知 $x,y$ 不能均为零，若 $x$ 与 $y$ 均为零，方程组无解\n\n则解得 $\\left\\{ \\begin{array}{l} x = 0 \\\\ y = 2 \\end{array} \\right.$ 或 $\\left\\{ \\begin{array}{l} x = 0 \\\\ y = -2 \\end{array} \\right.$ 或 $\\left\\{ \\begin{array}{l} x = 1 \\\\ y = 0 \\end{array} \\right.$ 或 $\\left\\{ \\begin{array}{l} x = -1 \\\\ y = 0 \\end{array} \\right.$ ——10分\n\n又 $f(0,2) = -2$ ， $f(0, - 2) = -2$ ， $f(1,0) = 3$ ， $f(-1,0) = 3$ ——11分\n$$f (0, 0) = 2$$",
+      "module": "高数",
+      "topic": "全微分与条件极值",
+      "level": "中档"
+    },
+    {
+      "n": 19,
+      "type": "解答",
+      "stem": "设 $f(x,y)$ 在区域 $D = \\{(x,y)|0\\leq x\\leq 1,0\\leq y\\leq 1\\}$ 上有二阶连续偏导数，且 $f(x,0) = f(0,y) = 0$ ，在区域 $D$ 上 $\\left|\\frac{\\partial^2f(x,y)}{\\partial x\\partial y}\\right|\\leq 4$ ，证明： $\\left|\\iint_{D}f(x,y)d\\sigma \\right|\\leq 1$ 恒成立.",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "令 $I = \\iint_{D}f(x,y)dxdy = \\int_0^1 dx\\int_0^1 f(x,y)dy$\n\n由题知 $f(x,0) = f(0,y) = 0$ ，则\n$$\\int_ {0} ^ {1} f (x, y) d y = \\int_ {0} ^ {1} f (x, y) d (y - 1) = (y - 1) f (x, y) \\big | _ {0} ^ {1} - \\int_ {0} ^ {1} (y - 1) f _ {y} ^ {\\prime} (x, y) d y = \\int_ {0} ^ {1} (1 - y) f _ {y} ^ {\\prime} (x, y) d y$$\n则 $I=\\int_{0}^{1}dx\\int_{0}^{1}(1-y)f_{y}^{\\prime}(x,y)dy=\\int_{0}^{1}(1-y)dy\\int_{0}^{1}f_{y}^{\\prime}(x,y)dx$ ——4 分\n另一方面 $\\int_{0}^{1}f_{y}^{\\prime}(x,y)dx=\\int_{0}^{1}f_{y}^{\\prime}(x,y)d(x-1)=f_{y}^{\\prime}(0,y)-\\int_{0}^{1}(x-1)f_{yx}^{\\prime}(x,y)dx$ ——6 分 $f(0,y)=0 \\Rightarrow f_{y}^{\\prime}(0,y)=0$ ——8 分\n\n故\n$$I = \\int_ {0} ^ {1} (1 - y) d y \\int_ {0} ^ {1} (1 - x) f _ {y x} ^ {\\prime \\prime} (x, y) d x = \\iint_ {D} (1 - x) (1 - y) f _ {x y} ^ {\\prime \\prime} d \\sigma \\quad 1 0$$\n那么 $I = \\iint_{D}f(x,y)dxdy = \\iint_{D}(1 - x)(1 - y)f_{xy}^{\\prime \\prime}d\\sigma$\n\n因为 $\\left|f_{xy}^{\\prime \\prime}\\right|\\leq 4$ ，所以 $\\left|\\iint_{D}(1 - x)(1 - y)f_{xy}^{\\prime \\prime}d\\sigma \\right|\\leq \\iint_{D}(1 - x)(1 - y)\\left|f_{xy}^{\\prime \\prime}\\right|d\\sigma \\leq 4\\iint_{D}(1 - x)(1 - y)d\\sigma$\n$$\\left| \\iint_ {D} f (x, y) d \\sigma \\right| \\leq 4 \\iint_ {D} (1 - x) (1 - y) d \\sigma = 4 \\int_ {0} ^ {1} (1 - x) d x \\int_ {0} ^ {1} (1 - y) d y = 1\\quad\\text{（12分）}$$\n综上： $\\left|\\iint_{D}f(x,y)d\\sigma \\right|\\leq 1$\n\n【注】本题题源：2011年数学一19题/数学二21题",
+      "module": "高数",
+      "topic": "二重积分不等式证明",
+      "level": "难题"
+    },
+    {
+      "n": 20,
+      "type": "解答",
+      "stem": "计算曲面积分 $I = \\iint_{\\Sigma}\\left(\\frac{x^3}{\\sqrt{2}z} +\\frac{y^3}{\\sqrt{2}z} -\\frac{z^2}{\\sqrt{2}}\\right)dS$ ，其中 $\\Sigma$ 为锥面 $z = \\sqrt{x^2 + y^2}$ 介于 $z = 0$ 及 $z = h$ 之间部分的下侧， $h > 0$ .",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "取曲面 $\\Sigma$ 的法向量 $(\\cos \\alpha ,\\cos \\beta ,\\cos \\gamma) = \\frac{1}{\\sqrt{2}}\\Big(z_x',z_y', - 1\\Big) = \\frac{1}{\\sqrt{2}}\\Big(\\frac{x}{z},\\frac{y}{z}, - 1\\Big)$ ——1分于是 $I = \\iint_{\\Sigma}\\left(x^{2},y^{2},z^{2}\\right)\\left(\\frac{x}{\\sqrt{2}z},\\frac{y}{\\sqrt{2}z}, - \\frac{1}{\\sqrt{2}}\\right)dS = \\iint_{\\Sigma}x^{2}dydz + y^{2}dzdx + z^{2}dxdy$ ——4分补平面 $\\Sigma_1:\\left\\{ \\begin{array}{ll}z = h\\\\ x^2 +y^2\\leq h^2 \\end{array} \\right.$ ，取上侧，记 $\\Omega$ 是曲面 $\\Sigma$ 与 $\\Sigma_{1}$ 围成的闭区域\n$$I = \\left(\\iint_ {\\Sigma + \\Sigma_ {1}} - \\iint_ {\\Sigma_ {1}}\\right) x ^ {2} d y d z + y ^ {2} d z d x + z ^ {2} d x d y = 2 \\iiint_ {\\Omega} (x + y + z) d V - \\iint_ {x ^ {2} + y ^ {2} \\leq h ^ {2}} h ^ {2} d x d y.$$\n根据 $\\Omega$ 的对称关系，得 $\\iiint_{\\Omega} x dV = \\iiint_{\\Omega} y dV = 0$ ——9分\n$$I = 2 \\iiint_ {\\Omega} z d V - h ^ {2} \\cdot \\pi h ^ {2} = 2 \\int_ {0} ^ {h} z d z \\iint_ {x ^ {2} + y ^ {2} \\leq z ^ {2}} d x d y - \\pi h ^ {4} = 2 \\int_ {0} ^ {h} \\pi z ^ {3} d z - \\pi h ^ {4} = \\frac {\\pi h ^ {4}}{2} - \\pi h ^ {4} = - \\frac {\\pi h ^ {4}}{2}$$\n——12 分",
+      "module": "高数",
+      "topic": "高斯公式与曲面积分",
+      "level": "中档"
+    },
+    {
+      "n": 21,
+      "type": "解答",
+      "stem": "已知 A, B 均是 $2 \\times 4$ 矩阵，$Ax = 0$ 有基础解系 $\\gamma_{1} = (1, 2, 0, 1)^{T}$ ， $\\gamma_{2} = (2, 1, -1, 3)^{T}$ ，$Bx = 0$ 有基础解系 $\\eta_{1} = (1, 0, 1, 2)^{T}$ ， $\\eta_{2} = (0, 2, -1, b + 2)^{T}$ .（1）求出所有的矩阵 A；（2）求参数 $b$ 的值，使 $Ax = 0$ 和 $Bx = 0$ 有非零公共解，并写出该非零公共解.",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "(1) 矩阵 A 的秩 $r(A)=4-2=2$ ——1 分\n\n不妨设 $\\pmb{A}$ 的行向量为 $\\alpha_{1}^{T},\\alpha_{2}^{T}$ ，即 $A = \\binom{\\pmb{\\alpha}_1^T}{\\pmb{\\alpha}_2^T}$ ，且 $r(\\pmb{\\alpha}_1,\\pmb{\\alpha}_2) = 2$\n\n依题知 $A(\\gamma_1, \\gamma_2) = \\begin{pmatrix} \\boldsymbol{\\alpha}_1^T \\\\ \\boldsymbol{\\alpha}_2^T \\end{pmatrix} (\\gamma_1, \\gamma_2) = \\mathbf{0}$ ，那么 $\\begin{pmatrix} \\gamma_1^T \\\\ \\gamma_2^T \\end{pmatrix} (\\boldsymbol{\\alpha}_1, \\boldsymbol{\\alpha}_2) = \\mathbf{0}$\n\n向量组 $\\alpha_{1}, \\alpha_{2}$ 是方程组 $\\left\\{\\begin{aligned}\\boldsymbol{\\gamma}_{1}^{T}\\boldsymbol{x}&=0\\\\ \\boldsymbol{\\gamma}_{2}^{T}\\boldsymbol{x}&=0\\end{aligned}\\right.$ 的两个线性无关解向量——2 分\n\n$\\begin{pmatrix} \\boldsymbol{\\gamma}_{1}^{T} \\\\ \\boldsymbol{\\gamma}_{2}^{T} \\end{pmatrix} = \\begin{pmatrix} 1 & 2 & 0 & 1 \\\\ 2 & 1 & -1 & 3 \\end{pmatrix} \\to \\begin{pmatrix} 1 & 2 & 0 & 1 \\\\ 0 & -3 & -1 & 1 \\end{pmatrix}$ ，取 $\\xi_{1} = \\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\\\ 0 \\end{pmatrix}, \\xi_{2} = \\begin{pmatrix} -5 \\\\ 1 \\\\ 0 \\\\ 3 \\end{pmatrix}$ ——3分\n$$\\boldsymbol {\\alpha} _ {1} = k _ {1} \\boldsymbol {\\xi} _ {1} + k _ {2} \\boldsymbol {\\xi} _ {2}, \\quad \\boldsymbol {\\alpha} _ {2} = l _ {1} \\boldsymbol {\\xi} _ {1} + l _ {2} \\boldsymbol {\\xi} _ {2} \\\\ \\boldsymbol {A} = \\binom{k _ {1} \\boldsymbol {\\xi} _ {1} ^ {T} + k _ {2} \\boldsymbol {\\xi} _ {2} ^ {T}}{l _ {1} \\boldsymbol {\\xi} _ {1} ^ {T} + l _ {2} \\boldsymbol {\\xi} _ {2} ^ {T}}$$\n因为 $A=\\begin{pmatrix}k_{1}&k_{2}\\\\l_{1}&l_{2}\\end{pmatrix}\\begin{pmatrix}\\boldsymbol{\\xi}_{1}^{T}\\\\ \\boldsymbol{\\xi}_{2}^{T}\\end{pmatrix},\\quad r(A)=r(\\boldsymbol{\\xi}_{1},\\boldsymbol{\\xi}_{2})=2$ ，所以 $\\begin{vmatrix}k_{1}&k_{2}\\\\l_{1}&l_{2}\\end{vmatrix}=k_{1}l_{2}-k_{2}l_{1}\\neq0$\n\n综上 $A=\\begin{pmatrix}k_{1}\\xi_{1}^{T}+k_{2}\\xi_{2}^{T}\\\\l_{1}\\xi_{1}^{T}+l_{2}\\xi_{2}^{T}\\end{pmatrix},\\quad k_{1}l_{2}\\neq k_{2}l_{1}$ ——5 分\n\n（2）\n\n方法一：若方程组 $Ax=0$ 和 $Bx=0$ 有非零公共解，那么存在实数 $x_{1}, x_{2}, x_{3}, x_{4}$ 使得 $x_{1}\\gamma_{1} + x_{2}\\gamma_{2} = x_{3}\\eta_{1} + x_{4}\\eta_{2}$ ，其中 $x_{1}^{2} + x_{2}^{2} \\neq 0, x_{3}^{2} + x_{4}^{2} \\neq 0$ ——6 分\n\n即方程组 $\\left(\\gamma_{1},\\gamma_{2},\\eta_{1},\\eta_{2}\\right)\\left( \\begin{array}{c}x_{1}\\\\ x_{2}\\\\ -x_{3}\\\\ -x_{4} \\end{array} \\right) = 0$ 有非零解，则 $\\left|\\gamma_1,\\gamma_2,\\eta_1,\\eta_2\\right| = 0$ ——8分\n$$\\left(\\boldsymbol {\\gamma} _ {1}, \\boldsymbol {\\gamma} _ {2}, \\boldsymbol {\\eta} _ {1}, \\boldsymbol {\\eta} _ {2}\\right) = \\left(\\begin{array}{c c c c}1&2&1&0\\\\2&1&0&2\\\\0&- 1&1&- 1\\\\1&3&2&b + 2\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c}1&0&3&- 2\\\\0&1&0&0\\\\0&0&1&- 1\\\\0&0&0&b + 3\\end{array}\\right)$$\n于是 $b = -3$ ，且 $\\left(x_{1},x_{2}, - x_{3}, - x_{4}\\right)^{T} = \\left(k,0, - k, - k\\right)^{T},k\\neq 0$ ——10分方程组 $\\left\\{ \\begin{array}{l}\\boldsymbol {A}\\boldsymbol {x} = \\boldsymbol {0}\\\\ \\boldsymbol {B}\\boldsymbol {x} = \\boldsymbol {0} \\end{array} \\right.$ 的非零公共解为 $k\\gamma_{1} = k\\left( \\begin{array}{c}1\\\\ 2\\\\ 0\\\\ 1 \\end{array} \\right),k\\neq 0$ ——12分综上 $b = -3$ ，非零公共解为 $\\left( \\begin{array}{c}k\\\\ 2k\\\\ 0\\\\ k \\end{array} \\right),k\\neq 0$\n\n方法二：若方程组 $Ax=0$ 和 $Bx=0$ 有非零公共解，那么存在实数 $x_{1}, x_{2}, x_{3}, x_{4}$ 使得 $x_{1}\\gamma_{1} + x_{2}\\gamma_{2} = x_{3}\\eta_{1} + x_{4}\\eta_{2}$ ，其中 $x_{1}^{2} + x_{2}^{2} \\neq 0, x_{3}^{2} + x_{4}^{2} \\neq 0$ ——6 分\n\n问题转化为 $x_{1}\\gamma_{1} + x_{2}\\gamma_{2}$ 可以由 $\\eta_1,\\eta_2$ 线性表出——7分\n$$\\left(\\boldsymbol {\\eta} _ {1}, \\boldsymbol {\\eta} _ {2}, x _ {1} \\boldsymbol {\\gamma} _ {1} + x _ {2} \\boldsymbol {\\gamma} _ {2}\\right) = \\left(\\begin{array}{c c c}1&0&x _ {1} + 2 x _ {2}\\\\0&2&2 x _ {1} + x _ {2}\\\\1&- 1&- x _ {2}\\\\2&b + 2&x _ {1} + 3 x _ {2}\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c}1&0&x _ {1} + 2 x _ {2}\\\\0&1&x _ {1} + 3 x _ {2}\\\\0&0&x _ {2}\\\\0&0&(b + 3) x _ {1} + (3 b - 7) x _ {2}\\end{array}\\right)$$\n那么 $\\left\\{ \\begin{array}{l} x_{2} = 0 \\\\ (b + 3)x_{1} + (3b - 7)x_{2} = 0 \\end{array} \\right.$ ，而 $x_{1}^{2} + x_{2}^{2} \\neq 0$ ，故 $x_{1} \\neq 0$ ，从而 $b = -3$ ——10分\n\n方程组 $\\left\\{ \\begin{array}{l} Ax = 0 \\\\ Bx = 0 \\end{array} \\right.$ 的非零公共解为 $x_{1}\\gamma_{1} = x_{1}\\left( \\begin{array}{c}1\\\\ 2\\\\ 0\\\\ 1 \\end{array} \\right),x_{1}\\neq 0$ ——12分综上 $b = -3$ ，非零公共解为 $\\left( \\begin{array}{c}k\\\\ 2k\\\\ 0\\\\ k \\end{array} \\right),k\\neq 0$\n\n【注】本题题源：1994年数学一第八题",
+      "module": "线代",
+      "topic": "线性方程组公共解",
+      "level": "难题"
+    },
+    {
+      "n": 22,
+      "type": "解答",
+      "stem": "设 $X_{1}, X_{2}, \\cdots, X_{n}$ 为来自均值为 $\\frac{a}{\\theta}$ 的指数分布总体的简单随机样本，记$$X (n) = \\min \\left\\{X _ {1}, X _ {2}, \\dots , X _ {n} \\right\\} $$其中 $nX(n)$ 是 $\\frac{1}{\\theta}$ 的无偏估计，求常数 $a$ 及 $D(X(n))$ （其中 $\\theta, a > 0$ ）.",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "$$\\begin{array}{r l} {P \\left\\{X (n) \\leq x \\right\\} = P \\left\\{\\min \\left\\{X _ {1}, X _ {2}, \\dots , X _ {n} \\right\\} \\leq x \\right\\} \\quad\\text{（1分）}} \\\\ & {\\quad = 1 - P \\left\\{\\min \\left\\{X _ {1}, X _ {2}, \\dots , X _ {n} \\right\\} > x \\right\\} = 1 - P \\left\\{X _ {1} > x, X _ {2} > x, \\dots , X _ {n} > x \\right\\}} \\\\ & {\\quad = 1 - P \\left\\{X _ {1} > x \\right\\} P \\left\\{X _ {2} > x \\right\\} \\dots P \\left\\{X _ {n} > x \\right\\} = 1 - \\left(P \\left\\{X _ {1} > x \\right\\}\\right) ^ {n}} \\\\ & {\\quad = 1 - \\left(1 - p \\left\\{X _ {1} \\leq x \\right\\}\\right) ^ {n} = 1 - \\left[ 1 - F (x) \\right] ^ {n} \\quad\\text{（2分）}} \\end{array}$$\n又因为 $X_{i}\\sim E\\left(\\frac{\\theta}{a}\\right)$ ，所以 $F(x) = \\left\\{ \\begin{array}{ll}1 - e^{-\\frac{\\theta}{a} x} & x\\geq 0\\\\ 0, & \\text{else} \\end{array} \\right.$ ， $f(x) = \\left\\{ \\begin{array}{ll}\\frac{\\theta}{a} e^{-\\frac{\\theta}{a} x} & x\\geq 0\\\\ 0, & \\text{else} \\end{array} \\right.$\n\n所以 $G(x) = P\\{X(n)\\leq x\\} = 1 - \\left[1 - F(x)\\right]^n$ ——3分\n$$G ^ {\\prime} (x) = - n [ 1 - F (x) ] ^ {n - 1} [ - f (x) ] = n f (x) [ 1 - F (x) ] ^ {n - 1}$$\n所以 $g(x)=\\left\\{\\begin{aligned}&n\\frac{\\theta}{a}e^{-\\frac{\\theta}{a}x}\\left(e^{-\\frac{\\theta}{a}x}\\right)^{n-1},&x>0\\\\ &0,\\quad\\text{else}\\end{aligned}\\right.=\\left\\{\\begin{aligned}&n\\frac{\\theta}{a}e^{-\\frac{n\\theta}{a}x},&x>0\\\\ &0,\\quad\\text{else}\\end{aligned}\\right.$ ——4 分\n\n方法一：\n$$\\begin{array}{r l} E (n X (n)) & = \\int_ {0} ^ {+ \\infty} n g (x) \\cdot x \\mathrm{d} x = \\int_ {0} ^ {+ \\infty} n x \\cdot \\frac {n \\theta}{a} e ^ {- \\frac {n \\theta x}{a}} \\mathrm{d} x \\quad\\text{（5分）} \\\\ & = \\int_ {0} ^ {+ \\infty} (- n x) d \\left(e ^ {- \\frac {n \\theta x}{a}}\\right) = (- n x) e ^ {- \\frac {n \\theta x}{a}} \\Bigg | _ {0} ^ {+ \\infty} + \\int_ {0} ^ {+ \\infty} n e ^ {- \\frac {n \\theta x}{a}} \\mathrm{d} x = \\frac {n}{- \\frac {n \\theta}{a}} e ^ {- \\frac {n \\theta x}{a}} \\Bigg | _ {0} ^ {+ \\infty} = \\frac {a}{\\theta} = \\frac {1}{\\theta}\\quad\\text{（7分）} \\\\ & \\Rightarrow a = 1 \\quad\\text{（8分）} \\end{array}$$\n\n则 $g(x) = \\left\\{ \\begin{array}{ll}n\\theta e^{-\\theta nx}, & x > 0\\\\ 0, & \\mathrm{else} \\end{array} \\right.$\n$$E (X (n)) = \\frac {1}{n \\theta} \\quad\\text{（9分）} \\\\ \\begin{array}{r l} E \\left(X ^ {2} (n)\\right) & = \\int_ {0} ^ {+ \\infty} x ^ {2} g (x) \\mathrm{d} x = \\int_ {0} ^ {+ \\infty} - x ^ {2} \\mathrm{d} \\left(e ^ {- \\theta n x}\\right) \\\\ & = - x ^ {2} e ^ {- \\theta n x} \\Big | _ {0} ^ {+ \\infty} - \\int_ {0} ^ {+ \\infty} e ^ {- \\theta n x} (- 2 x) \\mathrm{d} x = 2 \\int_ {0} ^ {+ \\infty} x e ^ {- \\theta n x} \\mathrm{d} x = \\frac {2}{\\theta^ {2} n ^ {2}} \\end{array} \\quad\\text{（10分）} \\\\ D (X (n)) = E \\left(X ^ {2} (n)\\right) - \\left[ E (X (n)) \\right] ^ {2} = \\frac {2}{\\theta^ {2} n ^ {2}} - \\frac {1}{n ^ {2} \\theta^ {2}} = \\frac {1}{n ^ {2} \\theta^ {2}} \\quad\\text{（12分）}$$\n\n方法二：由于 $g(x) = \\left\\{ \\begin{array}{ll}n\\frac{\\theta}{a} e^{-\\frac{\\theta}{a} x}\\left(e^{-\\frac{\\theta}{a} x}\\right)^{n - 1}, & x > 0\\\\ 0, & \\text{else} \\end{array} \\right.$ $= \\left\\{ \\begin{array}{ll}\\frac{n\\theta}{a} e^{-\\frac{n\\theta}{a} x}, & x > 0\\\\ 0, & \\text{else} \\end{array} \\right.$\n\n根据指数分布定义，有 $X(n)\\sim E\\left(\\frac{n\\theta}{a}\\right)$ ——7分\n\n故\n$$\\begin{array}{r l} & {E \\big (n X (n) \\big) = n E \\big (X (n) \\big) = n \\cdot \\frac {a}{n \\theta} = \\frac {a}{\\theta} = \\frac {1}{\\theta} \\quad\\text{（9分）}} \\\\ & {\\qquad \\Rightarrow a = 1 \\quad\\text{（10分）}} \\end{array}$$\n所以 $X(n)\\sim E(n\\theta)$ ——11分\n\n则 $D\\left[X(n)\\right] = \\frac{1}{n^2\\theta^2}$ ——12分",
+      "module": "概率",
+      "topic": "次序统计量与无偏估计",
+      "level": "中档"
+    }
+  ],
+  "missingSol": []
 }
