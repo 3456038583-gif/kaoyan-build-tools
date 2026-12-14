@@ -1,0 +1,275 @@
+{
+  "id": "zyx3s1-2",
+  "questions": [
+    {
+      "n": 1,
+      "module": "高数",
+      "topic": "泰勒公式",
+      "level": "常规",
+      "stem": "已知函数 $f(x) = \\frac{\\ln(1 - x)}{1 + x}$ 在 $x = 0$ 处的3次泰勒多项式为 $ax + bx^2 + cx^3$ ，则",
+      "options": [
+        "$a = -1, b = \\frac{1}{2}, c = -\\frac{7}{6}.$",
+        "$a = -1, b = -\\frac{1}{2}, c = \\frac{7}{6}.$",
+        "$a = -1, b = \\frac{1}{2}, c = -\\frac{5}{6}.$",
+        "$a = -1, b = -\\frac{1}{2}, c = \\frac{5}{6}.$"
+      ],
+      "answer": "C",
+      "analysis": "【考点】本题考查泰勒公式的应用以及泰勒展开式的乘法运算.\n\n当 $x \\to 0$ 时，\n$$\\frac {1}{1 + x} = 1 - x + x ^ {2} + o \\left(x ^ {2}\\right), \\ln (1 - x) = - x - \\frac {1}{2} x ^ {2} - \\frac {1}{3} x ^ {3} + o \\left(x ^ {3}\\right).$$\n于是\n$$\\begin{array}{r l} f (x) & = \\frac {1}{1 + x} \\cdot \\ln [ 1 + (- x) ] \\\\ & = [ 1 - x + x ^ {2} + o (x ^ {2}) ] \\cdot \\left[ - x - \\frac {1}{2} x ^ {2} - \\frac {1}{3} x ^ {3} + o (x ^ {3}) \\right] \\\\ & = - x + \\left(1 - \\frac {1}{2}\\right) x ^ {2} + \\left(- \\frac {1}{3} + \\frac {1}{2} - 1\\right) x ^ {3} + o (x ^ {3}) \\\\ & = - x + \\frac {1}{2} x ^ {2} - \\frac {5}{6} x ^ {3} + o (x ^ {3}). \\end{array}$$\n与 $f(x)=ax+bx^{2}+cx^{3}+o(x^{3})$ 比较系数，得 $a=-1, b=\\frac{1}{2}, c=-\\frac{5}{6}$ .\n故应选 C."
+    },
+    {
+      "n": 2,
+      "module": "高数",
+      "topic": "定积分的对称性",
+      "level": "常规",
+      "stem": "已知 $a_{n}=\\int_{-1}^{1}\\frac{x^{2n}}{1+e^{x}}dx,n=0,1,2,\\cdots$ ，则 $\\sum_{n=0}^{\\infty}(-1)^{n}a_{n}=$",
+      "options": [
+        "$\\frac{\\pi}{8}.$",
+        "$\\frac{\\pi}{2}.$",
+        "$\\frac{\\pi}{4}.$",
+        "$1-\\frac{\\pi}{4}.$"
+      ],
+      "answer": "C",
+      "analysis": "【考点】本题考查定积分的对称性以及幂级数的求和.\n\n令 $x = -t$ ，得\n$$a _ {n} = \\int_ {1} ^ {- 1} \\frac {(- t) ^ {2 n}}{1 + \\mathrm{e} ^ {- t}} \\mathrm{d} (- t) = \\int_ {- 1} ^ {1} \\frac {t ^ {2 n}}{1 + \\mathrm{e} ^ {- t}} \\mathrm{d} t = \\int_ {- 1} ^ {1} \\frac {x ^ {2 n}}{1 + \\mathrm{e} ^ {- x}} \\mathrm{d} x,$$\n所以\n$$\\begin{array}{r l} a _ {n} & = \\frac {1}{2} \\int_ {- 1} ^ {1} \\left(\\frac {x ^ {2 n}}{1 + \\mathrm{e} ^ {x}} + \\frac {x ^ {2 n}}{1 + \\mathrm{e} ^ {- x}}\\right) \\mathrm{d} x = \\frac {1}{2} \\int_ {- 1} ^ {1} x ^ {2 n} \\left(\\frac {1}{1 + \\mathrm{e} ^ {x}} + \\frac {1}{1 + \\mathrm{e} ^ {- x}}\\right) \\mathrm{d} x \\\\ & = \\frac {1}{2} \\int_ {- 1} ^ {1} x ^ {2 n} \\mathrm{d} x = \\frac {1}{2} \\cdot \\left. \\frac {x ^ {2 n + 1}}{2 n + 1} \\right| _ {- 1} ^ {1} = \\frac {1}{2 n + 1}. \\end{array}$$\n于是，所求级数 $\\sum_{n=0}^{\\infty} (-1)^{n} a_{n} = \\sum_{n=0}^{\\infty} (-1)^{n} \\cdot \\frac{1}{2n+1}$ .\n\n设 $S(x) = \\sum_{n=0}^{\\infty} (-1)^{n} \\cdot \\frac{x^{2n+1}}{2n+1}, S(0) = 0.$\n\n该幂级数的收敛半径为1，且在 $x = \\pm 1$ 处均为收敛的交错级数，故其收敛域为[-1,1].因为\n$$S ^ {\\prime} (x) = \\sum_ {n = 0} ^ {\\infty} (- 1) ^ {n} x ^ {2 n} = \\frac {1}{1 + x ^ {2}}, - 1 <   x <   1,$$\n所以\n$$S (x) = \\int_ {0} ^ {x} \\frac {1}{1 + t ^ {2}} \\mathrm{d} t + S (0) = \\arctan x, - 1 <   x <   1.$$\n又因为 $S(x)$ 在 $x = \\pm 1$ 处连续，所以\n$$S (x) = \\arctan x, x \\in [ - 1, 1 ].$$\n因此， $\\sum_{n = 0}^{\\infty}(-1)^{n}a_{n} = S(1) = \\arctan 1 = \\frac{\\pi}{4}.$\n\n故应选C."
+    },
+    {
+      "n": 3,
+      "module": "高数",
+      "topic": "二重积分的定义",
+      "level": "中档",
+      "stem": "极限 $\\lim_{n\\to \\infty}\\frac{1}{n^3}\\sum_{i = 1}^{n}\\sum_{j = 1}^{n + 1 - i}\\frac{(i + j)(n + i)}{2n + i + j} =$",
+      "options": [
+        "$\\frac{1}{12}$",
+        "$\\frac{1}{6}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{2}$ ."
+      ],
+      "answer": "B",
+      "analysis": "【考点】本题考查二重积分的定义,轮换对称性以及二重积分的计算.\n\n将和式整理为\n$$\\lim _ {n \\rightarrow \\infty} \\frac {1}{n ^ {3}} \\sum_ {i = 1} ^ {n} \\sum_ {j = 1} ^ {n + 1 - i} \\frac {(i + j) (n + i)}{2 n + i + j} = \\lim _ {n \\rightarrow \\infty} \\sum_ {i = 1} ^ {n} \\sum_ {j = 1} ^ {n + 1 - i} \\frac {\\left(\\frac {i}{n} + \\frac {j}{n}\\right)\\left(1 + \\frac {i}{n}\\right)}{2 + \\frac {i}{n} + \\frac {j}{n}} \\frac {1}{n ^ {2}}.$$\n取样点为 $\\left(\\frac{i}{n},\\frac{j}{n}\\right)$ ，小矩形的面积为 $\\frac{1}{n^2}$\n\n记 $\\frac{i}{n} = x, \\frac{j}{n} = y$ ，根据求和范围 $1 \\leqslant i \\leqslant n, 1 \\leqslant j \\leqslant n + 1 - i$ ，可知\n$$\\frac {1}{n} \\leqslant \\frac {i}{n} \\leqslant 1, \\frac {1}{n} \\leqslant \\frac {j}{n} \\leqslant \\frac {n + 1}{n} - \\frac {i}{n},$$\n于是积分区域中 $0 \\leqslant x \\leqslant 1, 0 \\leqslant y \\leqslant 1 - x$ ，即\n$$D = \\{(x, y) \\mid x \\geqslant 0, y \\geqslant 0, x + y \\leqslant 1 \\}.$$\n因此，\n$$\\text { 原式 } = \\iint_ {D} {\\frac {(x + y) (1 + x)}{2 + x + y}} \\mathrm{d} x \\mathrm{d} y.$$\n由于区域 D 关于直线 y = x 对称, 交换 x, y, 得\n$$\\iint_ {D} \\frac {(x + y) (1 + x)}{2 + x + y} \\mathrm{d} x \\mathrm{d} y = \\iint_ {D} \\frac {(x + y) (1 + y)}{2 + x + y} \\mathrm{d} x \\mathrm{d} y.$$\n将上式两项相加取平均,得\n$$\\begin{array}{r l} \\iint_ {D} \\frac {(x + y) (1 + x)}{2 + x + y} \\mathrm{d} x \\mathrm{d} y & = \\frac {1}{2} \\iint_ {D} \\frac {(x + y) [ (1 + x) + (1 + y) ]}{2 + x + y} \\mathrm{d} x \\mathrm{d} y \\\\ & = \\frac {1}{2} \\iint_ {D} (x + y) \\mathrm{d} x \\mathrm{d} y \\\\ & = \\frac {1}{2} \\int_ {0} ^ {1} \\mathrm{d} x \\int_ {0} ^ {1 - x} (x + y) \\mathrm{d} y \\\\ & = \\frac {1}{2} \\int_ {0} ^ {1} \\left[ x (1 - x) + \\frac {(1 - x) ^ {2}}{2} \\right] \\mathrm{d} x \\\\ & = \\frac {1}{4} \\int_ {0} ^ {1} (1 - x ^ {2}) \\mathrm{d} x = \\frac {1}{6}. \\end{array}$$\n故应选 B."
+    },
+    {
+      "n": 4,
+      "module": "高数",
+      "topic": "二阶常系数齐次线性微分方",
+      "level": "常规",
+      "stem": "若微分方程 $y'' + py' + qy = 0$ 的任意解 $y = y(x)$ 均使反常积分 $\\int_{0}^{+\\infty} y(x) \\, dx$ 收敛，则 p, q 的取值范围是",
+      "options": [
+        "$p > 0, q \\geqslant 0.$",
+        "$p \\geqslant 0, q > 0.$",
+        "p < 0, q > 0.",
+        "p > 0, q > 0."
+      ],
+      "answer": "D",
+      "analysis": "【考点】本题考查二阶常系数齐次线性微分方程的通解与反常积分的收敛性.\n\n微分方程的特征方程为\n$$\\lambda^ {2} + p \\lambda + q = 0,$$\n其判别式为 $\\Delta = p^{2} - 4q.$\n\n(1) 当 $\\Delta \\geqslant 0$ 时, 特征方程有两个实根 $\\lambda_{1}, \\lambda_{2}$ .\n\n若两根不同，则通解为 $y = C_{1} e^{\\lambda_{1} x} + C_{2} e^{\\lambda_{2} x}$ . 任意解对应的反常积分均收敛，当且仅当 $\\lambda_{1} < 0$ ， $\\lambda_{2} < 0$ .\n\n若两根相同，记为 $\\lambda$ ，则通解为 $y = (C_1 + C_2x)e^{\\lambda x}$ ，任意解对应的反常积分均收敛，当且仅当 $\\lambda < 0$ 因此，由韦达定理，知\n$$\\lambda_ {1} + \\lambda_ {2} = - p, \\lambda_ {1} \\lambda_ {2} = q,$$\n于是 p > 0, q > 0.\n\n(2) 当 $\\Delta < 0$ 时, 特征方程有一对共轭复根\n$$\\lambda_ {1, 2} = - \\frac {p}{2} \\pm \\mathrm{i} \\frac {\\sqrt {4 q - p ^ {2}}}{2}, \\omega = \\frac {\\sqrt {4 q - p ^ {2}}}{2} > 0,$$\n相应通解为\n$$y = \\mathrm{e} ^ {- \\frac {p}{2} x} \\left(C _ {1} \\cos \\omega x + C _ {2} \\sin \\omega x\\right).$$\n当 $p > 0$ 时，由于\n$$\\left| y (x) \\right| \\leqslant \\left(\\left| C _ {1} \\right| + \\left| C _ {2} \\right|\\right) \\mathrm{e} ^ {- \\frac {p}{2} x},$$\n且 $\\int_0^{+\\infty}\\mathrm{e}^{-\\frac{p}{2} x}\\mathrm{d}x$ 收敛，根据比较审敛法，知任意解对应的反常积分收敛.\n\n当 $p \\leqslant 0$ 时，取 $y = \\mathrm{e}^{-\\frac{p}{2} x}\\cos \\omega x$ ，其对应的反常积分不收敛.\n\n因此必须有 p > 0.\n\n又由 $\\Delta < 0$ ，知 $q > \\frac{p^{2}}{4} \\geqslant 0$ ，可知此时也有 q > 0。\n\n综上，所求范围为 $p > 0$ 且 $q > 0$ ，故应选D."
+    },
+    {
+      "n": 5,
+      "module": "线代",
+      "topic": "矩阵特征值",
+      "level": "中档",
+      "stem": "设 A 为三阶实矩阵，满足 $A^{2}-4A+4E=O, A \\neq 2E$ ，其中 E 为三阶单位矩阵， $A^{*}$ 为 A 的伴随矩阵，则 $r(A^{*}-4E)=$",
+      "options": [
+        "0.",
+        "1.",
+        "2.",
+        "3."
+      ],
+      "answer": "B",
+      "analysis": "【考点】本题考查矩阵特征值的性质,伴随矩阵的性质以及矩阵的秩.\n\n设 $\\lambda$ 为 A 的特征值，由 $A^{2}-4A+4E=O$ ，可知\n$$\\lambda^ {2} - 4 \\lambda + 4 = (\\lambda - 2) ^ {2} = 0.$$\n因此，A 的三个特征值均为 2，从而 $\\left|A\\right|=2^{3}=8\\neq0$ ，故 A 可逆。由伴随矩阵的性质，\n$$\\boldsymbol {A} \\left(\\boldsymbol {A} ^ {*} - 4 \\boldsymbol {E}\\right) = \\boldsymbol {A} \\boldsymbol {A} ^ {*} - 4 \\boldsymbol {A} = | \\boldsymbol {A} | \\boldsymbol {E} - 4 \\boldsymbol {A} = 8 \\boldsymbol {E} - 4 \\boldsymbol {A} = 4 (2 \\boldsymbol {E} - \\boldsymbol {A}).$$\n由于左乘可逆矩阵不改变矩阵的秩，非零数乘也不改变矩阵的秩，所以\n$$r (\\mathbf {A} ^ {*} - 4 \\mathbf {E}) = r (2 \\mathbf {E} - \\mathbf {A}).$$\n因为\n$$(2 \\mathbf {E} - \\mathbf {A}) ^ {2} = \\mathbf {A} ^ {2} - 4 \\mathbf {A} + 4 \\mathbf {E} = \\mathbf {O}$$\n所以由矩阵乘积为零时的秩不等式,得\n$$r (2 \\mathbf {E} - \\mathbf {A}) + r (2 \\mathbf {E} - \\mathbf {A}) \\leqslant 3,$$\n解得 $r(2E-A) \\leqslant 1$ .\n\n又因为 $A \\neq 2E$ ，所以 $r(2E - A) \\geqslant 1$ ，于是 $r(2E - A) = 1$ 。\n\n因此， $r(\\mathbf{A}^{*} - 4\\mathbf{E}) = 1$ ，应选B."
+    },
+    {
+      "n": 6,
+      "module": "线代",
+      "topic": "初等变换",
+      "level": "中档",
+      "stem": "设 A 为三阶可逆矩阵, 其伴随矩阵为 $\\boldsymbol{A}^{*} = (\\boldsymbol{\\alpha}_{1}, \\boldsymbol{\\alpha}_{2}, \\boldsymbol{\\alpha}_{3})$ . 先将 A 的第 2 行乘以 2, 再将第 1 行的 -1 倍加到第 2 行, 得到矩阵 B, 则 B 的伴随矩阵为",
+      "options": [
+        "$(2\\alpha_{1},2\\alpha_{1}+\\alpha_{2},2\\alpha_{3})$ .",
+        "$(2\\alpha_{1}+\\alpha_{2},\\alpha_{2},2\\alpha_{3})$ .",
+        "$(2\\alpha_{1}-\\alpha_{2},\\alpha_{2},2\\alpha_{3})$ .",
+        "$(\\alpha_{1},2\\alpha_{2}-\\alpha_{1},\\alpha_{3})$ ."
+      ],
+      "answer": "B",
+      "analysis": "【考点】本题考查初等变换与矩阵乘法以及伴随矩阵的性质.\n\n先将 A 的第 2 行乘以 2，相当于对 A 左乘 $E_{2}(2)$ ；再将第 1 行的 -1 倍加到第 2 行，相当于对所得矩阵左乘 $E_{21}(-1)$ ，于是\n$$\\boldsymbol {B} = \\boldsymbol {E} _ {2 1} (- 1) \\boldsymbol {E} _ {2} (2) \\boldsymbol {A}.$$\n因为\n$$\\left| \\boldsymbol {E} _ {2} (2) \\right| = 2, \\left| \\boldsymbol {E} _ {2 1} (- 1) \\right| = 1, \\left[ \\boldsymbol {E} _ {2} (2) \\right] ^ {- 1} = \\boldsymbol {E} _ {2} \\left(\\frac {1}{2}\\right), \\left[ \\boldsymbol {E} _ {2 1} (- 1) \\right] ^ {- 1} = \\boldsymbol {E} _ {2 1} (1),$$\n所以\n$$\\begin{array}{r l} \\boldsymbol {B} ^ {*} & = | \\boldsymbol {B} | \\boldsymbol {B} ^ {- 1} = 2 | \\boldsymbol {A} | \\boldsymbol {A} ^ {- 1} [ \\boldsymbol {E} _ {2} (2) ] ^ {- 1} [ \\boldsymbol {E} _ {2 1} (- 1) ] ^ {- 1} \\\\ & = 2 \\boldsymbol {A} ^ {*} \\boldsymbol {E} _ {2} \\left(\\frac {1}{2}\\right) \\boldsymbol {E} _ {2 1} (1). \\end{array}$$\n右乘 $E_{2}\\left(\\frac{1}{2}\\right)$ 相当于将第2列乘以 $\\frac{1}{2}$ ; 右乘 $E_{21}(1)$ 相当于将此时的第2列加到第1列. 对 $2A^{*}$ 依次施以相应列变换, 得\n$$\\begin{array}{r l} (2 \\boldsymbol {\\alpha} _ {1}, 2 \\boldsymbol {\\alpha} _ {2}, 2 \\boldsymbol {\\alpha} _ {3}) & \\xrightarrow {\\frac {1}{2} c _ {2}} (2 \\boldsymbol {\\alpha} _ {1}, \\boldsymbol {\\alpha} _ {2}, 2 \\boldsymbol {\\alpha} _ {3}) \\\\ & \\xrightarrow {c _ {1} + c _ {2} \\cdot 1} (2 \\boldsymbol {\\alpha} _ {1} + \\boldsymbol {\\alpha} _ {2}, \\boldsymbol {\\alpha} _ {2}, 2 \\boldsymbol {\\alpha} _ {3}) \\end{array}$$\n因此， $B^{*}=(2\\alpha_{1}+\\alpha_{2},\\alpha_{2},2\\alpha_{3})$\n\n应选 B."
+    },
+    {
+      "n": 7,
+      "module": "线代",
+      "topic": "惯性定律、可逆线性变换",
+      "level": "中档",
+      "stem": "设二次型 $f(x_{1}, x_{2}, x_{3}) = a(x_{1}^{2} + x_{2}^{2}) + 2x_{1}x_{2} + (a - 2)x_{3}^{2}$ . 若存在可逆线性变换, 将 $f(x_{1}, x_{2}, x_{3})$ 化为 $-f(y_{1}, y_{2}, y_{3})$ , 则 a =",
+      "options": [
+        "-1.",
+        "0.",
+        "1.",
+        "2."
+      ],
+      "answer": "C",
+      "analysis": "【考点】本题考查惯性定律、可逆线性变换以及正负惯性指数求解.\n\n设 f 的正、负惯性指数分别为 p, q，则 -f 的正、负惯性指数分别为 q, p. 由题意及惯性定律，知 p = q.\n\n又因为 f 是非零三元二次型，且 $p + q \\leqslant 3$ ，所以只能有 p = q = 1。\n\n因此， $f$ 的标准形中应当恰有一个正系数、一个负系数和一个零系数.\n\n记二次型对应矩阵为 $A = \\begin{pmatrix} a & 1 & 0 \\\\ 1 & a & 0 \\\\ 0 & 0 & a - 2 \\end{pmatrix}$ .\n\n由特征方程\n$$\\begin{array}{r l} \\left| \\lambda \\boldsymbol {E} - \\boldsymbol {A} \\right| & = \\left| \\begin{array}{c c c} \\lambda - a & - 1 & 0 \\\\ - 1 & \\lambda - a & 0 \\\\ 0 & 0 & \\lambda - a + 2 \\end{array} \\right| = (\\lambda - a + 2) [ (\\lambda - a) ^ {2} - 1 ] \\\\ & = (\\lambda - a + 2) (\\lambda - a - 1) (\\lambda - a + 1) = 0, \\end{array}$$\n得三个特征值为 $\\lambda_1 = a + 1, \\lambda_2 = a - 1, \\lambda_3 = a - 2$ .\n\n要使其中恰有一个特征值为零,必须有 a = -1, a = 1, 或 a = 2.\n\n分别考察其惯性指数：\n\n当 $a = -1$ 时， $p = 0, q = 2$ ；当 $a = 1$ 时， $p = 1, q = 1$ ；当 $a = 2$ 时， $p = 2, q = 0$ . 因此，仅有 $a = 1$ 时满足 $p = q$ ，故应选C."
+    },
+    {
+      "n": 8,
+      "module": "概率",
+      "topic": "泊松分布的可加性、概率计",
+      "level": "常规",
+      "stem": "已知随机变量 $X_{1}$ 与 $X_{2}$ 相互独立且分别服从参数为 $\\lambda_{1}, \\lambda_{2}$ 的泊松分布，且 $P\\{X_{1} + X_{2} > 0\\} = 1 - \\mathrm{e}^{-1}$ ，则 $E[(X_{1} + X_{2})^{2}] =$",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "B",
+      "analysis": "【考点】本题考查泊松分布的可加性、概率计算以及数字特征.\n\n由于 $X_{1}$ 与 $X_{2}$ 相互独立，根据泊松分布的可加性，知 $X_{1} + X_{2} \\sim P(\\lambda_{1} + \\lambda_{2})$ . 于是， $X_{1} + X_{2}$ 的分布律为\n$$P \\{X _ {1} + X _ {2} = k \\} = \\frac {(\\lambda_ {1} + \\lambda_ {2}) ^ {k}}{k !} \\mathrm{e} ^ {- (\\lambda_ {1} + \\lambda_ {2})}, k = 0, 1, 2, \\dots .$$\n又因为 $X_{1} + X_{2}$ 只能取非负整数,由题设可得\n$$P \\left\\{X _ {1} + X _ {2} > 0 \\right\\} = 1 - P \\left\\{X _ {1} + X _ {2} = 0 \\right\\} = 1 - \\mathrm{e} ^ {- \\left(\\lambda_ {1} + \\lambda_ {2}\\right)} = 1 - \\mathrm{e} ^ {- 1},$$\n所以 $\\lambda_{1}+\\lambda_{2}=1$ , 即 $X_{1}+X_{2}\\sim P(1)$ .\n\n从而 $E(X_{1} + X_{2}) = 1, D(X_{1} + X_{2}) = 1$ ，于是\n$$E [ (X _ {1} + X _ {2}) ^ {2} ] = D (X _ {1} + X _ {2}) + [ E (X _ {1} + X _ {2}) ] ^ {2} = 2.$$\n故应选B."
+    },
+    {
+      "n": 9,
+      "module": "概率",
+      "topic": "随机变量的方差、协方差",
+      "level": "中档",
+      "stem": "设随机变量 X, Y 不相关, 且方差均存在并大于零. 已知 X 与 $X + Y$ 的相关系数为 $\\frac{1}{\\sqrt{3}}$ , 则 $X + Y$ 与 X - Y 的相关系数为",
+      "options": [
+        "$-\\frac{2}{3}$ .",
+        "$-\\frac{1}{3}$ .",
+        "$\\frac{1}{3}$ .",
+        "$\\frac{2}{3}$ ."
+      ],
+      "answer": "B",
+      "analysis": "【考点】本题考查随机变量的方差、协方差以及相关系数的计算.\n\n由 X, Y 不相关, 知 $\\mathrm{Cov}(X, Y) = 0$ .\n\n又因为 $X$ 与 $X + Y$ 的相关系数为 $\\frac{1}{\\sqrt{3}}$ ，得\n$$\\begin{array}{r l} \\frac {1}{\\sqrt {3}} & = \\frac {\\operatorname{Cov} (X , X + Y)}{\\sqrt {D (X) D (X + Y)}} \\\\ & = \\frac {D (X) + \\operatorname{Cov} (X , Y)}{\\sqrt {D (X) [ D (X) + D (Y) + 2 \\operatorname{Cov} (X , Y) ]}} \\\\ & = \\frac {D (X)}{\\sqrt {D (X) [ D (X) + D (Y) ]}} \\\\ & = \\sqrt {\\frac {D (X)}{D (X) + D (Y)}}. \\end{array}$$\n上式两边平方，得 $\\frac{D(X)}{D(X)+D(Y)}=\\frac{1}{3}$ ，于是 $D(Y)=2D(X)$ .\n\n因此， $X + Y$ 与 $X - Y$ 的相关系数为\n$$\\begin{array}{l} \\rho = \\frac {\\operatorname{Cov} (X + Y , X - Y)}{\\sqrt {D (X + Y) D (X - Y)}} \\\\ = \\frac {D (X) - D (Y)}{\\sqrt {[ D (X) + D (Y) ] [ D (X) + D (Y) ]}} \\\\ = \\frac {D (X) - D (Y)}{D (X) + D (Y)} \\\\ = \\frac {D (X) - 2 D (X)}{D (X) + 2 D (X)} = - \\frac {1}{3}. \\end{array}$$\n故应选 B."
+    },
+    {
+      "n": 10,
+      "module": "概率",
+      "topic": "正态总体的抽样分布",
+      "level": "中档",
+      "stem": "设 $X_{1}, X_{2}, X_{3}, X_{4}$ 为来自正态总体 $N(0, \\sigma^{2})$ 的简单随机样本，其中 $\\sigma^{2} > 0, \\overline{X}, S^{2}$ 分别为样本均值与样本方差。记 $T = aS^{2} + 4(1 - a)\\overline{X}^{2}$ 。当 $D(T)$ 取得最小值时，a =",
+      "options": [
+        "$\\frac{1}{4}$ .",
+        "$\\frac{1}{2}$ .",
+        "$\\frac{3}{4}$ .",
+        "1."
+      ],
+      "answer": "C",
+      "analysis": "【考点】本题考查正态总体的抽样分布以及随机变量的方差.\n\n由正态总体的抽样分布可知，\n$$\\frac {3 S ^ {2}}{\\sigma^ {2}} \\sim \\chi^ {2} (3), \\overline {{X}} \\sim N \\left(0, \\frac {\\sigma^ {2}}{4}\\right).$$\n从而\n$$\\frac {4 \\overline {{{X}}} ^ {2}}{\\sigma^ {2}} = \\left(\\frac {2 \\overline {{{X}}}}{\\sigma}\\right) ^ {2} \\sim \\chi^ {2} (1).$$\n由于自由度为 k 的卡方分布的方差为 2k，故\n$$D \\left(S ^ {2}\\right) = \\frac {\\sigma^ {4}}{9} D \\left(\\frac {3 S ^ {2}}{\\sigma^ {2}}\\right) = \\frac {\\sigma^ {4}}{9} \\cdot 6 = \\frac {2 \\sigma^ {4}}{3},$$\n\n$$D (\\overline {{{X}}} ^ {2}) = \\frac {\\sigma^ {4}}{1 6} D \\left(\\frac {4 \\overline {{{X}}} ^ {2}}{\\sigma^ {2}}\\right) = \\frac {\\sigma^ {4}}{1 6} \\cdot 2 = \\frac {\\sigma^ {4}}{8}.$$\n又因为 $\\overline{X}$ 与 $S^2$ 相互独立，所以 $\\overline{X}^2$ 与 $S^2$ 也相互独立.因此，\n$$\\begin{array}{r l} D (T) & = D \\big [ a S ^ {2} + 4 (1 - a) \\overline {{{X}}} ^ {2} \\big ] \\\\ & = a ^ {2} D (S ^ {2}) + 1 6 (1 - a) ^ {2} D (\\overline {{{X}}} ^ {2}) \\\\ & = a ^ {2} \\cdot \\frac {2 \\sigma^ {4}}{3} + 1 6 (1 - a) ^ {2} \\cdot \\frac {\\sigma^ {4}}{8} \\\\ & = \\Big [ \\frac {2}{3} a ^ {2} + 2 (1 - a) ^ {2} \\Big ] \\sigma^ {4} \\\\ & = \\Big [ \\frac {8}{3} \\Big (a - \\frac {3}{4} \\Big) ^ {2} + \\frac {1}{2} \\Big ] \\sigma^ {4}. \\end{array}$$\n因此，当且仅当 $a = \\frac{3}{4}$ 时， $D(T)$ 取得最小值 $\\frac{\\sigma^4}{2}$ ，应选C."
+    },
+    {
+      "n": 11,
+      "module": "高数",
+      "topic": "隐函数的导数计算",
+      "level": "常规",
+      "stem": "设函数 $y = y(x)$ 由 $x\\mathrm{e}^y + \\sin xy + y - \\ln 2 = 0$ 确定，则 $y''(0) =$ \\underline{\\qquad\\quad}.",
+      "options": null,
+      "answer": "$6(2 + \\ln 2)$",
+      "analysis": "【考点】本题考查隐函数的导数计算.\n\n对 $xe^{y} + \\sin xy + y - \\ln 2 = 0$ 两边同时关于 x 求导，得\n$$\\mathrm{e} ^ {y} + x \\mathrm{e} ^ {y} \\cdot y ^ {\\prime} + \\cos x y \\cdot (y + x \\cdot y ^ {\\prime}) + y ^ {\\prime} = 0.\\tag{①}$$\n再对 ① 式两边同时关于 $x$ 求导, 得\n$$\\mathrm{e} ^ {y} \\cdot y ^ {\\prime} + \\mathrm{e} ^ {y} \\cdot y ^ {\\prime} + x \\cdot \\left(\\mathrm{e} ^ {y} \\cdot y ^ {\\prime}\\right) ^ {\\prime} - \\sin x y \\cdot \\left(y + x y ^ {\\prime}\\right) ^ {2} + \\cos x y \\left(y ^ {\\prime} + y ^ {\\prime} + x y ^ {\\prime \\prime}\\right) + y ^ {\\prime \\prime} = 0.\\tag{②}$$\n当 x=0 时, 代入原方程中, 解得 $y=\\ln2$ .\n\n当 $x = 0, y = \\ln 2$ 时，代入①式中，解得 $y' = -2 - \\ln 2$ .\n\n当 $x = 0, y = \\ln 2, y' = -2 - \\ln 2$ 时，代入②式中，得\n$$- 2 (2 + \\ln 2) - 2 (2 + \\ln 2) - 2 (2 + \\ln 2) + y ^ {\\prime \\prime} = 0.$$\n解得 $y''(0)=6(2+\\ln2)$ ."
+    },
+    {
+      "n": 12,
+      "module": "高数",
+      "topic": "定积分",
+      "level": "常规",
+      "stem": "设 $f(x)$ 为连续函数, 且满足 $f(x)f\\left(\\frac{1}{x}\\right)=1$ , 则 $\\int_{\\frac{1}{2}}^{2}\\frac{\\ln^2 x}{x[1+f^2(x)]}dx=$ .",
+      "options": null,
+      "answer": "$\\frac{1}{3}\\ln^3 2$",
+      "analysis": "【考点】本题考查定积分的计算.\n\n令 $x = \\frac{1}{t}$ ，则\n$$\\begin{array}{r l} \\int_ {\\frac {1}{2}} ^ {2} \\frac {\\ln^ {2} x}{x [ 1 + f ^ {2} (x) ]} \\mathrm{d} x & = \\int_ {2} ^ {\\frac {1}{2}} \\frac {\\ln^ {2} \\left(\\frac {1}{t}\\right)}{\\frac {1}{t} \\left[ 1 + f ^ {2} \\left(\\frac {1}{t}\\right) \\right]} \\left(- \\frac {1}{t ^ {2}}\\right) \\mathrm{d} t \\\\ & = \\int_ {\\frac {1}{2}} ^ {2} \\frac {\\ln^ {2} t}{t \\left[ 1 + f ^ {2} \\left(\\frac {1}{t}\\right) \\right]} \\mathrm{d} t \\\\ & = \\int_ {\\frac {1}{2}} ^ {2} \\frac {f ^ {2} (t) \\ln^ {2} t}{t [ 1 + f ^ {2} (t) ]} \\mathrm{d} t. \\end{array}$$\n将换元前后的两个表达式相加,再除以2,得\n$$\\begin{array}{r l} \\int_ {\\frac {1}{2}} ^ {2} \\frac {\\ln^ {2} x}{x [ 1 + f ^ {2} (x) ]} \\mathrm{d} x & = \\frac {1}{2} \\int_ {\\frac {1}{2}} ^ {2} \\frac {\\ln^ {2} x}{x} \\left[ \\frac {1}{1 + f ^ {2} (x)} + \\frac {f ^ {2} (x)}{1 + f ^ {2} (x)} \\right] \\mathrm{d} x \\\\ & = \\frac {1}{2} \\int_ {\\frac {1}{2}} ^ {2} \\frac {\\ln^ {2} x}{x} \\mathrm{d} x \\\\ & = \\left. \\frac {1}{6} \\ln^ {3} x \\right| _ {\\frac {1}{2}} ^ {2} = \\frac {1}{3} \\ln^ {3} 2. \\end{array}$$"
+    },
+    {
+      "n": 13,
+      "module": "高数",
+      "topic": "二元函数无条件极值的求解",
+      "level": "中档",
+      "stem": "设二元函数 $f(x, y) = (x^2 + y^2 - 4)e^{x + y}$ ，则 $f(x, y)$ 的极值点为 \\underline{\\qquad\\quad}.",
+      "options": null,
+      "answer": "(1,1)",
+      "analysis": "【考点】本题考查二元函数无条件极值的求解与判别.\n\n求一阶偏导数,并令\n$$\\left\\{ \\begin{array}{l} \\frac {\\partial f}{\\partial x} = \\mathrm{e} ^ {x + y} (x ^ {2} + y ^ {2} + 2 x - 4) = 0, \\\\ \\frac {\\partial f}{\\partial y} = \\mathrm{e} ^ {x + y} (x ^ {2} + y ^ {2} + 2 y - 4) = 0. \\end{array} \\right.$$\n解得驻点为 $(1,1)$ 和 $(-2,-2)$ .\n\n计算二阶偏导数,并令\n$$\\begin{array}{l} {A = \\frac {\\partial^ {2} f}{\\partial x ^ {2}} = \\mathrm{e} ^ {x + y} (x ^ {2} + y ^ {2} + 4 x - 2),} \\\\ {B = \\frac {\\partial^ {2} f}{\\partial x \\partial y} = \\mathrm{e} ^ {x + y} (x ^ {2} + y ^ {2} + 2 x + 2 y - 4),} \\\\ {C = \\frac {\\partial^ {2} f}{\\partial y ^ {2}} = \\mathrm{e} ^ {x + y} (x ^ {2} + y ^ {2} + 4 y - 2).} \\end{array}$$\n在点(1,1)处, $A=\\left.\\frac{\\partial^{2}f}{\\partial x^{2}}\\right|_{(1,1)}=4e^{2},B=\\left.\\frac{\\partial^{2}f}{\\partial x\\partial y}\\right|_{(1,1)}=2e^{2},C=\\left.\\frac{\\partial^{2}f}{\\partial y^{2}}\\right|_{(1,1)}=4e^{2}.$ 由于\n$$B ^ {2} - A C = - 1 2 \\mathrm{e} ^ {4} <   0, A > 0,$$\n故 $(1,1)$ 为极小值点.\n\n在点 $(-2,-2)$ 处， $A=C=-2e^{-4},B=-4e^{-4}$ .由于 $B^{2}-AC=12e^{-8}>0$ ，故 $(-2,-2)$ 不是极值点.\n\n因此，函数唯一的极值点为(1,1)."
+    },
+    {
+      "n": 14,
+      "module": "高数",
+      "topic": "第一类曲线积分的物理意义",
+      "level": "中档",
+      "stem": "已知曲线 C 的线密度为 $\\rho(x,y,z)=(x^{2}+y^{2})^{2}$ ，且曲线方程为 $\\left\\{\\begin{aligned} x^{2}+y^{2}+z^{2}=1, \\\\ x=y, \\end{aligned}\\right.$ 则曲线 C 的质量为 \\underline{\\qquad\\quad}.",
+      "options": null,
+      "answer": "$\\frac{3}{4}\\pi$",
+      "analysis": "【考点】本题考查第一类曲线积分的物理意义及其计算.\n\n由题意可知,曲线 C 的质量为\n$$m = \\int_ {C} \\rho (x, y, z) \\mathrm{d} s = \\int_ {C} (x ^ {2} + y ^ {2}) ^ {2} \\mathrm{d} s.$$\n由 $\\left\\{\\begin{aligned}x^{2}+y^{2}+z^{2}&=1\\\\ x=y\\end{aligned}\\right.$ ，知 $2x^{2}+z^{2}=1,\\left(\\frac{x}{\\frac{1}{\\sqrt{2}}}\\right)^{2}+z^{2}=1.$\n\n所以，曲线的参数方程为\n$$\\left\\{ \\begin{array}{l} x = \\frac {1}{\\sqrt {2}} \\cos t, \\\\ y = \\frac {1}{\\sqrt {2}} \\cos t, (0 \\leqslant t \\leqslant 2 \\pi). \\\\ z = \\sin t, \\end{array} \\right.$$\n因此，\n$$\\begin{array}{r l} m & = \\int_ {C} (x ^ {2} + y ^ {2}) ^ {2} \\mathrm{d} s \\\\ & = \\int_ {0} ^ {2 \\pi} \\left(\\frac {1}{2} \\cos^ {2} t + \\frac {1}{2} \\cos^ {2} t\\right) ^ {2} \\sqrt {\\left(- \\frac {1}{\\sqrt {2}} \\sin t\\right) ^ {2} + \\left(- \\frac {1}{\\sqrt {2}} \\sin t\\right) ^ {2} + (\\cos t) ^ {2}} \\mathrm{d} t \\\\ & = \\int_ {0} ^ {2 \\pi} \\cos^ {4} t \\mathrm{d} t = 4 \\int_ {0} ^ {\\frac {\\pi}{2}} \\cos^ {4} t \\mathrm{d} t = 4 \\cdot \\frac {3}{4} \\cdot \\frac {1}{2} \\cdot \\frac {\\pi}{2} = \\frac {3}{4} \\pi . \\end{array}$$"
+    },
+    {
+      "n": 15,
+      "module": "线代",
+      "topic": "齐次线性方程组存在非零解",
+      "level": "中档",
+      "stem": "设矩阵 $A = \\begin{pmatrix} a & 1 & 0 \\\\ 1 & a & 1 \\\\ 0 & 0 & a - 1 \\end{pmatrix}$ . 若存在非零三维列向量 $\\alpha$ ，满足 $A\\alpha = 0$ ，且方程组 $Ax = \\alpha$ 有解，则\na = \\underline{\\qquad\\quad}.",
+      "options": null,
+      "answer": "1",
+      "analysis": "【考点】本题考查齐次线性方程组存在非零解的条件,以及非齐次线性方程组有解的判定.\n\n由 $A\\alpha = 0$ ，且 $\\alpha \\neq 0$ ，知\n$$\\left| \\mathbf {A} \\right| = (a - 1) (a ^ {2} - 1) = (a - 1) ^ {2} (a + 1) = 0,$$\n故 a = 1 或 a = -1.\n\n(1) 当 a = -1 时, 对系数矩阵施以初等行变换, 得\n$$\\mathbf {A} = \\left(\\begin{array}{c c c}- 1&1&0\\\\1&- 1&1\\\\0&0&- 2\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c}- 1&1&0\\\\0&0&1\\\\0&0&- 2\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c}1&- 1&0\\\\0&0&1\\\\0&0&0\\end{array}\\right).$$\n于是，此时 $\\mathbf{A}\\pmb{\\alpha} = \\mathbf{0}$ 的非零解为 $\\pmb {\\alpha} = t\\left( \\begin{array}{l}1\\\\ 1\\\\ 0 \\end{array} \\right),t\\neq 0.$\n\n对方程组 Ax = $\\alpha$ 的增广矩阵施以初等行变换, 得\n$$\\left(\\begin{array}{c c c c}- 1&1&0&t\\\\1&- 1&1&t\\\\0&0&- 2&0\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c}- 1&1&0&t\\\\0&0&1&2 t\\\\0&0&- 2&0\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c c}1&- 1&0&- t\\\\0&0&1&2 t\\\\0&0&0&4 t\\end{array}\\right).$$\n由于 $t \\neq 0$ ，故 $r(A) = 2, r(A, \\alpha) = 3$ ，方程组无解，与题设矛盾，故舍去 a = -1.\n(2) 当 a = 1 时，对系数矩阵施以初等行变换，得\n$$\\mathbf {A} = \\left(\\begin{array}{c c c}1&1&0\\\\1&1&1\\\\0&0&0\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c c}1&1&0\\\\0&0&1\\\\0&0&0\\end{array}\\right).$$\n于是，此时 $A\\alpha = 0$ 的非零解为 $\\alpha = t \\begin{pmatrix} 1 \\\\ -1 \\\\ 0 \\end{pmatrix}, t \\neq 0.$\n\n对方程组 Ax = $\\alpha$ 的增广矩阵施以初等行变换, 得\n$$\\left( \\begin{array}{c c c c} 1 & 1 & 0 & t \\\\ 1 & 1 & 1 & - t \\\\ 0 & 0 & 0 & 0 \\end{array} \\right) \\to \\left( \\begin{array}{c c c c} 1 & 1 & 0 & t \\\\ 0 & 0 & 1 & - 2 t \\\\ 0 & 0 & 0 & 0 \\end{array} \\right).$$\n此时 $r(\\mathbf{A}) = r(\\mathbf{A}, \\boldsymbol{\\alpha}) = 2$ ，方程组有解，符合题意.\n\n综上，a = 1."
+    },
+    {
+      "n": 16,
+      "module": "概率",
+      "topic": "边缘概率密度",
+      "level": "常规",
+      "stem": "设二维随机变量 $(X, Y)$ 的联合概率密度为 $f(x, y) = \\begin{cases} \\frac{3}{4}(x + y), & 0 < x < 1, x < y < 2 - x, \\\\ 0, & \\text{其他}, \\end{cases}$ 则条件概率 $P\\left\\{Y > 1 \\mid X = \\frac{1}{2}\\right\\} =$ \\underline{\\qquad\\quad}.",
+      "options": null,
+      "answer": "$\\frac{7}{12}$",
+      "analysis": "【考点】本题考查边缘概率密度,条件概率密度以及条件概率的计算.\n\n联合概率密度函数的有效区域如右图所示.\n\n由 X 的边缘概率密度定义, 知\n$$\\begin{array}{r l} f _ {X} (x) & = \\int_ {- \\infty} ^ {+ \\infty} f (x, y) \\mathrm{d} y = \\left\\{ \\begin{array}{l l} \\int_ {x} ^ {2 - x} \\frac {3}{4} (x + y) \\mathrm{d} y, & 0 <   x <   1, \\\\ 0, & \\text {其他}, \\end{array} \\right. \\\\ & = \\left\\{ \\begin{array}{l l} \\frac {3}{2} (1 - x ^ {2}), & 0 <   x <   1, \\\\ 0, & \\text {其他}. \\end{array} \\right. \\end{array}$$\n<fig>figs/mock/zyx3s1-2-q16-sol-f7e02d80.jpg</fig>\n\n于是，当 $f_{X}(x) > 0$ ，即 $0 < x < 1$ 时，条件概率密度函数为\n$$f _ {Y \\mid X} (y \\mid x) = \\frac {f (x , y)}{f _ {X} (x)} = \\left\\{ \\begin{array}{l l} \\frac {x + y}{2 (1 - x ^ {2})}, & 0 <   x <   1, x <   y <   2 - x, \\\\ 0, & \\text {其他.} \\end{array} \\right.$$\n从而，当 $X = \\frac{1}{2}$ 时， $Y$ 的条件概率密度为\n$$f _ {Y \\mid X} \\left(y \\Big | \\frac {1}{2}\\right) = \\left\\{ \\begin{array}{l l} \\frac {2 y + 1}{3}, & \\frac {1}{2} <   y <   \\frac {3}{2}, \\\\ 0, & \\text {其他}. \\end{array} \\right.$$\n因此，所求条件概率为\n$$P \\left\\{Y > 1 \\mid X = \\frac {1}{2} \\right\\} = \\int_ {1} ^ {\\frac {3}{2}} \\frac {2 y + 1}{3} \\mathrm{d} y = \\frac {7}{1 2}.$$\n【敲重点】对于具有联合概率密度的二维随机变量 $(X,Y)$ ，由于 $P\\{X=x_{0}\\}=0$ ，不能直接用事件条件概率的定义作比，应通过条件概率密度计算.\n\n当 $f_{X}(x_0) > 0$ 时，先求 $f_{Y|X}(y \\mid x_0) = \\frac{f(x_0, y)}{f_X(x_0)}.$\n\n再对条件概率密度积分,得\n$$P \\{a <   Y <   b \\mid X = x _ {0} \\} = \\int_ {a} ^ {b} f _ {Y | X} (y \\mid x _ {0}) \\mathrm{d} y.$$"
+    },
+    {
+      "n": 17,
+      "module": "高数",
+      "topic": "常见函数的构造",
+      "level": "常规",
+      "stem": "设 $f(x)$ 是定义在 $[0, +\\infty)$ 上的非负连续函数，且对任意 $x \\geqslant 0$ ，有\n$$f (x) \\int_ {0} ^ {x} f (t) \\mathrm{d} t = \\frac {x}{(x + 1) (x ^ {2} + 1)}.$$\n求 $\\int_{0}^{1}f(x)\\mathrm{d}x.$",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "【考点】本题考查常见函数的构造以及有理分式积分.\n\n设 $F(x)=\\int_{0}^{x}f(t)\\mathrm{d}t$ ，则 $F'(x)=f(x)$ ，且 $F(0)=0$ 。\n\n由题设可得, $F(x)F'(x)=\\frac{x}{(x+1)(x^{2}+1)}$ ,即\n$$\\left[ F ^ {2} (x) \\right] ^ {\\prime} = \\frac {2 x}{(x + 1) (x ^ {2} + 1)}.$$\n将右端的有理分式拆分,设\n$$\\frac {2 x}{(x + 1) (x ^ {2} + 1)} = \\frac {A}{x + 1} + \\frac {B x + C}{x ^ {2} + 1}.$$\n通分后,得多项式恒等式\n$$2 x = A \\left(x ^ {2} + 1\\right) + (B x + C) (x + 1).$$\n采用赋值法确定三个系数：\n\n令 x = -1，得 -2 = 2A，故 A = -1；\n\n令 x=0 ，得 $0=A+C$ ，故 C=1 ;\n\n令 x=1 ，得 $2=2A+2(B+C)$ ，故 B=1 。\n\n因此\n$$[ F ^ {2} (x) ] ^ {\\prime} = - \\frac {1}{x + 1} + \\frac {x + 1}{x ^ {2} + 1}.$$\n两边在[0,1]上积分，得\n$$\\begin{array}{r l} F ^ {2} (1) - F ^ {2} (0) & = \\int_ {0} ^ {1} \\left(- \\frac {1}{x + 1} + \\frac {x}{x ^ {2} + 1} + \\frac {1}{x ^ {2} + 1}\\right) \\mathrm{d} x \\\\ & = \\left[ - \\ln (x + 1) + \\frac {1}{2} \\ln (x ^ {2} + 1) + \\arctan x \\right] \\Bigg | _ {0} ^ {1} \\\\ & = \\frac {\\pi}{4} - \\frac {1}{2} \\ln 2. \\end{array}$$\n由于 $F(0) = 0$ ，且 $f(x)\\geqslant 0$ ，故 $\\int_0^1 f(x)\\mathrm{d}x = F(1) = \\frac{1}{2}\\sqrt{\\pi - 2\\ln 2}.$"
+    },
+    {
+      "n": 18,
+      "module": "高数",
+      "topic": "多元复合函数的偏导数计算",
+      "level": "中档",
+      "stem": "设函数 $z = f(x, y)$ 具有二阶连续偏导数，且满足\n$$\\frac {\\partial^ {2} f}{\\partial x ^ {2}} + 4 \\frac {\\partial^ {2} f}{\\partial x \\partial y} + 4 \\frac {\\partial^ {2} f}{\\partial y ^ {2}} - 2 \\frac {\\partial f}{\\partial x} - 4 \\frac {\\partial f}{\\partial y} = 0.$$\n记 $w(u,v) = \\mathrm{e}^{-u}f(u,v + 2u)$ .\n\n(1) 证明: $\\frac{\\partial^2 w}{\\partial u^2} - w = 0$ .\n\n(2) 若 $w(0, v) = v^2 + 1, \\frac{\\partial w}{\\partial u} \\Big|_{u=0} = v^2 - 1$ , 求 $f(x, y)$ 的表达式.",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "【考点】本题考查多元复合函数的偏导数计算及二阶常系数齐次线性微分方程的求解.\n\n(1) 对 $w(u,v)$ 关于 u 求偏导数, 得\n$$\\begin{array}{r l} \\frac {\\partial w}{\\partial u} & = - \\mathrm{e} ^ {- u} f (u, v + 2 u) + \\mathrm{e} ^ {- u} (f _ {1} ^ {\\prime} + 2 f _ {2} ^ {\\prime}) \\\\ & = \\mathrm{e} ^ {- u} [ f _ {1} ^ {\\prime} + 2 f _ {2} ^ {\\prime} - f (u, v + 2 u) ]. \\end{array}$$\n再对 u 求偏导数, 得\n$$\\frac {\\partial^ {2} w}{\\partial u ^ {2}} = - \\mathrm{e} ^ {- u} \\left[ f _ {1} ^ {\\prime} + 2 f _ {2} ^ {\\prime} - f (u, v + 2 u) \\right] + \\mathrm{e} ^ {- u} \\left[ \\left(f _ {1 1} ^ {\\prime \\prime} + 2 f _ {1 2} ^ {\\prime \\prime}\\right) + 2 \\left(f _ {2 1} ^ {\\prime \\prime} + 2 f _ {2 2} ^ {\\prime \\prime}\\right) - \\left(f _ {1} ^ {\\prime} + 2 f _ {2} ^ {\\prime}\\right) \\right].$$\n由于 f 具有二阶连续偏导数, 故 $f_{12}^{\\prime\\prime}=f_{21}^{\\prime\\prime}$ .\n$$\\frac {\\partial^ {2} w}{\\partial u ^ {2}} = \\mathrm{e} ^ {- u} \\left[ f _ {1 1} ^ {\\prime \\prime} + 4 f _ {1 2} ^ {\\prime \\prime} + 4 f _ {2 2} ^ {\\prime \\prime} - 2 f _ {1} ^ {\\prime} - 4 f _ {2} ^ {\\prime} + f (u, v + 2 u) \\right].$$\n结合题设等式,得\n$$\\frac {\\partial^ {2} w}{\\partial u ^ {2}} = \\mathrm{e} ^ {- u} f (u, v + 2 u) = w.$$\n因此， $\\frac{\\partial^{2}w}{\\partial u^{2}}-w=0.$\n\n(2) 将 v 视为参数, 由(1)可知, w 满足关于 u 的二阶常系数齐次线性微分方程, 其特征方程为\n$$\\lambda^ {2} - 1 = 0.$$\n解得 $\\lambda_{1}=1,\\lambda_{2}=-1$ ,于是\n$$w (u, v) = C _ {1} (v) \\mathrm{e} ^ {u} + C _ {2} (v) \\mathrm{e} ^ {- u},$$\n其中 $C_{1}(v)$ , $C_{2}(v)$ 是关于 v 的函数.\n\n从而\n$$\\frac {\\partial w}{\\partial u} = C _ {1} (v) \\mathrm{e} ^ {u} - C _ {2} (v) \\mathrm{e} ^ {- u}.$$\n代入给定条件,得\n$$\\left\\{ \\begin{array}{l} C _ {1} (v) + C _ {2} (v) = v ^ {2} + 1, \\\\ C _ {1} (v) - C _ {2} (v) = v ^ {2} - 1. \\end{array} \\right.$$\n解得 $C_{1}(v)=v^{2},C_{2}(v)=1.$\n\n于是， $w(u,v) = v^{2}\\mathrm{e}^{u} + \\mathrm{e}^{-u}.$\n\n由 $w(u,v) = \\mathrm{e}^{-u}f(u,v + 2u)$ ，得 $f(u,v + 2u) = v^{2}\\mathrm{e}^{2u} + 1.$\n\n因此， $f(x,y) = (y - 2x)^{2}\\mathrm{e}^{2x} + 1.$"
+    },
+    {
+      "n": 19,
+      "module": "高数",
+      "topic": "第二类曲面积分",
+      "level": "中档",
+      "stem": "计算 $I = \\iint_{\\Sigma}[yz(y - z)\\mathrm{d}y\\mathrm{d}z + zx(z - x)\\mathrm{d}z\\mathrm{d}x + xy(x - y)\\mathrm{d}x\\mathrm{d}y]$ ，其中 $\\Sigma$ 为上半球面 $z = \\sqrt{6x - x^2 - y^2}$ 位于柱面 $(x - 2)^2 + y^2 = 2$ 内部的部分，取上侧.",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "【考点】本题考查第二类曲面积分的计算.\n\n上半球面可写为 $(x-3)^{2}+y^{2}+z^{2}=9,z\\geqslant0$ ，其在xOy平面上的投影为圆盘\n$$(x - 3) ^ {2} + y ^ {2} \\leqslant 9.$$\n由于两投影圆的圆心距为 1，且 $1 + \\sqrt{2} < 3$ ，故曲面 $\\Sigma$ 在 xOy 平面上的投影区域为\n$$D = \\{(x, y) | (x - 2) ^ {2} + y ^ {2} \\leqslant 2 \\}.$$\n由 $z = \\sqrt{6x - x^2 - y^2}$ ，得\n$$\\frac {\\partial z}{\\partial x} = \\frac {3 - x}{z}, \\frac {\\partial z}{\\partial y} = - \\frac {y}{z}.$$\n因为曲面取上侧,所以\n$$\\begin{array}{l} I = \\iint_ {\\Sigma} \\left[ y z (y - z) \\left(- \\frac {\\partial z}{\\partial x}\\right) + z x (z - x) \\left(- \\frac {\\partial z}{\\partial y}\\right) + x y (x - y) \\right] d x d y \\\\ = \\iint_ {D} [ (x - 3) y (y - z) + x y (z - x) + x y (x - y) ] d x d y \\\\ = 3 \\iint_ {D} \\left[ y \\sqrt {6 x - x ^ {2} - y ^ {2}} - y ^ {2} \\right] d x d y. \\end{array}$$\n由于区域 D 关于 x 轴对称，而 $y\\sqrt{6x-x^{2}-y^{2}}$ 关于 y 为奇函数，故\n$$\\iint_ {D} y \\sqrt {6 x - x ^ {2} - y ^ {2}} \\mathrm{d} x \\mathrm{d} y = 0.$$\n于是， $I = -3 \\iint_{D} y^{2} \\, dx \\, dy.$\n\n令 $x = 2 + r\\cos \\theta, y = r\\sin \\theta$ ，则 $D$ 对应于 $0 \\leqslant r \\leqslant \\sqrt{2}, 0 \\leqslant \\theta \\leqslant 2\\pi.$ 因此，\n$$\\begin{array}{r l} I & = - 3 \\int_ {0} ^ {2 \\pi} \\int_ {0} ^ {\\sqrt {2}} r ^ {3} \\sin^ {2} \\theta \\mathrm{d} r \\mathrm{d} \\theta \\\\ & = - \\frac {3}{4} r ^ {4} \\Big | _ {0} ^ {\\sqrt {2}} \\int_ {0} ^ {2 \\pi} \\frac {1 - \\cos 2 \\theta}{2} \\mathrm{d} \\theta = - 3 \\pi . \\end{array}$$"
+    },
+    {
+      "n": 20,
+      "module": "高数",
+      "topic": "积分中值定理、罗尔定理",
+      "level": "中档",
+      "stem": "设函数 $f(x)$ 在 $[1,2]$ 上连续，在(1,2)内二阶可导，且 $f(1) = 1, f(2) = 4, \\int_{1}^{2} \\frac{f(x)}{x^2} \\mathrm{d}x = 1$ ，证明：\n\n(1) 存在两个不同的点 $\\eta_1, \\eta_2 \\in (1, 2)$ , 且 $\\eta_1 < \\eta_2$ , 使 $\\eta_i f'(\\eta_i) = 2f(\\eta_i), i = 1, 2$ .\n\n(2) 存在 $\\xi \\in (\\eta_1, \\eta_2)$ , 使 $\\xi^2 f''(\\xi) = 2f(\\xi)$ .",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "【考点】本题考查积分中值定理、罗尔定理以及辅助函数的构造.\n\n(1) 设 $F(x)=\\frac{f(x)}{x^{2}}$ .\n\n由题设知, $F(1)=1,F(2)=1,\\int_{1}^{2}F(x)\\mathrm{d}x=1.$\n\n根据积分中值定理,存在 $c \\in (1,2)$ ,使\n$$F (c) = \\frac {1}{2 - 1} \\int_ {1} ^ {2} F (x) \\mathrm{d} x = 1.$$\n因此， $F(1)=F(c)=F(2)$ .\n\n分别在 $[1, c]$ 与 $[c, 2]$ 上对 $F(x)$ 使用罗尔定理，得存在 $\\eta_1 \\in (1, c), \\eta_2 \\in (c, 2)$ ，使得\n\n$F'(\\eta_{1})=F'(\\eta_{2})=0.$ 又因为 $F'(x)=\\frac{x^{2}f'(x)-2xf(x)}{x^{4}}=\\frac{xf'(x)-2f(x)}{x^{3}}$ ，所以\n$$\\eta_ {i} f ^ {\\prime} (\\eta_ {i}) = 2 f (\\eta_ {i}), i = 1, 2.$$\n由于 $1 < \\eta_{1} < c < \\eta_{2} < 2$ ，故这两个点互不相同.\n\n(2) 设 $G(x)=x^{2}f'(x)-2xf(x)$ .\n\n由第(1)问的结论,知\n$$G (\\eta_ {1}) = G (\\eta_ {2}) = 0.$$\n因为函数 $G(x)$ 在 $[\\eta_1, \\eta_2]$ 上连续，在 $(\\eta_1, \\eta_2)$ 内可导，所以由罗尔定理，存在 $\\xi \\in (\\eta_1, \\eta_2)$ ，使 $G'(\\xi) = 0$ 。而\n$$\\begin{array}{r l} G ^ {\\prime} (x) & = 2 x f ^ {\\prime} (x) + x ^ {2} f ^ {\\prime \\prime} (x) - 2 f (x) - 2 x f ^ {\\prime} (x) \\\\ & = x ^ {2} f ^ {\\prime \\prime} (x) - 2 f (x). \\end{array}$$\n从而 $\\xi^{2}f^{\\prime\\prime}(\\xi)=2f(\\xi)$ ."
+    },
+    {
+      "n": 21,
+      "module": "线代",
+      "topic": "伴随矩阵的性质、二次型的",
+      "level": "中档",
+      "stem": "设二次型 $f(x_{1},x_{2},x_{3}) = \\frac{1}{2} x_{1}^{2} + 3x_{2}^{2} + 3x_{3}^{2} + 2ax_{2}x_{3}$ 的矩阵为 $\\mathbf{A}$ ，其中 $a > 0, |\\mathbf{A}| \\geqslant 0$ . 若二次型 $g(x_{1},x_{2},x_{3}) = \\pmb{x}^{\\mathrm{T}}\\pmb{A}^{*}\\pmb{x}$ 可经过正交变换 $\\pmb{x} = \\pmb{Q}\\pmb{y}$ 化为标准形 $y_{1}^{2} + 2y_{2}^{2} + 8y_{3}^{2}$ .\n\n(1) 求常数 $a$ .\n\n(2) 求一个正交矩阵 Q.\n\n(3) 求 $\\max_{x\\neq0}\\frac{f(x_{1},x_{2},x_{3})}{x^{T}x}.$",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "【考点】本题考查伴随矩阵的性质、二次型的正交变换法以及二次型的最值问题.\n\n(1) 由题意可知, $A=\\begin{pmatrix}\\frac{1}{2}&0&0\\\\0&3&a\\\\0&a&3\\end{pmatrix}$ ，且 $A^{*}$ 的特征值为1,2,8.\n\n于是，\n$$\\left| \\mathbf {A} ^ {*} \\right| = \\left| \\mathbf {A} \\right| ^ {3 - 1} = 1 \\times 2 \\times 8 = 1 6.$$\n又 $|\\mathbf{A}| \\geqslant 0$ ，解得 $|\\mathbf{A}| = 4$ .\n\n再根据 $|\\mathbf{A}| = \\left| \\begin{array}{ccc} \\frac{1}{2} & 0 & 0\\\\ 0 & 3 & a\\\\ 0 & a & 3 \\end{array} \\right| = \\frac{1}{2}(9 - a^2) = 4$ ，并结合 $a > 0$ ，解得 $a = 1$\n\n(2) 由 $|\\mathbf{A}| = 4$ ，有\n$$\\mathbf {A} ^ {*} = | \\mathbf {A} | \\mathbf {A} ^ {- 1} = 4 \\mathbf {A} ^ {- 1}.$$\n因此， $f(x_{1},x_{2},x_{3}) = x^{\\mathrm{T}}Ax$ 与 $g(x_{1},x_{2},x_{3}) = x^{\\mathrm{T}}A^{*}x$ 可经过相同的正交变换 $\\pmb {x} = \\pmb{Q}\\pmb{y}$ 化为各自的标准形.\n\n由(1)知, $A=\\begin{pmatrix}\\frac{1}{2}&0&0\\\\0&3&1\\\\0&1&3\\end{pmatrix}$ ，且A的特征值\n$$\\lambda_ {1} = 4, \\lambda_ {2} = 2, \\lambda_ {3} = \\frac {1}{2},$$\n它们对应的 $A^{*}$ 的特征值依次为1,2,8，与题目所给标准形的系数顺序一致.当 $\\lambda_{1} = 4$ 时，解得一个对应的特征向量为 $\\pmb{\\alpha}_{1} = (0,1,1)^{\\mathrm{T}}$ 当 $\\lambda_{2} = 2$ 时，解得一个对应的特征向量为 $\\pmb{\\alpha}_{2} = (0, - 1,1)^{\\mathrm{T}}.$ 当 $\\lambda_3 = \\frac{1}{2}$ 时，解得一个对应的特征向量为 $\\pmb{\\alpha}_{3} = (1,0,0)^{\\mathrm{T}}.$\n\n因为 $\\alpha_{1},\\alpha_{2},\\alpha_{3}$ 已经两两正交，于是仅需单位化，得\n$$\\boldsymbol {e} _ {1} = \\left(0, \\frac {1}{\\sqrt {2}}, \\frac {1}{\\sqrt {2}}\\right) ^ {\\mathrm{T}}, \\boldsymbol {e} _ {2} = \\left(0, - \\frac {1}{\\sqrt {2}}, \\frac {1}{\\sqrt {2}}\\right) ^ {\\mathrm{T}}, \\boldsymbol {e} _ {3} = (1, 0, 0) ^ {\\mathrm{T}}.$$\n因此，所求的一个正交矩阵为\n$$\\boldsymbol {Q} = \\left(\\boldsymbol {e} _ {1}, \\boldsymbol {e} _ {2}, \\boldsymbol {e} _ {3}\\right) = \\left( \\begin{array}{c c c} 0 & 0 & 1 \\\\ \\frac {1}{\\sqrt {2}} & - \\frac {1}{\\sqrt {2}} & 0 \\\\ \\frac {1}{\\sqrt {2}} & \\frac {1}{\\sqrt {2}} & 0 \\end{array} \\right).$$\n(3) 由(2)知, 在正交变换 x = Qy 下 $f(x_{1}, x_{2}, x_{3})$ 所化标准形为\n$$f \\left(x _ {1}, x _ {2}, x _ {3}\\right) = 4 y _ {1} ^ {2} + 2 y _ {2} ^ {2} + \\frac {1}{2} y _ {3} ^ {2}.$$\n由于 $Q^{\\mathrm{T}}Q = E$ ，有 $x^{\\mathrm{T}}x = (Qy)^{\\mathrm{T}}Qy = y^{\\mathrm{T}}Q^{\\mathrm{T}}Qy = y^{\\mathrm{T}}y.$ 于是当 $x\\neq 0$ 时，\n$$\\frac {f \\left(x _ {1} , x _ {2} , x _ {3}\\right)}{\\boldsymbol {x} ^ {\\mathrm{T}} \\boldsymbol {x}} = \\frac {f \\left(x _ {1} , x _ {2} , x _ {3}\\right)}{\\boldsymbol {y} ^ {\\mathrm{T}} \\boldsymbol {y}} = \\frac {4 y _ {1} ^ {2} + 2 y _ {2} ^ {2} + \\frac {1}{2} y _ {3} ^ {2}}{y _ {1} ^ {2} + y _ {2} ^ {2} + y _ {3} ^ {2}} \\leqslant \\frac {4 y _ {1} ^ {2} + 4 y _ {2} ^ {2} + 4 y _ {3} ^ {2}}{y _ {1} ^ {2} + y _ {2} ^ {2} + y _ {3} ^ {2}} = 4.$$\n等号成立当且仅当 $y_{2}=y_{3}=0, y_{1}\\neq0.$\n\n例如，取 $x = x_{0} = Q \\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ \\frac{1}{\\sqrt{2}} \\\\ \\frac{1}{\\sqrt{2}} \\end{pmatrix}$ 时， $\\frac{f(x_{1}, x_{2}, x_{3})}{x^{T}x} = 4.$\n\n因此， $\\max_{x\\neq 0}\\frac{f(x_1,x_2,x_3)}{\\pmb{x}^{\\mathrm{T}}\\pmb{x}} = 4.$"
+    },
+    {
+      "n": 22,
+      "module": "概率",
+      "topic": "随机变量函数的分布、独立",
+      "level": "中档",
+      "stem": "设随机变量 X, Y 相互独立，且 $X \\sim U(0,1)$ , $Y \\sim E(\\lambda)$ ，其中 $\\lambda > 0$ 。记 $Z = \\frac{Y}{1 + X}$ .\n\n(1) 求 Z 的概率密度 $f_{Z}(z)$ .\n\n(2) 求 Z 的数学期望与方差.\n\n(3) 设 $Z_{1}, Z_{2}, \\cdots, Z_{n}$ 为来自总体 Z 的简单随机样本，求参数 $\\lambda$ 的一阶矩估计.",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "【考点】本题考查随机变量函数的分布、独立随机变量的矩、矩估计.\n\n(1) 由题意可知, X, Y 的概率密度函数分别为\n$$f _ {X} (x) = \\left\\{ \\begin{array}{l l} 1, & 0 <   x <   1, \\\\ 0, & \\text {其他}, \\end{array} \\right. f _ {Y} (y) = \\left\\{ \\begin{array}{l l} \\lambda \\mathrm{e} ^ {- \\lambda y}, & y > 0, \\\\ 0, & \\text {其他}. \\end{array} \\right.$$\n由于 X,Y 相互独立,故其联合概率密度为\n\n设 Z 的分布函数为 $F_{Z}(z)$ ，则由分布函数的定义，得\n$$F _ {Z} (z) = P \\{Z \\leqslant z \\} = P \\left\\{\\frac {Y}{1 + X} \\leqslant z \\right\\}.$$\n由于 0 < X < 1, Y > 0, 故 Z > 0.\n\n当 $z \\leqslant 0$ 时， $F_Z(z) = 0$ .\n\n当 $z > 0$ 时，由 $1 + X > 0$ ，得\n$$F _ {Z} (z) = P \\{Y \\leqslant z (1 + X) \\}.$$\n结合联合概率密度的非零区域,需要计算的是随机点 $(X,Y)$ 落在区域\n$$D = \\{(x, y) | 0 <   x <   1, 0 <   y \\leqslant z (1 + x) \\}$$\n内的概率,如右图所示.\n\n因此，\n$$\\begin{array}{r l} F _ {Z} (z) & = \\iint_ {D} f (x, y) \\mathrm{d} x \\mathrm{d} y \\\\ & = \\int_ {0} ^ {1} \\mathrm{d} x \\int_ {0} ^ {z (1 + x)} \\lambda \\mathrm{e} ^ {- \\lambda y} \\mathrm{d} y \\\\ & = \\int_ {0} ^ {1} [ 1 - \\mathrm{e} ^ {- \\lambda z (1 + x)} ] \\mathrm{d} x \\\\ & = 1 - \\frac {\\mathrm{e} ^ {- \\lambda z} - \\mathrm{e} ^ {- 2 \\lambda z}}{\\lambda z}. \\end{array}$$\n<fig>figs/mock/zyx3s1-2-q22-sol-b92067ae.jpg</fig>\n\n对 z 求导, 得 Z 的概率密度为\n$$f _ {Z} (z) = \\left\\{ \\begin{array}{l l} \\frac {(1 + \\lambda z) \\mathrm{e} ^ {- \\lambda z} - (1 + 2 \\lambda z) \\mathrm{e} ^ {- 2 \\lambda z}}{\\lambda z ^ {2}}, & z > 0, \\\\ 0, & z \\leqslant 0. \\end{array} \\right.$$\n(2) 由 $X, Y$ 相互独立, 知 $Y$ 与 $\\frac{1}{1 + X}$ 也相互独立, 因此\n$$E (Z) = E (Y) E \\left(\\frac {1}{1 + X}\\right) = \\frac {1}{\\lambda} \\int_ {0} ^ {1} \\frac {1}{1 + x} \\mathrm{d} x = \\frac {\\ln 2}{\\lambda}.$$\n同理，\n$$E (Z ^ {2}) = E (Y ^ {2}) E \\Big [ \\frac {1}{(1 + X) ^ {2}} \\Big ] = \\frac {2}{\\lambda^ {2}} \\int_ {0} ^ {1} \\frac {1}{(1 + x) ^ {2}} \\mathrm{d} x = \\frac {1}{\\lambda^ {2}}.$$\n因此， $D(Z) = E(Z^2) - [E(Z)]^2 = \\frac{1 - (\\ln 2)^2}{\\lambda^2}.$\n\n(3) 记 $\\overline{Z} = \\frac{1}{n} \\sum_{i=1}^{n} Z_i$ . 令样本一阶矩等于总体一阶矩, 即\n$$\\overline {{Z}} = \\frac {\\ln 2}{\\lambda},$$\n解得参数 $\\lambda$ 的一阶矩估计为 $\\hat{\\lambda} = \\frac{\\ln 2}{\\overline{Z}} = \\frac{n \\ln 2}{\\sum_{i=1}^{n} Z_i}$ ."
+    }
+  ]
+}

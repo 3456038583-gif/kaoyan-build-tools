@@ -1,0 +1,275 @@
+{
+  "id": "zyx3s2-3",
+  "questions": [
+    {
+      "n": 1,
+      "module": "高数",
+      "topic": "间断点的分类",
+      "level": "常规",
+      "stem": "函数 $f(x)=\\frac{\\ln|x|}{(x^{2}-1)\\left(1+\\mathrm{e}^{\\frac{x^{2}-1}{x-2}}\\right)}$ 的第一类间断点的个数为",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "C",
+      "analysis": "【考点】本题考查间断点的分类与求解.\n\n函数的无定义点为 x = -1, 0, 1, 2，其他各点均连续.\n\n由于\n$$\\lim _ {x \\rightarrow 1} f (x) = \\lim _ {x \\rightarrow 1} \\frac {x - 1}{(x ^ {2} - 1) (1 + 1)} = \\frac {1}{2} \\lim _ {x \\rightarrow 1} \\frac {1}{x + 1} = \\frac {1}{4},$$\n\n$$\\lim _ {x \\rightarrow - 1} f (x) = \\lim _ {x \\rightarrow - 1} \\frac {| x | - 1}{(x ^ {2} - 1) (1 + 1)} = \\lim _ {x \\rightarrow - 1} \\frac {- x - 1}{(x ^ {2} - 1) (1 + 1)} = - \\frac {1}{2} \\lim _ {x \\rightarrow - 1} \\frac {1}{x - 1} = \\frac {1}{4},$$\n所以 $x=\\pm1$ 为可去间断点, 属于第一类间断点.\n\n又因为当 $x \\to 0$ 时，分子趋于 $-\\infty$ ，分母趋于非零常数，所以\n$$\\lim _ {x \\rightarrow 0} f (x) = \\infty .$$\n因此，x=0 为无穷间断点，属于第二类间断点.\n\n另外，当 $x \\to 2^{-}$ 时， $\\frac{x^2 - 1}{x - 2} \\to -\\infty$ ；当 $x \\to 2^{+}$ 时， $\\frac{x^2 - 1}{x - 2} \\to +\\infty$ 。于是\n$$\\lim _ {x \\rightarrow 2 ^ {-}} f (x) = \\frac {\\ln 2}{3}, \\lim _ {x \\rightarrow 2 ^ {+}} f (x) = 0.$$\n左右极限均有限但不相等,所以 x=2 为跳跃间断点,属于第一类间断点.综上,第一类间断点为 x=-1,1,2,共3个,故应选C."
+    },
+    {
+      "n": 2,
+      "module": "高数",
+      "topic": "综合题",
+      "level": "常规",
+      "stem": "设 $I_{1}=\\int_{0}^{1}\\frac{x^{2}}{1+x^{2}}dx, I_{2}=\\int_{0}^{1}\\frac{(1-x)^{2}}{1+x^{2}}dx, I_{3}=\\int_{0}^{1}\\frac{\\ln(1+x^{2})}{1+x^{2}}dx$ ，则",
+      "options": [
+        "$I_{1}>I_{2}>I_{3}.$",
+        "$I_{2}>I_{1}>I_{3}.$",
+        "$I_{2}>I_{3}>I_{1}.$",
+        "$I_{3}>I_{1}>I_{2}.$"
+      ],
+      "answer": "",
+      "analysis": ""
+    },
+    {
+      "n": 3,
+      "module": "高数",
+      "topic": "综合题",
+      "level": "中档",
+      "stem": "已知方程 $(x + 1)^{8} = k\\mathrm{e}^{x}$ 恰有3个不同的实根，则 $k$ 的取值范围为",
+      "options": [
+        "$k \\leqslant 0$ .",
+        "$0 \\leqslant k < 8^{8}\\mathrm{e}^{-7}$ .",
+        "$0 < k < 8^{8}\\mathrm{e}^{-7}$ .",
+        "$0 < k \\leqslant 8^{8}\\mathrm{e}^{-7}$ ."
+      ],
+      "answer": "",
+      "analysis": ""
+    },
+    {
+      "n": 4,
+      "module": "高数",
+      "topic": "综合题",
+      "level": "常规",
+      "stem": "反常积分 $\\int_{0}^{+\\infty} \\frac{1 - e^{-x}}{x^{p}(1 + x)^{q}} \\mathrm{d}x$ 收敛的充分必要条件是",
+      "options": [
+        "$p < 1, p + q > 1$ .",
+        "$p < 2, p + q > 1$ .",
+        "$p < 2, p + q > 2$ .",
+        "$p \\leqslant 2, p + q \\geqslant 1$ ."
+      ],
+      "answer": "",
+      "analysis": ""
+    },
+    {
+      "n": 5,
+      "module": "高数",
+      "topic": "综合题",
+      "level": "中档",
+      "stem": "设函数 $f(x)$ 在区间 $(-1, 1)$ 内有定义，且 $\\lim_{x \\to 0} f(x) = 0$ ，给出以下四条结论： ① 若 $\\lim_{x \\to 0} \\frac{f(x)}{x} = 1$ ，则 $f(0) = 0$ ；② 若 $\\lim_{x \\to 0} \\frac{f(x)}{x} = 1$ ，则 $f'(0) = 1$ ；③ 若 $f'(0) = 1$ ，则 $\\lim_{x \\to 0} \\frac{f(x)}{\\sqrt[3]{x}} = 0$ ；④ 若 $f'(0) = 1$ ，则 $\\lim_{x \\to 0} f'(x) = 1$ 。其中正确的个数为",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "",
+      "analysis": ""
+    },
+    {
+      "n": 6,
+      "module": "高数",
+      "topic": "偏导数与混合偏导数的定义",
+      "level": "中档",
+      "stem": "设函数 $f(x, y) = \\begin{cases} \\frac{xy\\sin(2x^2 + y^2)}{x^2 + y^2}, & x^2 + y^2 \\neq 0, \\\\ 0, & x^2 + y^2 = 0, \\end{cases}$ 则",
+      "options": [
+        "$\\left.\\frac{\\partial f}{\\partial x}\\right|_{(0,0)}=\\left.\\frac{\\partial f}{\\partial y}\\right|_{(0,0)}$ ，且 $\\left.\\frac{\\partial^{2}f}{\\partial y\\partial x}\\right|_{(0,0)}=\\left.\\frac{\\partial^{2}f}{\\partial x\\partial y}\\right|_{(0,0)}$ .",
+        "$\\left.\\frac{\\partial f}{\\partial x}\\right|_{(0,0)}=\\left.\\frac{\\partial f}{\\partial y}\\right|_{(0,0)}$ ，且 $\\left.\\frac{\\partial^{2}f}{\\partial y\\partial x}\\right|_{(0,0)}\\neq\\left.\\frac{\\partial^{2}f}{\\partial x\\partial y}\\right|_{(0,0)}.$",
+        "$\\left.\\frac{\\partial f}{\\partial x}\\right|_{(0,0)}\\neq\\frac{\\partial f}{\\partial y}\\bigg|_{(0,0)}$ ，且 $\\left.\\frac{\\partial^{2}f}{\\partial y\\partial x}\\right|_{(0,0)}=\\left.\\frac{\\partial^{2}f}{\\partial x\\partial y}\\right|_{(0,0)}.$",
+        "$\\left.\\frac{\\partial f}{\\partial x}\\right|_{(0,0)}\\neq\\frac{\\partial f}{\\partial y}\\bigg|_{(0,0)}$ ，且 $\\left.\\frac{\\partial^{2}f}{\\partial y\\partial x}\\right|_{(0,0)}\\neq\\frac{\\partial^{2}f}{\\partial x\\partial y}\\bigg|_{(0,0)}.$"
+      ],
+      "answer": "B",
+      "analysis": "【考点】本题考查偏导数与混合偏导数的定义.\n\n由于 $f(x,0)=f(0,y)=0$ ，由偏导数的定义，\n$$\\frac {\\partial f}{\\partial x} \\Big | _ {(0, 0)} = \\lim _ {x \\to 0} \\frac {f (x , 0) - f (0 , 0)}{x} = 0,$$\n\n$$\\left. \\frac {\\partial f}{\\partial y} \\right| _ {(0, 0)} = \\lim _ {y \\rightarrow 0} \\frac {f (0 , y) - f (0 , 0)}{y} = 0.$$\n因此， $\\frac{\\partial f}{\\partial x}\\Big|_{(0,0)} = \\frac{\\partial f}{\\partial y}\\Big|_{(0,0)}.$\n\n对任意固定的 $y \\neq 0$ ，有\n$$\\left. \\frac {\\partial f}{\\partial x} \\right| _ {(0, y)} = \\lim _ {x \\rightarrow 0} \\frac {f (x , y) - f (0 , y)}{x} = \\lim _ {x \\rightarrow 0} \\frac {y \\sin (2 x ^ {2} + y ^ {2})}{x ^ {2} + y ^ {2}} = \\frac {\\sin y ^ {2}}{y}.$$\n于是\n$$\\left. \\frac {\\partial^ {2} f}{\\partial x \\partial y} \\right| _ {(0, 0)} = \\lim _ {y \\rightarrow 0} \\frac {\\left. \\frac {\\partial f}{\\partial x} \\right| _ {(0 , y)} - \\left. \\frac {\\partial f}{\\partial x} \\right| _ {(0 , 0)}}{y} = \\lim _ {y \\rightarrow 0} \\frac {\\sin y ^ {2}}{y ^ {2}} = 1.$$\n同理,对任意固定的 $x \\neq 0$ ,有\n$$\\left. \\frac {\\partial f}{\\partial y} \\right| _ {(x, 0)} = \\lim _ {y \\rightarrow 0} \\frac {f (x , y) - f (x , 0)}{y} = \\lim _ {y \\rightarrow 0} \\frac {x \\sin \\left(2 x ^ {2} + y ^ {2}\\right)}{x ^ {2} + y ^ {2}} = \\frac {\\sin 2 x ^ {2}}{x}.$$\n于是\n$$\\left. \\frac {\\partial^ {2} f}{\\partial y \\partial x} \\right| _ {(0, 0)} = \\lim _ {x \\rightarrow 0} \\frac {\\left. \\frac {\\partial f}{\\partial y} \\right| _ {(x , 0)} - \\left. \\frac {\\partial f}{\\partial y} \\right| _ {(0 , 0)}}{x} = \\lim _ {x \\rightarrow 0} \\frac {\\sin 2 x ^ {2}}{x ^ {2}} = 2.$$\n因此，两个混合偏导数不相等，故选B."
+    },
+    {
+      "n": 7,
+      "module": "高数",
+      "topic": "数列的单调性",
+      "level": "中档",
+      "stem": "已知函数 $f_{n}(x)=x^{n}+x$ ，其中 $n=2,3,\\cdots$ 。若 $x_{n}$ 是方程 $f_{n}(x)=1$ 在区间 $\\left(\\frac{1}{2},1\\right]$ 内的实根，则",
+      "options": [
+        "$\\{x_{n}\\}$ 单调递减，且收敛.",
+        "$\\{x_{n}\\}$ 单调递减，且发散.",
+        "$\\{x_{n}\\}$ 单调递增，且收敛.",
+        "$\\{x_{n}\\}$ 单调递增，且发散."
+      ],
+      "answer": "C",
+      "analysis": "【考点】本题考查数列的单调性以及单调有界数列的收敛性.\n\n由于 $\\frac{1}{2}<x_{n}\\leqslant1$ ，于是 $\\{x_{n}\\}$ 有界.\n\n当 $n \\geqslant 2$ 时，函数 $f_{n}(x) = x^{n} + x$ 在 $\\left[\\frac{1}{2}, 1\\right]$ 上连续且严格递增，又\n$$f _ {n} \\left(\\frac {1}{2}\\right) = \\frac {1}{2 ^ {n}} + \\frac {1}{2} <   1, f _ {n} (1) = 2 > 1,$$\n故方程 $f_{n}(x) = 1$ 在 $\\left(\\frac{1}{2}, 1\\right)$ 内有唯一实根 $x_{n}$ .\n\n于是 $f_{n}(x_{n}) = 1$ ，即 $x_{n}^{n} + x_{n} = 1$ ，同理 $x_{n + 1}^{n + 1} + x_{n + 1} = 1.$\n\n又因为\n$$f _ {n} \\left(x _ {n + 1}\\right) - f _ {n} \\left(x _ {n}\\right) = x _ {n + 1} ^ {n} + x _ {n + 1} - 1 = x _ {n + 1} ^ {n} - x _ {n + 1} ^ {n + 1} = x _ {n + 1} ^ {n} \\left(1 - x _ {n + 1}\\right) > 0.$$\n结合 $f_{n}(x)$ 的严格递增性, 得 $x_{n} < x_{n+1}$ .\n\n因此，数列 $\\{x_{n}\\}$ 单调递增且有上界1，必收敛，故应选C."
+    },
+    {
+      "n": 8,
+      "module": "线代",
+      "topic": "矩阵与其伴随矩阵的秩的关",
+      "level": "常规",
+      "stem": "设 A 为三阶非零实矩阵, $A^{*}$ 为其伴随矩阵. 已知 $(A^{*})^{\\mathrm{T}}A^{*}=4AA^{\\mathrm{T}}$ , 则 $|A^{*}|=$",
+      "options": [
+        "0.",
+        "4.",
+        "16.",
+        "64."
+      ],
+      "answer": "D",
+      "analysis": "【考点】本题考查矩阵与其伴随矩阵的秩的关系及行列式的性质.\n\n由题设及矩阵秩的性质,得\n$$r (\\mathbf {A} ^ {*}) = r ((\\mathbf {A} ^ {*}) ^ {\\mathrm{T}} \\mathbf {A} ^ {*}) = r (4 \\mathbf {A} \\mathbf {A} ^ {\\mathrm{T}}) = r (\\mathbf {A}).$$\n若 $r(A) = 1$ ，则 $r(A^{*}) = 0$ ；若 $r(A) = 2$ ，则 $r(A^{*}) = 1$ ，均与上式矛盾.又因为 $\\mathbf{A}\\neq \\mathbf{O}$ ，故 $r(A) = 3$ ，即 $\\mathbf{A}$ 可逆，从而 $|\\mathbf{A}^*\\mid \\neq 0.$ 对题设等式两边取行列式，得\n$$\\left| \\boldsymbol {A} ^ {*} \\right| ^ {2} = 4 ^ {3} \\left| \\boldsymbol {A} \\right| ^ {2}.$$\n由于 $\\mathbf{A}$ 为三阶矩阵， $|\\mathbf{A}^{*}| = |\\mathbf{A}|^{2}$ ，所以\n$$\\left| \\boldsymbol {A} ^ {*} \\right| ^ {2} = 6 4 \\left| \\boldsymbol {A} ^ {*} \\right|.$$\n再结合 $|A^{*}|\\neq0$ ，得 $|A^{*}|=64.$\n\n故应选D."
+    },
+    {
+      "n": 9,
+      "module": "线代",
+      "topic": "伴随矩阵的特征值",
+      "level": "中档",
+      "stem": "设 A 为三阶矩阵, $\\alpha_{1}, \\alpha_{2}, \\alpha_{3}$ 为其三个线性无关的特征向量, 且对应的特征值依次为 2, -3, 2. 记 $A^{*}$ 为 A 的伴随矩阵, 则使 $P^{-1}A^{*}P=\\begin{pmatrix}4&0&0\\\\0&-6&0\\\\0&0&-6\\end{pmatrix}$ 成立的可逆矩阵 P 为",
+      "options": [
+        "$(-\\alpha_{2}, \\alpha_{1} + \\alpha_{3}, 2\\alpha_{1} + 2\\alpha_{3})$ .",
+        "$(\\alpha_{1} + \\alpha_{3}, -\\alpha_{2}, 2\\alpha_{1} - \\alpha_{3})$ .",
+        "$(-\\alpha_{2}, \\alpha_{1} + \\alpha_{3}, 2\\alpha_{1} - \\alpha_{3})$ .",
+        "$(-\\alpha_{2}, \\alpha_{1} + \\alpha_{2}, 2\\alpha_{1} - \\alpha_{3})$ ."
+      ],
+      "answer": "C",
+      "analysis": "【考点】本题考查伴随矩阵的特征值与特征向量以及矩阵的相似对角化.\n\n由于矩阵 A 的特征向量仍是其伴随矩阵 $A^{*}$ 的特征向量，对应的特征值为原矩阵其余两个特征值的乘积，所以 $\\alpha_{1}, \\alpha_{2}, \\alpha_{3}$ 对应于 $A^{*}$ 的特征值依次为\n$$(- 3) \\cdot 2 = - 6, 2 \\cdot 2 = 4, 2 \\cdot (- 3) = - 6.$$\n使得 $A^{*}$ 相似对角化的可逆矩阵 P，其各列均为 $A^{*}$ 的特征向量，且各列对应的特征值必须与对角矩阵中的对角元按顺序一一对应.\n\n因此，本题中 P 的第一列应对应 $A^{*}$ 的特征值 4，第二、三列应对应特征值 -6，且三个列向量必须线性无关.\n\n对于 $A^{*}$ ，由于 $\\alpha_{1},\\alpha_{3}$ 对应于同一特征值一6，它们的线性组合只要不为零，仍是对应于特征值-6的特征向量，因此\n$$\\alpha_ {1} + \\alpha_ {3}, 2 \\alpha_ {1} - \\alpha_ {3}, 2 \\alpha_ {1} + 2 \\alpha_ {3}$$\n均对应特征值-6，而 $-\\alpha_{2}$ 仍对应特征值4.\n\n对于 A, 虽然各列对应的特征值顺序正确, 但第三列是第二列的 2 倍, 矩阵不可逆, 故 A 错误. 对于 B, 第一列 $\\alpha_{1} + \\alpha_{3}$ 对应特征值 -6, 第二列 $-\\alpha_{2}$ 对应特征值 4, 与目标对角矩阵的排列顺序不符, 故 B 错误.\n\n对于 $\\mathrm{D},\\alpha_{1},\\alpha_{2}$ 分别对应 $A^{*}$ 的不同的特征值-6,4.两个不同特征值对应的特征向量，在两个系数均非零时，其线性组合不是该矩阵的特征向量，故 $\\alpha_{1} + \\alpha_{2}$ 不符合要求，D错误\n\n故应选C.\n\n对于 C, 三个列向量对应的特征值依次为 4, -6, -6. 顺序符合要求. 下面验证三个列向量线性无关. 由于\n$$(- \\alpha_ {2}, \\alpha_ {1} + \\alpha_ {3}, 2 \\alpha_ {1} - \\alpha_ {3}) = (\\alpha_ {1}, \\alpha_ {2}, \\alpha_ {3}) \\left( \\begin{array}{c c c} 0 & 1 & 2 \\\\ - 1 & 0 & 0 \\\\ 0 & 1 & - 1 \\end{array} \\right),$$\n且 $\\left| \\begin{array}{ccc}0 & 1 & 2\\\\ -1 & 0 & 0\\\\ 0 & 1 & -1 \\end{array} \\right|\\neq 0$ ，所以\n$$r (- \\alpha_ {2}, \\alpha_ {1} + \\alpha_ {3}, 2 \\alpha_ {1} - \\alpha_ {3}) = r (\\alpha_ {1}, \\alpha_ {2}, \\alpha_ {3}) = 3,$$\n因此， $-\\alpha_{2},\\alpha_{1}+\\alpha_{3},2\\alpha_{1}-\\alpha_{3}$ 线性无关，满足要求."
+    },
+    {
+      "n": 10,
+      "module": "线代",
+      "topic": "矩阵的初等变换、向量组等",
+      "level": "中档",
+      "stem": "设 A, B 为三阶实矩阵，且 A 经过若干次初等列变换化为 B，则",
+      "options": [
+        "$r(A^{2}) = r(B^{2})$ .",
+        "方程组 Ax = 0 与 Bx = 0 同解.",
+        "$A + B$ 与 A 的列向量组等价.",
+        "$r\\begin{pmatrix} A & B \\\\ A & A + B \\end{pmatrix} = 2r(A)$ ."
+      ],
+      "answer": "D",
+      "analysis": "【考点】本题考查矩阵的初等变换、向量组等价以及线性方程组同解的判定.\n\n由 A 经过初等列变换化为 B, 知二者的列向量组等价, 即\n$$r (\\mathbf {A}) = r (\\mathbf {B}) = r (\\mathbf {A}, \\mathbf {B}).$$\n对于 A, 取 $A = \\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ , $B = \\begin{pmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ ，显然 A 经过若干次初等列变换化为 B，但 $A^{2} = A$ ， $B^{2} = O$ ，此时 $r(A^{2}) = 1 \\neq 0 = r(B^{2})$ ，所以 A 不一定成立.\n\n对于 B, 方程组 Ax = 0 与 Bx = 0 同解的充要条件是 A 与 B 行向量组等价, 而题设仅能保证二者的列向量组等价, 故 B 不一定成立.\n\n例如，仍取 $\\mathbf{A} = \\begin{bmatrix} 1 & 0 & 0\\\\ 0 & 0 & 0\\\\ 0 & 0 & 0 \\end{bmatrix},\\mathbf{B} = \\begin{bmatrix} 0 & 1 & 0\\\\ 0 & 0 & 0\\\\ 0 & 0 & 0 \\end{bmatrix}$ ，此时\n$$r (\\mathbf {A}) = r (\\mathbf {B}) = 1, r \\binom {\\mathbf {A}} {\\mathbf {B}} = 2,$$\n不满足两个齐次线性方程组同解的三秩相等条件.\n\n对于C,取A=E,B=-E,其中E为三阶单位矩阵.将A的每一列乘以-1,即可得到B,符合题设.但\n$$r (\\mathbf {A} + \\mathbf {B}) = 0, r (\\mathbf {A}) = r (\\mathbf {A} + \\mathbf {B}, \\mathbf {A}) = 3,$$\n不满足列向量组等价的三秩相等条件,故 C 不一定成立.\n\n对于 D, 先作广义初等行变换, 得\n$$\\left( \\begin{array}{c c} {\\pmb {A}} & {\\pmb {B}} \\\\ {\\pmb {A}} & {\\pmb {A} + \\pmb {B}} \\end{array} \\right) \\xrightarrow [ (a - 1) ]{\\text {第} 1 \\text {行块乘以} (- 1) \\text {加至第} 2 \\text {行块}} \\left( \\begin{array}{c c} {\\pmb {A}} & {\\pmb {B}} \\\\ {\\pmb {O}} & {\\pmb {A}} \\end{array} \\right).$$\n再对第1列块作初等列变换, 将 A 化为 B, 左下角的零块不变, 得\n$$\\left(\\begin{array}{c c}{{A}}&{{B}}\\\\{{O}}&{{A}}\\end{array}\\right)\\rightarrow \\left(\\begin{array}{c c}{{B}}&{{B}}\\\\{{O}}&{{A}}\\end{array}\\right) \\xrightarrow {\\text {第1列块乘以(-1)加至第2列块}} \\left(\\begin{array}{c c}{{B}}&{{O}}\\\\{{O}}&{{A}}\\end{array}\\right).$$\n\n$$r \\left( \\begin{array}{c c} {\\pmb {A}} & {\\pmb {B}} \\\\ {\\pmb {A}} & {\\pmb {A} + \\pmb {B}} \\end{array} \\right) = r \\left( \\begin{array}{c c} {\\pmb {B}} & {\\pmb {O}} \\\\ {\\pmb {O}} & {\\pmb {A}} \\end{array} \\right) = r (\\pmb {B}) + r (\\pmb {A}) = 2 r (\\pmb {A}).$$\n故 D 正确, 应选 D.\n\n【敲重点】(1) 初等列变换保持列向量组等价. 判断两矩阵的列向量组是否等价, 应将两矩阵横向拼接, 检验是否满足三秩相等, 即\n$$r (\\mathbf {A}) = r (\\mathbf {B}) = r (\\mathbf {A}, \\mathbf {B}).$$\n(2) 初等行变换保持行向量组等价. 判断两矩阵的行向量组是否等价, 应将两矩阵纵向拼接, 检验是否满足三秩相等, 即\n$$r (\\mathbf {A}) = r (\\mathbf {B}) = r \\binom {\\mathbf {A}} {\\mathbf {B}}.$$\n(3) 两个齐次线性方程组 Ax = 0 与 Bx = 0 同解的充要条件是其系数矩阵的行向量组等价. 因此, 应将系数矩阵纵向拼接, 检验是否满足\n$$r (\\mathbf {A}) = r (\\mathbf {B}) = r \\binom {\\mathbf {A}} {\\mathbf {B}}.$$\n注意,初等列变换保证列向量组等价,不能据此断定两个齐次线性方程组同解."
+    },
+    {
+      "n": 11,
+      "module": "高数",
+      "topic": "定积分的定义",
+      "level": "常规",
+      "stem": "$\\lim_{n\\to \\infty}\\left[\\prod_{k = 1}^{n}\\left(1 + \\frac{(2k - 1)^2}{4n^2}\\right)\\right]^{\\frac{1}{n}} = \\_$",
+      "options": null,
+      "answer": "$2\\mathrm{e}^{\\frac{\\pi}{2} - 2}$",
+      "analysis": "【考点】本题考查定积分的定义.\n\n令 $u_{n} = \\left[\\prod_{k = 1}^{n}\\left(1 + \\frac{(2k - 1)^{2}}{4n^{2}}\\right)\\right]^{\\frac{1}{n}}.$\n\n由于 $u_{n} > 0$ ，取对数，得\n$$\\ln u _ {n} = \\frac {1}{n} \\sum_ {k = 1} ^ {n} \\ln \\left[ 1 + \\left(\\frac {2 k - 1}{2 n}\\right) ^ {2} \\right].$$\n将区间[0,1]等分为 $n$ 个小区间，每个小区间的长度为 $\\Delta x = \\frac{1}{n}$ ，第 $k$ 个小区间的中点为\n$$\\xi_ {k} = \\frac {1}{2} \\left(\\frac {k - 1}{n} + \\frac {k}{n}\\right) = \\frac {2 k - 1}{2 n}.$$\n于是由定积分的定义,得\n$$\\lim _ {n \\rightarrow \\infty} \\ln u _ {n} = \\lim _ {n \\rightarrow \\infty} \\frac {1}{n} \\sum_ {k = 1} ^ {n} \\ln \\left[ 1 + \\left(\\frac {2 k - 1}{2 n}\\right) ^ {2} \\right] = \\int_ {0} ^ {1} \\ln (1 + x ^ {2}) \\mathrm{d} x.$$\n利用分部积分法,得\n$$\\begin{array}{r l} \\int_ {0} ^ {1} \\ln (1 + x ^ {2}) \\mathrm{d} x & = x \\ln (1 + x ^ {2}) \\Big | _ {0} ^ {1} - \\int_ {0} ^ {1} \\frac {2 x ^ {2}}{1 + x ^ {2}} \\mathrm{d} x \\\\ & = \\ln 2 - 2 \\int_ {0} ^ {1} \\left(1 - \\frac {1}{1 + x ^ {2}}\\right) \\mathrm{d} x \\\\ & = \\ln 2 - 2 + 2 \\arctan x \\Big | _ {0} ^ {1} \\\\ & = \\ln 2 - 2 + \\frac {\\pi}{2}. \\end{array}$$\n因此， $\\lim_{n\\to \\infty}u_n = \\mathrm{e}^{\\ln 2 - 2 + \\frac{\\pi}{2}} = 2\\mathrm{e}^{\\frac{\\pi}{2} -2}.$"
+    },
+    {
+      "n": 12,
+      "module": "高数",
+      "topic": "利用泰勒展开式求函数在指",
+      "level": "常规",
+      "stem": "设 $f(x) = \\mathrm{e}^{x} \\sin 2x$ ，则 $f^{(3)}(0) =$ \\underline{\\qquad\\quad}.",
+      "options": null,
+      "answer": "-2",
+      "analysis": "【考点】本题考查利用泰勒展开式求函数在指定点处的高阶导数.\n\n由泰勒公式, 当 $x \\to 0$ 时, 得\n$$f (x) = \\mathrm{e} ^ {x} \\sin 2 x = \\Big [ 1 + x + \\frac {x ^ {2}}{2} + o (x ^ {2}) \\Big ] \\Big [ 2 x - \\frac {4}{3} x ^ {3} + o (x ^ {3}) \\Big ].$$\n相乘时,只需计算三次项,即\n$$\\frac {1}{2} x ^ {2} \\cdot 2 x + \\left(- \\frac {4}{3} x ^ {3}\\right) \\cdot 1 = - \\frac {1}{3} x ^ {3}.$$\n又因为三次项系数为 $\\frac{f^{(3)}(0)}{3!}$ 所以 $\\frac{f^{(3)}(0)}{3!} = -\\frac{1}{3}$ ，于是\n$$f ^ {(3)} (0) = 3! \\left(- \\frac {1}{3}\\right) = - 2.$$"
+    },
+    {
+      "n": 13,
+      "module": "高数",
+      "topic": "曲线拐点的必要条件及拐点",
+      "level": "中档",
+      "stem": "设函数 $f(x) = \\mathrm{e}^{x}(x^{2} + ax)$ . 若 $(0, f(0))$ 是曲线 $y = f(x)$ 的一个拐点，则该曲线所有拐点横坐标之和为 \\underline{\\qquad\\quad}.",
+      "options": null,
+      "answer": "一3",
+      "analysis": "【考点】本题考查曲线拐点的必要条件及拐点的判定.\n\n分别求函数的一阶导数与二阶导数,得\n$$\\begin{array}{r l} f ^ {\\prime} (x) & = \\mathrm{e} ^ {x} (x ^ {2} + a x) + \\mathrm{e} ^ {x} (2 x + a) \\\\ & = \\mathrm{e} ^ {x} (x ^ {2} + a x + 2 x + a), \\\\ f ^ {\\prime \\prime} (x) & = \\mathrm{e} ^ {x} (x ^ {2} + a x + 2 x + a) + \\mathrm{e} ^ {x} (2 x + a + 2) \\\\ & = \\mathrm{e} ^ {x} [ x ^ {2} + (a + 4) x + 2 a + 2 ]. \\end{array}$$\n因为 $(0, f(0))$ 是曲线 $y = f(x)$ 的一个拐点，且 $f''(0)$ 存在，所以\n$$f ^ {\\prime \\prime} (0) = 2 a + 2 = 0,$$\n解得 a = -1.\n\n此时， $f''(x)=\\mathrm{e}^{x}(x^{2}+3x)=\\mathrm{e}^{x}x(x+3)$ .\n\n因为 $e^{x}>0$ ，所以 $f''(x)$ 的符号由 $x(x+3)$ 的符号决定。可列表如下：\n\nx(-∞,-3)-3(-3,0)0(0,+∞)f&#x27;&#x27;(x)+0-0+y=f(x)凹曲线拐点凸曲线拐点凹曲线\n\n由上表可知,曲线共有两个拐点,其横坐标分别为0,-3.\n\n因此,所有拐点横坐标之和为-3."
+    },
+    {
+      "n": 14,
+      "module": "高数",
+      "topic": "二元隐函数的偏导数计算",
+      "level": "中档",
+      "stem": "设函数 $z = z(x, y)$ 由方程 $\\mathrm{e}^{xz} + yz + x^2 = 2$ 确定，则 $\\left.\\frac{\\partial^2 z}{\\partial x \\partial y}\\right|_{(0,1)} =$ \\underline{\\qquad\\quad}.",
+      "options": null,
+      "answer": "2",
+      "analysis": "【考点】本题考查二元隐函数的偏导数计算.\n\n将 x=0, y=1 代入原方程，得 $z(0,1)=1$ .\n\n原方程两边分别关于 $x, y$ 求偏导，得\n$$\\mathrm{e} ^ {x z} \\left(z + x \\frac {\\partial z}{\\partial x}\\right) + y \\frac {\\partial z}{\\partial x} + 2 x = 0,\\tag{①}$$\n\n$$x \\mathrm{e} ^ {x z} \\frac {\\partial z}{\\partial y} + z + y \\frac {\\partial z}{\\partial y} = 0.\\tag{②}$$\n在 ①、② 式中代入 $x = 0, y = 1, z = 1$ 得\n$$\\left. \\frac {\\partial z}{\\partial x} \\right| _ {(0, 1)} = - 1, \\left. \\frac {\\partial z}{\\partial y} \\right| _ {(0, 1)} = - 1.$$\n再对 ① 式两边关于 $y$ 求偏导, 得\n$$x \\mathrm{e} ^ {x z} \\frac {\\partial z}{\\partial y} (z + x \\frac {\\partial z}{\\partial x}) + \\mathrm{e} ^ {x z} (\\frac {\\partial z}{\\partial y} + x \\frac {\\partial^ {2} z}{\\partial x \\partial y}) + \\frac {\\partial z}{\\partial x} + y \\frac {\\partial^ {2} z}{\\partial x \\partial y} = 0.$$\n代入 $x = 0, y = 1, z = 1, \\frac{\\partial z}{\\partial x}\\bigg|_{(0,1)} = -1$ 及 $\\frac{\\partial z}{\\partial y}\\bigg|_{(0,1)} = -1$ ，得\n$$- 1 - 1 + \\frac {\\partial^ {2} z}{\\partial x \\partial y} \\Big | _ {(0, 1)} = 0.$$\n解得 $\\frac{\\partial^2z}{\\partial x\\partial y}\\Big|_{(0,1)} = 2.$"
+    },
+    {
+      "n": 15,
+      "module": "高数",
+      "topic": "综合题",
+      "level": "中档",
+      "stem": "$\\lim_{x\\to 0^{+}}\\frac{\\int_{0}^{x}\\left(\\int_{u}^{x}\\mathrm{e}^{t^2 + u^2}\\mathrm{d}t\\right)\\mathrm{d}u - \\frac{x^2}{2}}{x^4} =$",
+      "options": null,
+      "answer": "",
+      "analysis": ""
+    },
+    {
+      "n": 16,
+      "module": "线代",
+      "topic": "矩阵的秩、特征值",
+      "level": "常规",
+      "stem": "设 $A = (a_{ij})$ 为四阶矩阵, $\\pmb{E}$ 为四阶单位矩阵, $A_{ij}$ 为元素 $a_{ij}$ 的代数余子式. 已知 $r(A + E) = 1$ , $r(3E - A) = 3$ , 则 $A_{11} + A_{22} + A_{33} + A_{44} = \\_$ .",
+      "options": null,
+      "answer": "8",
+      "analysis": "【考点】本题考查矩阵的秩、特征值与特征向量的性质以及矩阵的迹.\n\n由 $r(A + E) = 1$ ，知齐次线性方程组\n$$(A + E) x = 0$$\n的基础解系含有 4-1=3 个向量, 故 -1 至少是 A 的三重特征值.\n\n又由 $r(3E - A) = 3 < 4$ ，知3也是 $\\pmb{A}$ 的特征值.\n\n根据 A 为四阶矩阵, 可知其全部特征值为\n$$\\lambda_ {1} = \\lambda_ {2} = \\lambda_ {3} = - 1, \\lambda_ {4} = 3.$$\n又因为伴随矩阵对应的特征值等于原矩阵其余特征值的乘积,所以 $A^{*}$ 的全部特征值为\n$$\\lambda_ {2} \\lambda_ {3} \\lambda_ {4} = 3, \\lambda_ {1} \\lambda_ {3} \\lambda_ {4} = 3, \\lambda_ {1} \\lambda_ {2} \\lambda_ {4} = 3, \\lambda_ {1} \\lambda_ {2} \\lambda_ {3} = - 1.$$\n由于 $A^{*}$ 的主对角线元素恰为 $A_{11}, A_{22}, A_{33}, A_{44}$ ，故\n$$A _ {1 1} + A _ {2 2} + A _ {3 3} + A _ {4 4} = \\operatorname{tr} (A ^ {*}) = 3 + 3 + 3 - 1 = 8.$$"
+    },
+    {
+      "n": 17,
+      "module": "高数",
+      "topic": "导数的定义、抽象函数的极",
+      "level": "常规",
+      "stem": "设函数 $f(x)$ 在 $x = 0$ 处可导，且 $\\lim_{x\\to 0}\\frac{f(x) - x - 1}{x} = 1.$ 若实数 $a,b$ 满足\n$$\\lim _ {x \\rightarrow 0} \\frac {a f (\\sqrt {1 + 2 x ^ {2}} - 1) - b f (\\cos x - 1) - 1}{x ^ {2}} = 5,$$\n求 $a, b$ 的值.",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "【考点】本题考查导数的定义、抽象函数的极限及带佩亚诺余项的泰勒公式应用.\n\n方法一:凑导数定义.\n\n由 $\\lim_{x\\to 0}\\frac{f(x) - x - 1}{x} = 1$ 及 $f(x)$ 在 $x = 0$ 处连续，得\n$$\\lim _ {x \\to 0} [ f (x) - x - 1 ] = 0, f (0) = 1.$$\n于是\n$$\\left. \\begin{array}{l} = \\delta - p \\\\ = \\delta + \\delta S \\end{array} \\right\\}$$\n\n$$f ^ {\\prime} (0) = \\lim _ {x \\rightarrow 0} \\frac {f (x) - f (0)}{x} = \\lim _ {x \\rightarrow 0} \\left[ \\frac {f (x) - x - 1}{x} + 1 \\right] = 2.$$\n由题设第二个极限存在,且分母趋于零,知分子趋于零,即\n$$a f (0) - b f (0) - 1 = 0.$$\n代入 $f(0)=1$ ，得 a-b=1。\n\n于是，由导数定义，得\n$$\\begin{array}{r l} 5 & = \\lim _ {x \\to 0} \\left[ a \\frac {f (\\sqrt {1 + 2 x ^ {2}} - 1) - f (0)}{\\sqrt {1 + 2 x ^ {2}} - 1} \\cdot \\frac {\\sqrt {1 + 2 x ^ {2}} - 1}{x ^ {2}} b \\frac {f (\\cos x - 1) - f (0)}{\\cos x - 1} \\cdot \\frac {\\cos x - 1}{x ^ {2}} \\right] \\\\ & = a f ^ {\\prime} (0) - b f ^ {\\prime} (0) \\left(- \\frac {1}{2}\\right) \\\\ & = 2 a + b. \\end{array}$$\n因此， $\\left\\{\\begin{aligned}a-b=1,\\\\ 2a+b=5,\\end{aligned}\\right.$ 解得 a=2,b=1.\n\n方法二: 利用泰勒展开.\n\n由 $\\lim_{x\\to 0}\\frac{f(x) - x - 1}{x} = 1$ 及 $f(x)$ 在 $x = 0$ 处连续，得\n$$\\lim _ {x \\rightarrow 0} [ f (x) - x - 1 ] = 0, f (0) = 1.$$\n于是\n$$0 = (0) _ {m}$$\n\n$$f ^ {\\prime} (0) = \\lim _ {x \\rightarrow 0} \\frac {f (x) - f (0)}{x} = \\lim _ {x \\rightarrow 0} \\left[ \\frac {f (x) - x - 1}{x} + 1 \\right] = 2.$$\n又因为 $f(x)$ 在 $x = 0$ 处可导，所以当 $x \\to 0$ 时，\n$$f (x) = f (0) + f ^ {\\prime} (0) x + o (x) = 1 + 2 x + o (x).$$\n\n$$x \\rightarrow 0$$\n\n$$\\begin{array}{r l} f (\\sqrt {1 + 2 x ^ {2}} - 1) & = 1 + 2 (\\sqrt {1 + 2 x ^ {2}} - 1) + o (x ^ {2}) \\\\ & = 1 + 2 \\left[ 1 + \\frac {1}{2} \\cdot 2 x ^ {2} + o (x ^ {2}) - 1 \\right] + o (x ^ {2}) \\\\ & = 1 + 2 x ^ {2} + o (x ^ {2}), \\\\ f (\\cos x - 1) & = 1 + 2 (\\cos x - 1) + o (x ^ {2}) \\\\ & = 1 + 2 \\left[ 1 - \\frac {1}{2} x ^ {2} + o (x ^ {2}) - 1 \\right] + o (x ^ {2}) \\\\ & = 1 - x ^ {2} + o (x ^ {2}). \\end{array}$$\n景干\n\n于是\n\n解答题\n$$\\begin{array}{r l} 5 & = \\lim _ {x \\to 0} \\frac {a f (\\sqrt {1 + 2 x ^ {2}} - 1) - b f (\\cos x - 1) - 1}{x ^ {2}} \\\\ & = \\lim _ {x \\to 0} \\frac {a - b - 1 + (2 a + b) x ^ {2} + o (x ^ {2})}{x ^ {2}} \\\\ & = \\lim _ {x \\to 0} \\left[ \\frac {a - b - 1}{x ^ {2}} + 2 a + b + o (1) \\right]. \\end{array}$$\n因此， $\\left\\{\\begin{aligned}a-b=1,\\\\ 2a+b=5,\\end{aligned}\\right.$ 解得 a=2,b=1."
+    },
+    {
+      "n": 18,
+      "module": "高数",
+      "topic": "综合题",
+      "level": "中档",
+      "stem": "设函数 $f(x)$ 可导, 且满足 $f'(x) + f(x) = e^{x}, f(0) = 1$ .\n\n(1) 求 $f(x)$ .\n\n(2) 设平面图形 $D$ 由曲线 $y = f(x)$ , 直线 $x = 0, x = \\ln 2$ 及 $x$ 轴围成. 求 $D$ 绕 $x$ 轴旋转一周所得旋转体的体积 $V$ , 并求曲线 $y = f(x)$ 在 $0 \\leqslant x \\leqslant \\ln 2$ 上的弧长 $s$ .",
+      "options": null,
+      "answer": "",
+      "analysis": ""
+    },
+    {
+      "n": 19,
+      "module": "高数",
+      "topic": "二重积分的轮换对称性及极",
+      "level": "中档",
+      "stem": "设 $D = \\{(x,y)\\mid x\\geqslant 0,y\\geqslant 0,x^2 +y^2\\leqslant 4,x + y\\geqslant 2\\}$ ，计算\n$$I = \\iint_ {D} \\frac {(1 + x ^ {2} + y ^ {2}) \\sin x \\cos y}{(x ^ {2} + y ^ {2}) ^ {\\frac {3}{2}} \\sin (x + y)} d x d y.$$",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "【考点】本题考查二重积分的轮换对称性及极坐标计算.\n\n由于积分区域 D 关于直线 y = x 对称, 根据轮换对称性, 得\n$$I = \\iint_ {D} \\frac {(1 + x ^ {2} + y ^ {2}) \\sin y \\cos x}{(x ^ {2} + y ^ {2}) ^ {\\frac {3}{2}} \\sin (x + y)} d x d y.$$\n将两式相加，同时利用 $\\sin x\\cos y + \\sin y\\cos x = \\sin (x + y)$ ，得\n$$I = \\frac {1}{2} \\iint_ {D} \\frac {1 + x ^ {2} + y ^ {2}}{(x ^ {2} + y ^ {2}) ^ {\\frac {3}{2}}} \\mathrm{d} x \\mathrm{d} y.$$\n令 $x = r\\cos \\theta, y = r\\sin \\theta$ ，则区域 $D$ 对应的极坐标范围为\n$$0 \\leqslant \\theta \\leqslant \\frac {\\pi}{2}, \\frac {2}{\\cos \\theta + \\sin \\theta} \\leqslant r \\leqslant 2.$$\n所以\n$$\\begin{array}{r l} I & = \\frac {1}{2} \\int_ {0} ^ {\\frac {\\pi}{2}} \\int_ {\\frac {2}{\\cos \\theta + \\sin \\theta}} ^ {2} \\frac {1 + r ^ {2}}{r ^ {3}} r \\mathrm{d} r \\mathrm{d} \\theta \\\\ & = \\frac {1}{2} \\int_ {0} ^ {\\frac {\\pi}{2}} \\left(r - \\frac {1}{r}\\right) \\Big | _ {\\frac {2}{\\cos \\theta + \\sin \\theta}} ^ {2} \\mathrm{d} \\theta \\\\ & = \\frac {1}{2} \\int_ {0} ^ {\\frac {\\pi}{2}} \\left(\\frac {3}{2} - \\frac {2}{\\cos \\theta + \\sin \\theta} + \\frac {\\cos \\theta + \\sin \\theta}{2}\\right) \\mathrm{d} \\theta \\\\ & = \\frac {3 \\pi}{8} + \\frac {1}{2} - \\int_ {0} ^ {\\frac {\\pi}{2}} \\frac {1}{\\cos \\theta + \\sin \\theta} \\mathrm{d} \\theta \\\\ & = \\frac {3 \\pi}{8} + \\frac {1}{2} - \\frac {1}{\\sqrt {2}} \\int_ {0} ^ {\\frac {\\pi}{2}} \\frac {1}{\\sin (\\theta + \\frac {\\pi}{4})} \\mathrm{d} (\\theta + \\frac {\\pi}{4}) \\\\ & = \\frac {3 \\pi}{8} + \\frac {1}{2} - \\frac {1}{\\sqrt {2}} \\ln \\left| \\csc (\\theta + \\frac {\\pi}{4}) - \\cot (\\theta + \\frac {\\pi}{4}) \\right| \\Big | _ {0} ^ {\\frac {\\pi}{2}} \\\\ & = \\frac {3 \\pi}{8} + \\frac {1}{2} - \\frac {1}{\\sqrt {2}} \\ln \\frac {\\sqrt {2} + 1}{\\sqrt {2} - 1} \\\\ & = \\frac {3 \\pi}{8} + \\frac {1}{2} - \\sqrt {2} \\ln (1 + \\sqrt {2}). \\end{array}$$"
+    },
+    {
+      "n": 20,
+      "module": "高数",
+      "topic": "有界闭区域上的最值",
+      "level": "中档",
+      "stem": "设平面有界区域 $D = \\{(x, y) \\mid x \\geqslant 0, y \\geqslant 0, x + y \\leqslant 3\\}$ . 求实数 $k$ 的取值范围，使得对任意 $(x, y) \\in D$ ，均有 $(k - 1)e^{x + y} \\leqslant x^2 + 4xy + y^2 \\leqslant 3ke^{x + y}$ .",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "【考点】本题考查有界闭区域上的最值以及不等式恒成立问题.\n\n设函数 $f(x,y)=(x^{2}+4xy+y^{2})\\mathrm{e}^{-x-y}$ .\n\n原不等式等价于 $k - 1 \\leqslant f(x, y) \\leqslant 3k$ . 因此，需要求出 $f(x, y)$ 在区域 $D$ 上的最大值与最小值.\n\n① 在区域内, 即 x > 0, y > 0, $x + y < 3$ .\n\n求一阶偏导数,并令\n$$\\left\\{ \\begin{array}{l} \\frac {\\partial f}{\\partial x} = \\mathrm{e} ^ {- (x + y)} [ 2 x + 4 y - (x ^ {2} + 4 x y + y ^ {2}) ] = 0, \\\\ \\frac {\\partial f}{\\partial y} = \\mathrm{e} ^ {- (x + y)} [ 4 x + 2 y - (x ^ {2} + 4 x y + y ^ {2}) ] = 0, \\end{array} \\right.$$\n解得唯一驻点为(1,1)，其函数值为 $f(1,1)=\\frac{6}{\\mathrm{e}^{2}}$\n$$\\frac {1}{S + 5} =$$\n② 在边界 $x = 0$ 上，令 $g(y) = f(0, y) = y^2 \\mathrm{e}^{-y}, 0 \\leqslant y \\leqslant 3.$ 由 $g'(y) = y(2 - y) \\mathrm{e}^{-y} = 0$ ，得区间内部的驻点为 $y = 2$ 再考察端点 $y = 0, 3$ ，得\n$$f (0, 0) = 0, f (0, 2) = \\frac {4}{\\mathrm{e} ^ {2}}, f (0, 3) = \\frac {9}{\\mathrm{e} ^ {3}}.$$\n同理，在边界 $y = 0$ 上，由 $f(x,0) = x^{2}\\mathrm{e}^{-x},0\\leqslant x\\leqslant 3.$ 考察驻点 $x = 2$ 及端点 $x = 0,3,$ 得\n$$f (0, 0) = 0, f (2, 0) = \\frac {4}{\\mathrm{e} ^ {2}}, f (3, 0) = \\frac {9}{\\mathrm{e} ^ {3}}.$$\n③ 在边界 $x + y = 3$ 上，令 $y = 3 - x$ ，得\n$$h (x) = f (x, 3 - x) = (- 2 x ^ {2} + 6 x + 9) \\mathrm{e} ^ {- 3}, 0 \\leqslant x \\leqslant 3.$$\n由 $h^{\\prime}(x) = (6 - 4x)\\mathrm{e}^{-3} = 0$ 得区间内部的驻点为 $x = \\frac{3}{2}$ .\n\n再考察端点 $x = 0,3$ ，得\n$$f \\left(\\frac {3}{2}, \\frac {3}{2}\\right) = \\frac {2 7}{2 \\mathrm{e} ^ {3}}, f (0, 3) = f (3, 0) = \\frac {9}{\\mathrm{e} ^ {3}}.$$\n比较上述各点的函数值,得\n$$\\min _ {(x, y) \\in D} f (x, y) = 0, \\max _ {(x, y) \\in D} f (x, y) = \\frac {6}{\\mathrm{e} ^ {2}}.$$\n其中，最小值在 $(0,0)$ 处取得，最大值在 $(1,1)$ 处取得.\n\n因此，原不等式恒成立的充要条件为\n$$\\frac {1}{8} + \\frac {\\pi \\varepsilon}{8}$$\n\n$$k - 1 \\leqslant 0, 3 k \\geqslant \\frac {6}{\\mathrm{e} ^ {2}},$$\n解得 $k \\in \\left[\\frac{2}{\\mathrm{e}^2}, 1\\right]$ ."
+    },
+    {
+      "n": 21,
+      "module": "高数",
+      "topic": "综合题",
+      "level": "中档",
+      "stem": "设函数 $f(x)$ 在 $[0,1]$ 上具有二阶连续导数，且 $f''(x) > 0, \\int_{0}^{1} x f(x) \\mathrm{d}x = 0.$\n\n(1) 证明: $f(0) + 2f(1) > 0$ .\n\n(2) 记 $M = \\max \\{f(0), f(1)\\}$ , 证明: 对任意 $x \\in [0,1]$ , 都有 $|f(x)| < 2M$ .",
+      "options": null,
+      "answer": "",
+      "analysis": ""
+    },
+    {
+      "n": 22,
+      "module": "线代",
+      "topic": "二次型的正定性、配方法",
+      "level": "中档",
+      "stem": "设二次型 $f(x_{1},x_{2},x_{3}) = x_{1}^{2} + 2x_{1}x_{2} + 2x_{2}^{2} + 2x_{2}x_{3} + tx_{3}^{2}$ . 已知对任意 $\\pmb {x} = (x_1,x_2,x_3)^{\\mathrm{T}}$ ，均有 $f(\\pmb {x})\\geqslant 0$ ，且存在非零向量 $\\pmb{x}$ ，使 $f(\\pmb {x}) = 0$\n\n(1) 求 $t$ 的值.\n\n(2) 记二次型 $f$ 的矩阵为 $\\mathbf{A}$ . 求一个可逆线性变换 $\\mathbf{x} = \\mathbf{P}\\mathbf{y}$ , 将 $f$ 化为二次型\n$$g (y _ {1}, y _ {2}, y _ {3}) = y _ {1} ^ {2} + 2 y _ {2} ^ {2} + 2 y _ {3} ^ {2} + 2 y _ {1} y _ {2} + 2 y _ {1} y _ {3}.$$",
+      "options": null,
+      "answer": "见解析",
+      "analysis": "【考点】本题考查二次型的正定性、配方法以及可逆线性变换的求法.\n\n(1)二次型 f 的矩阵为 $A=\\begin{pmatrix}1&1&0\\\\1&2&1\\\\0&1&t\\end{pmatrix}$ ，其顺序主子式为\n$$\\Delta_ {1} = 1, \\Delta_ {2} = \\left| \\begin{array}{l l} 1 & 1 \\\\ 1 & 2 \\end{array} \\right| = 1, \\Delta_ {3} = | A | = t - 1.$$\n\n$$t > 1. \\varepsilon \\geqslant (\\psi , x) \\geqslant 1 -$$\n题设中存在非零向量 x，使 $f(x)=0$ ，说明 f 不正定，因此 $t \\leqslant 1$ 。另一方面，将二次型配方，得\n$$f \\left(x _ {1}, x _ {2}, x _ {3}\\right) = \\left(x _ {1} + x _ {2}\\right) ^ {2} + \\left(x _ {2} + x _ {3}\\right) ^ {2} + (t - 1) x _ {3} ^ {2}.$$\n若取 $x=(1,-1,1)^{\\mathrm{T}}$ ，由非负性得 $f(1,-1,1)=t-1\\geqslant0$ ，即 $t\\geqslant1$ 。再结合 $t\\leqslant1$ ，得 t=1。\n\n(2) 当 t = 1 时, A = $\\begin{pmatrix} 1 & 1 & 0 \\\\ 1 & 2 & 1 \\\\ 0 & 1 & 1 \\end{pmatrix}$ .\n\n先对 $f$ 配方，得\n$$f = (x _ {1} + x _ {2}) ^ {2} + (x _ {2} + x _ {3}) ^ {2}.$$\n令 $\\left\\{\\begin{aligned}z_{1}&=x_{1}+x_{2},\\\\ z_{2}&=x_{2}+x_{3},\\\\ z_{3}&=x_{2},\\end{aligned}\\right.$ 于是 $\\left\\{\\begin{aligned}x_{1}&=z_{1}-z_{3},\\\\ x_{2}&=z_{3},\\\\ x_{3}&=z_{2}-z_{3},\\end{aligned}\\right.$ 令 $P_{1}=\\left(\\begin{matrix}1&0&-1\\\\ 0&0&1\\\\ 0&1&-1\\end{matrix}\\right).$\n\n于是， $f(x_{1},x_{2},x_{3})$ 可经过可逆线性变换 $\\pmb {x} = \\pmb{P}_1\\pmb {z}$ ，得 $f = z_1^2 +z_2^2.$ 再对 $\\pmb{g}$ 配方，得\n$$g = (y _ {1} + y _ {2} + y _ {3}) ^ {2} + (y _ {2} - y _ {3}) ^ {2}.$$\n\n$$\\left\\{ \\begin{array}{l} z _ {1} = y _ {1} + y _ {2} + y _ {3}, \\\\ z _ {2} = y _ {2} - y _ {3}, \\\\ z _ {3} = y _ {3}, \\end{array} \\right.$$\n\n$$\\boldsymbol {P} _ {2} ^ {- 1} = \\left( \\begin{array}{c c c} 1 & 1 & 1 \\\\ 0 & 1 & - 1 \\\\ 0 & 0 & 1 \\end{array} \\right).$$\n于是， $g(y_{1},y_{2},y_{3})$ 可经过可逆线性变换 $y=P_{2}z$ ，得 $g=z_{1}^{2}+z_{2}^{2}$\n\n将两个变量关系连接起来,得\n$$\\boldsymbol {x} = \\boldsymbol {P} _ {1} \\boldsymbol {P} _ {2} ^ {- 1} \\boldsymbol {y}.$$\n因此，所求变换矩阵可取\n$$\\boldsymbol {P} = \\boldsymbol {P} _ {1} \\boldsymbol {P} _ {2} ^ {- 1} = \\left( \\begin{array}{c c c} 1 & 0 & - 1 \\\\ 0 & 0 & 1 \\\\ 0 & 1 & - 1 \\end{array} \\right) \\left( \\begin{array}{c c c} 1 & 1 & 1 \\\\ 0 & 1 & - 1 \\\\ 0 & 0 & 1 \\end{array} \\right) = \\left( \\begin{array}{c c c} 1 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 1 & - 2 \\end{array} \\right).$$"
+    }
+  ]
+}
